@@ -1,9 +1,14 @@
 {
-  "dia": [],
+  "dia": [
+    {
+      "termo": "ipva",
+      "buscas": 1
+    }
+  ],
   "semana": [
     {
       "termo": "ipva",
-      "buscas": 37
+      "buscas": 38
     },
     {
       "termo": "servidor",
@@ -53,7 +58,7 @@
   "mes": [
     {
       "termo": "ipva",
-      "buscas": 59
+      "buscas": 60
     },
     {
       "termo": "servidor",
@@ -135,7 +140,7 @@
   "ano": [
     {
       "termo": "ipva",
-      "buscas": 35143
+      "buscas": 35144
     },
     {
       "termo": "inscrição estadual",

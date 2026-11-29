@@ -2,73 +2,65 @@
   "dia": [
     {
       "navegador": "Chrome",
-      "visitas": 19
-    },
-    {
-      "navegador": "Firefox",
-      "visitas": 2
+      "visitas": 6
     },
     {
       "navegador": "Microsoft Edge",
       "visitas": 2
-    },
-    {
-      "navegador": "Chromium",
-      "visitas": 1
     }
   ],
   "semana": [
     {
       "navegador": "Chrome",
-      "visitas": 6028
+      "visitas": 6072
     },
     {
       "navegador": "Microsoft Edge",
-      "visitas": 1057
+      "visitas": 1072
     },
     {
       "navegador": "Headless Chrome",
-      "visitas": 880
+      "visitas": 1037
     },
     {
       "navegador": "Firefox",
-      "visitas": 243
+      "visitas": 244
     },
     {
       "navegador": "Outros",
-      "visitas": 73
+      "visitas": 80
     }
   ],
   "mes": [
     {
       "navegador": "Chrome",
-      "visitas": 23588
+      "visitas": 23632
     },
     {
       "navegador": "Headless Chrome",
-      "visitas": 5241
+      "visitas": 5398
     },
     {
       "navegador": "Microsoft Edge",
-      "visitas": 4226
+      "visitas": 4241
     },
     {
       "navegador": "Firefox",
-      "visitas": 991
+      "visitas": 992
     },
     {
       "navegador": "Outros",
-      "visitas": 608
+      "visitas": 615
     }
   ],
   "ano": [
     {
       "navegador": "Chrome",
-      "visitas": 1857219
+      "visitas": 1857263
     },
     {
       "navegador": "Chrome Mobile",
-      "visitas": 978534
+      "visitas": 978540
     },
     {
       "navegador": "Mobile Safari",
@@ -76,11 +68,11 @@
     },
     {
       "navegador": "Microsoft Edge",
-      "visitas": 339742
+      "visitas": 339757
     },
     {
       "navegador": "Outros",
-      "visitas": 491786
+      "visitas": 491945
     }
   ]
 }

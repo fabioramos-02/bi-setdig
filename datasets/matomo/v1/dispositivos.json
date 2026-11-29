@@ -2,7 +2,7 @@
   "dia": [
     {
       "dispositivo": "Desktop",
-      "visitas": 24
+      "visitas": 8
     },
     {
       "dispositivo": "Camera",
@@ -16,11 +16,11 @@
   "semana": [
     {
       "dispositivo": "Desktop",
-      "visitas": 8209
+      "visitas": 8423
     },
     {
       "dispositivo": "Smartphone",
-      "visitas": 65
+      "visitas": 75
     },
     {
       "dispositivo": "Outros",
@@ -30,11 +30,11 @@
   "mes": [
     {
       "dispositivo": "Desktop",
-      "visitas": 34289
+      "visitas": 34503
     },
     {
       "dispositivo": "Smartphone",
-      "visitas": 333
+      "visitas": 343
     },
     {
       "dispositivo": "Outros",
@@ -44,11 +44,11 @@
   "ano": [
     {
       "dispositivo": "Desktop",
-      "visitas": 2354166
+      "visitas": 2354380
     },
     {
       "dispositivo": "Smartphone",
-      "visitas": 1521848
+      "visitas": 1521858
     },
     {
       "dispositivo": "Outros",
