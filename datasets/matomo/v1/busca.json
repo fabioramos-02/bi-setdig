@@ -1,118 +1,56 @@
 {
-  "dia": [
-    {
-      "termo": "ipva",
-      "buscas": 1
-    }
-  ],
+  "dia": [],
   "semana": [
     {
       "termo": "ipva",
-      "buscas": 1
-    }
-  ],
-  "mes": [
-    {
-      "termo": "ipva",
-      "buscas": 61
-    },
-    {
-      "termo": "servidor",
-      "buscas": 22
-    },
-    {
-      "termo": "itcd",
-      "buscas": 20
-    },
-    {
-      "termo": "procon",
-      "buscas": 18
-    },
-    {
-      "termo": "inscrição estadual",
       "buscas": 17
     },
     {
-      "termo": "substituição tributária",
-      "buscas": 11
-    },
-    {
-      "termo": "cidadão",
-      "buscas": 7
-    },
-    {
-      "termo": "autoparcelamento",
-      "buscas": 6
-    },
-    {
-      "termo": "defesa civil",
-      "buscas": 4
-    },
-    {
-      "termo": "noticias",
-      "buscas": 3
-    },
-    {
-      "termo": "fundação estadual jornalista luiz chagas de rádio e televisão",
-      "buscas": 2
-    },
-    {
-      "termo": "certificado",
-      "buscas": 1
-    },
-    {
-      "termo": "cronotacografo",
-      "buscas": 1
-    },
-    {
-      "termo": "cursos",
-      "buscas": 1
-    },
-    {
-      "termo": "detran",
-      "buscas": 1
-    },
-    {
-      "termo": "e-ms",
-      "buscas": 1
-    },
-    {
-      "termo": "fundo",
-      "buscas": 1
-    },
-    {
-      "termo": "fundo rotativo",
-      "buscas": 1
-    },
-    {
-      "termo": "gestão pública",
-      "buscas": 1
-    },
-    {
-      "termo": "gostaria de registra um bolitim de ocorrencia de perda de documento",
-      "buscas": 1
-    }
-  ],
-  "ano": [
-    {
-      "termo": "ipva",
-      "buscas": 35145
+      "termo": "procon",
+      "buscas": 5
     },
     {
       "termo": "inscrição estadual",
-      "buscas": 16096
+      "buscas": 2
     },
     {
-      "termo": "procon",
-      "buscas": 8056
+      "termo": "carnaval",
+      "buscas": 1
     },
     {
-      "termo": "substituição tributária",
-      "buscas": 5627
+      "termo": "habilitar ficha",
+      "buscas": 1
     },
     {
       "termo": "itcd",
-      "buscas": 2282
+      "buscas": 1
+    },
+    {
+      "termo": "substituição tributária",
+      "buscas": 1
+    }
+  ],
+  "mes": [],
+  "ano": [
+    {
+      "termo": "ipva",
+      "buscas": 35161
+    },
+    {
+      "termo": "inscrição estadual",
+      "buscas": 16098
+    },
+    {
+      "termo": "procon",
+      "buscas": 8061
+    },
+    {
+      "termo": "substituição tributária",
+      "buscas": 5628
+    },
+    {
+      "termo": "itcd",
+      "buscas": 2283
     },
     {
       "termo": "cidadão",

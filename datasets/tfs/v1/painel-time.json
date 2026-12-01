@@ -2,7 +2,7 @@
   {
     "titulo": "REUNIÃO",
     "tipo": "numero",
-    "total": 225
+    "total": 232
   },
   {
     "titulo": "EPIC",
@@ -17,12 +17,12 @@
   {
     "titulo": "PBI",
     "tipo": "numero",
-    "total": 404
+    "total": 412
   },
   {
     "titulo": "TASK",
     "tipo": "numero",
-    "total": 1813
+    "total": 1854
   },
   {
     "titulo": "APLICATIVO",
@@ -62,7 +62,7 @@
   {
     "titulo": "TASK's ' sem UST's",
     "tipo": "grafico",
-    "total": 240,
+    "total": 238,
     "grupos": [
       {
         "rotulo": "Sem sprint",
@@ -74,7 +74,7 @@
       },
       {
         "rotulo": "Sprint 7",
-        "qtd": 31
+        "qtd": 29
       },
       {
         "rotulo": "Sprint 9",
@@ -105,7 +105,7 @@
   {
     "titulo": "PACOTES DE ENTREGA",
     "tipo": "grafico",
-    "total": 404,
+    "total": 412,
     "grupos": [
       {
         "rotulo": "Em Produção",
@@ -117,7 +117,7 @@
       },
       {
         "rotulo": "Área de Negócios",
-        "qtd": 68
+        "qtd": 76
       },
       {
         "rotulo": "Aguardando decisão",
