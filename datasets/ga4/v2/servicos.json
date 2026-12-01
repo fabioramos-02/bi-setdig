@@ -1,301 +1,257 @@
 {
   "dia": [
     {
-      "servico": "Carteira do Estudante - CDIEMS",
-      "acessos": 1
-    },
-    {
-      "servico": "Cartão de Vacinação Covid-19",
-      "acessos": 1
-    },
-    {
-      "servico": "Cartão de Vacinação de Rotina",
-      "acessos": 1
-    },
-    {
       "servico": "Contracheque",
-      "acessos": 1
-    },
-    {
-      "servico": "Educação",
-      "acessos": 1
-    },
-    {
-      "servico": "Medicamentos",
-      "acessos": 1
-    },
-    {
-      "servico": "Portal do Servidor",
-      "acessos": 1
-    },
-    {
-      "servico": "Resultado de Exames Hemosul",
-      "acessos": 1
-    },
-    {
-      "servico": "Resultado de Exames LACEN",
-      "acessos": 1
-    },
-    {
-      "servico": "Saúde",
-      "acessos": 1
-    },
-    {
-      "servico": "Servidor Público",
-      "acessos": 1
-    },
-    {
-      "servico": "Solicitar CDIEMS",
       "acessos": 1
     }
   ],
   "semana": [
     {
-      "servico": "Saúde",
-      "acessos": 6429
+      "servico": "Servidor Público",
+      "acessos": 7398
     },
     {
-      "servico": "Servidor Público",
-      "acessos": 6006
+      "servico": "Saúde",
+      "acessos": 6416
+    },
+    {
+      "servico": "Documentos Pendentes",
+      "acessos": 6336
     },
     {
       "servico": "Cartão SUS Online",
       "acessos": 5625
     },
     {
-      "servico": "Documentos Pendentes",
-      "acessos": 5136
-    },
-    {
       "servico": "Portal do Servidor",
-      "acessos": 2804
-    },
-    {
-      "servico": "Cartão do Doador de Sangue",
-      "acessos": 2689
-    },
-    {
-      "servico": "Educação",
-      "acessos": 2178
+      "acessos": 3597
     },
     {
       "servico": "Contracheque",
-      "acessos": 1923
+      "acessos": 2667
+    },
+    {
+      "servico": "Cartão do Doador de Sangue",
+      "acessos": 2542
+    },
+    {
+      "servico": "Educação",
+      "acessos": 2200
     },
     {
       "servico": "Documentos Assinados",
-      "acessos": 1659
-    },
-    {
-      "servico": "Resultado de Exames Hemosul",
-      "acessos": 1406
-    },
-    {
-      "servico": "Consultar CDIEMS",
-      "acessos": 1344
+      "acessos": 2058
     },
     {
       "servico": "Trânsito",
-      "acessos": 1318
+      "acessos": 1420
+    },
+    {
+      "servico": "Resultado de Exames Hemosul",
+      "acessos": 1362
+    },
+    {
+      "servico": "Consultar CDIEMS",
+      "acessos": 1316
     },
     {
       "servico": "Carteira do Estudante - CDIEMS",
-      "acessos": 1174
+      "acessos": 1139
     },
     {
       "servico": "Cartão de Vacinação de Rotina",
-      "acessos": 1112
-    },
-    {
-      "servico": "Cartão de Vacinação Covid-19",
-      "acessos": 754
-    },
-    {
-      "servico": "Solicitar CDIEMS",
-      "acessos": 706
+      "acessos": 1047
     },
     {
       "servico": "Débito de Veículos",
-      "acessos": 672
+      "acessos": 741
+    },
+    {
+      "servico": "Cartão de Vacinação Covid-19",
+      "acessos": 739
+    },
+    {
+      "servico": "Solicitar CDIEMS",
+      "acessos": 687
     },
     {
       "servico": "Carteira Funcional",
-      "acessos": 467
+      "acessos": 516
     },
     {
       "servico": "Multas",
-      "acessos": 417
+      "acessos": 443
     },
     {
       "servico": "Pontuaçao CNH",
-      "acessos": 352
+      "acessos": 363
     },
     {
       "servico": "Habitação",
-      "acessos": 349
-    },
-    {
-      "servico": "Resultado de Exames LACEN",
-      "acessos": 331
+      "acessos": 355
     },
     {
       "servico": "Segurança",
-      "acessos": 325
+      "acessos": 324
+    },
+    {
+      "servico": "Resultado de Exames LACEN",
+      "acessos": 323
     },
     {
       "servico": "Transparência",
-      "acessos": 293
+      "acessos": 298
     },
     {
       "servico": "Servidores",
-      "acessos": 240
-    },
-    {
-      "servico": "Assistência Social",
       "acessos": 231
     },
     {
+      "servico": "Assistência Social",
+      "acessos": 224
+    },
+    {
       "servico": "Pessoal",
-      "acessos": 218
+      "acessos": 216
     },
     {
       "servico": "Mulher MS",
-      "acessos": 204
+      "acessos": 197
     },
     {
       "servico": "Medicamentos",
-      "acessos": 185
-    },
-    {
-      "servico": "Passe Livre Intermunicipal",
-      "acessos": 163
-    },
-    {
-      "servico": "Estabelecimentos de Saúde",
-      "acessos": 155
+      "acessos": 184
     },
     {
       "servico": "Informe de Rendimentos",
-      "acessos": 146
+      "acessos": 181
     },
     {
-      "servico": "Procon - MS",
-      "acessos": 145
+      "servico": "BIM",
+      "acessos": 161
+    },
+    {
+      "servico": "Passe Livre Intermunicipal",
+      "acessos": 148
+    },
+    {
+      "servico": "Estabelecimentos de Saúde",
+      "acessos": 146
     },
     {
       "servico": "Trabalho e Qualificação",
       "acessos": 144
     },
     {
-      "servico": "BIM",
-      "acessos": 125
-    },
-    {
-      "servico": "AGEMS",
-      "acessos": 116
+      "servico": "Procon - MS",
+      "acessos": 133
     },
     {
       "servico": "Clube de Benefícios",
-      "acessos": 107
+      "acessos": 118
+    },
+    {
+      "servico": "AGEMS",
+      "acessos": 109
     },
     {
       "servico": "Turismo",
-      "acessos": 107
+      "acessos": 103
     },
     {
       "servico": "Cultura e Esporte",
-      "acessos": 93
+      "acessos": 101
     },
     {
       "servico": "Entretenimento",
-      "acessos": 88
+      "acessos": 93
     },
     {
       "servico": "Agronegócio",
-      "acessos": 75
+      "acessos": 78
     },
     {
       "servico": "Meio Ambiente",
-      "acessos": 62
+      "acessos": 63
     },
     {
       "servico": "Cartão de Vacinação",
-      "acessos": 52
-    },
-    {
-      "servico": "Diárias",
-      "acessos": 34
+      "acessos": 56
     },
     {
       "servico": "LeiaMS",
-      "acessos": 33
+      "acessos": 38
+    },
+    {
+      "servico": "Diárias",
+      "acessos": 35
     },
     {
       "servico": "Autorização de Pesca Digital (Carteira)",
-      "acessos": 20
-    },
-    {
-      "servico": "Endereços dos CRAS",
-      "acessos": 15
-    },
-    {
-      "servico": "Receitas",
-      "acessos": 15
+      "acessos": 23
     },
     {
       "servico": "Corpo de Bombeiros Militar",
-      "acessos": 14
+      "acessos": 18
     },
     {
-      "servico": "Passagens",
-      "acessos": 12
+      "servico": "Endereços dos CRAS",
+      "acessos": 17
+    },
+    {
+      "servico": "Receitas",
+      "acessos": 13
+    },
+    {
+      "servico": "Delegacias da Mulher",
+      "acessos": 11
     },
     {
       "servico": "Despesas",
       "acessos": 11
     },
     {
-      "servico": "Delegacias da Mulher",
-      "acessos": 8
+      "servico": "Passagens",
+      "acessos": 11
     },
     {
       "servico": "Estrada Viva",
-      "acessos": 6
+      "acessos": 7
     },
     {
       "servico": "Licenciamento Ambiental",
-      "acessos": 6
+      "acessos": 7
     },
     {
-      "servico": "Simplificada",
+      "servico": "Delegacias e Endereços",
       "acessos": 6
     },
     {
       "servico": "Despesa",
-      "acessos": 5
+      "acessos": 6
     },
     {
       "servico": "Pesquisa de Receita",
-      "acessos": 5
+      "acessos": 6
     },
     {
       "servico": "Previsão Semanal",
-      "acessos": 5
-    },
-    {
-      "servico": "Delegacias e Endereços",
-      "acessos": 4
+      "acessos": 6
     },
     {
       "servico": "Combate à Violência",
       "acessos": 3
     },
     {
-      "servico": "Consolidada",
-      "acessos": 1
+      "servico": "Detran - Destinação de Multas",
+      "acessos": 2
     },
     {
-      "servico": "Detran - Destinação de Multas",
+      "servico": "Simplificada",
+      "acessos": 2
+    },
+    {
+      "servico": "Consolidada",
       "acessos": 1
     },
     {
@@ -306,259 +262,255 @@
   "mes": [
     {
       "servico": "Saúde",
-      "acessos": 25468
+      "acessos": 26233
     },
     {
       "servico": "Cartão SUS Online",
-      "acessos": 22820
+      "acessos": 23680
     },
     {
       "servico": "Servidor Público",
-      "acessos": 20233
+      "acessos": 22087
     },
     {
       "servico": "Documentos Pendentes",
-      "acessos": 13368
+      "acessos": 15028
     },
     {
       "servico": "Portal do Servidor",
-      "acessos": 9764
+      "acessos": 10577
     },
     {
       "servico": "Cartão do Doador de Sangue",
-      "acessos": 9699
+      "acessos": 9704
     },
     {
       "servico": "Educação",
-      "acessos": 7591
+      "acessos": 7769
     },
     {
       "servico": "Contracheque",
-      "acessos": 6421
+      "acessos": 7143
     },
     {
       "servico": "Consultar CDIEMS",
-      "acessos": 5838
+      "acessos": 5785
     },
     {
       "servico": "Resultado de Exames Hemosul",
-      "acessos": 5467
-    },
-    {
-      "servico": "Carteira do Estudante - CDIEMS",
-      "acessos": 4906
+      "acessos": 5549
     },
     {
       "servico": "Trânsito",
-      "acessos": 4785
+      "acessos": 4904
+    },
+    {
+      "servico": "Carteira do Estudante - CDIEMS",
+      "acessos": 4889
     },
     {
       "servico": "Documentos Assinados",
-      "acessos": 4197
+      "acessos": 4711
     },
     {
       "servico": "Cartão de Vacinação de Rotina",
-      "acessos": 4119
+      "acessos": 4238
     },
     {
       "servico": "Solicitar CDIEMS",
-      "acessos": 2842
+      "acessos": 2875
     },
     {
       "servico": "Cartão de Vacinação Covid-19",
-      "acessos": 2790
+      "acessos": 2865
     },
     {
       "servico": "Débito de Veículos",
-      "acessos": 2276
+      "acessos": 2342
     },
     {
       "servico": "Carteira Funcional",
-      "acessos": 1670
+      "acessos": 1719
     },
     {
       "servico": "Multas",
-      "acessos": 1612
+      "acessos": 1659
     },
     {
       "servico": "Pontuaçao CNH",
-      "acessos": 1438
+      "acessos": 1466
     },
     {
       "servico": "Resultado de Exames LACEN",
-      "acessos": 1407
+      "acessos": 1432
     },
     {
       "servico": "Habitação",
-      "acessos": 1319
+      "acessos": 1342
     },
     {
       "servico": "Segurança",
-      "acessos": 1213
+      "acessos": 1235
     },
     {
       "servico": "Transparência",
-      "acessos": 1181
+      "acessos": 1214
     },
     {
       "servico": "Assistência Social",
-      "acessos": 1012
+      "acessos": 1024
     },
     {
       "servico": "Servidores",
-      "acessos": 928
+      "acessos": 952
     },
     {
       "servico": "Pessoal",
-      "acessos": 848
+      "acessos": 876
     },
     {
       "servico": "Mulher MS",
-      "acessos": 837
+      "acessos": 849
     },
     {
       "servico": "Medicamentos",
-      "acessos": 756
+      "acessos": 768
     },
     {
       "servico": "Passe Livre Intermunicipal",
-      "acessos": 723
+      "acessos": 724
     },
     {
       "servico": "Trabalho e Qualificação",
-      "acessos": 641
+      "acessos": 651
     },
     {
       "servico": "Estabelecimentos de Saúde",
-      "acessos": 549
+      "acessos": 565
     },
     {
       "servico": "Procon - MS",
-      "acessos": 532
+      "acessos": 537
     },
     {
       "servico": "Informe de Rendimentos",
-      "acessos": 493
+      "acessos": 530
     },
     {
       "servico": "Cultura e Esporte",
-      "acessos": 481
-    },
-    {
-      "servico": "AGEMS",
-      "acessos": 452
+      "acessos": 495
     },
     {
       "servico": "BIM",
-      "acessos": 436
+      "acessos": 479
+    },
+    {
+      "servico": "AGEMS",
+      "acessos": 464
     },
     {
       "servico": "Turismo",
-      "acessos": 427
-    },
-    {
-      "servico": "Meio Ambiente",
-      "acessos": 409
+      "acessos": 426
     },
     {
       "servico": "Entretenimento",
-      "acessos": 404
+      "acessos": 407
     },
     {
       "servico": "Clube de Benefícios",
-      "acessos": 387
+      "acessos": 405
+    },
+    {
+      "servico": "Meio Ambiente",
+      "acessos": 360
     },
     {
       "servico": "Agronegócio",
-      "acessos": 294
+      "acessos": 301
     },
     {
       "servico": "LeiaMS",
-      "acessos": 262
+      "acessos": 267
     },
     {
       "servico": "Autorização de Pesca Digital (Carteira)",
-      "acessos": 228
+      "acessos": 163
     },
     {
       "servico": "Diárias",
-      "acessos": 98
+      "acessos": 101
     },
     {
       "servico": "Cartão de Vacinação",
-      "acessos": 88
+      "acessos": 91
     },
     {
       "servico": "Endereços dos CRAS",
-      "acessos": 76
+      "acessos": 79
     },
     {
       "servico": "Receitas",
-      "acessos": 68
+      "acessos": 69
     },
     {
       "servico": "Despesas",
-      "acessos": 50
-    },
-    {
-      "servico": "Licenciamento Ambiental",
-      "acessos": 41
+      "acessos": 51
     },
     {
       "servico": "Previsão Semanal",
-      "acessos": 40
+      "acessos": 41
+    },
+    {
+      "servico": "Corpo de Bombeiros Militar",
+      "acessos": 39
     },
     {
       "servico": "Passagens",
       "acessos": 38
     },
     {
-      "servico": "Corpo de Bombeiros Militar",
-      "acessos": 34
+      "servico": "Licenciamento Ambiental",
+      "acessos": 37
+    },
+    {
+      "servico": "Despesa",
+      "acessos": 32
     },
     {
       "servico": "Simplificada",
       "acessos": 32
     },
     {
-      "servico": "Despesa",
-      "acessos": 31
-    },
-    {
       "servico": "Delegacias e Endereços",
-      "acessos": 27
+      "acessos": 28
     },
     {
       "servico": "Delegacias da Mulher",
-      "acessos": 22
+      "acessos": 25
     },
     {
       "servico": "Estrada Viva",
-      "acessos": 19
+      "acessos": 20
     },
     {
       "servico": "Detran - Destinação de Multas",
-      "acessos": 18
+      "acessos": 19
     },
     {
       "servico": "Pesquisa de Receita",
-      "acessos": 15
-    },
-    {
-      "servico": "Registrar Notificação",
-      "acessos": 14
+      "acessos": 16
     },
     {
       "servico": "Consolidada",
       "acessos": 12
     },
     {
-      "servico": "Combate à Violência",
-      "acessos": 9
+      "servico": "Registrar Notificação",
+      "acessos": 12
     },
     {
-      "servico": "Notificações Pendentes",
-      "acessos": 2
+      "servico": "Combate à Violência",
+      "acessos": 9
     },
     {
       "servico": "Carteira de Identificação Desportiva",
@@ -568,219 +520,219 @@
   "ano": [
     {
       "servico": "Servidor Público",
-      "acessos": 372028
+      "acessos": 373920
     },
     {
       "servico": "Saúde",
-      "acessos": 323948
+      "acessos": 324793
     },
     {
       "servico": "Cartão SUS Online",
-      "acessos": 290457
+      "acessos": 291282
     },
     {
       "servico": "Portal do Servidor",
-      "acessos": 240856
+      "acessos": 241690
     },
     {
       "servico": "Contracheque",
-      "acessos": 184042
+      "acessos": 184773
     },
     {
       "servico": "Documentos Pendentes",
-      "acessos": 161616
+      "acessos": 163312
     },
     {
       "servico": "Educação",
-      "acessos": 139692
+      "acessos": 139759
     },
     {
       "servico": "Consultar CDIEMS",
-      "acessos": 135820
+      "acessos": 135753
     },
     {
       "servico": "Cartão do Doador de Sangue",
-      "acessos": 134600
+      "acessos": 134606
     },
     {
       "servico": "Carteira do Estudante - CDIEMS",
-      "acessos": 111421
+      "acessos": 111370
     },
     {
       "servico": "Trânsito",
-      "acessos": 99375
+      "acessos": 99515
     },
     {
       "servico": "Solicitar CDIEMS",
-      "acessos": 61598
+      "acessos": 61622
     },
     {
       "servico": "Documentos Assinados",
-      "acessos": 55096
+      "acessos": 55617
     },
     {
       "servico": "Resultado de Exames Hemosul",
-      "acessos": 53357
+      "acessos": 53563
     },
     {
       "servico": "Débito de Veículos",
-      "acessos": 53151
+      "acessos": 53226
     },
     {
       "servico": "Cartão de Vacinação",
-      "acessos": 40714
+      "acessos": 40655
     },
     {
       "servico": "Carteira Funcional",
-      "acessos": 30140
+      "acessos": 30186
     },
     {
       "servico": "Multas",
-      "acessos": 29460
+      "acessos": 29495
     },
     {
       "servico": "Cartão de Vacinação de Rotina",
-      "acessos": 26328
+      "acessos": 26501
     },
     {
       "servico": "Pontuaçao CNH",
-      "acessos": 26068
+      "acessos": 26093
     },
     {
       "servico": "Habitação",
-      "acessos": 22286
+      "acessos": 22323
     },
     {
       "servico": "Segurança",
-      "acessos": 21415
+      "acessos": 21413
     },
     {
       "servico": "Transparência",
-      "acessos": 19794
+      "acessos": 19808
     },
     {
       "servico": "Cartão de Vacinação Covid-19",
-      "acessos": 17855
+      "acessos": 17974
     },
     {
       "servico": "Informe de Rendimentos",
-      "acessos": 16801
+      "acessos": 16834
     },
     {
       "servico": "Assistência Social",
-      "acessos": 16694
+      "acessos": 16700
     },
     {
       "servico": "Servidores",
-      "acessos": 13749
+      "acessos": 13762
     },
     {
       "servico": "Pessoal",
-      "acessos": 13434
+      "acessos": 13449
     },
     {
       "servico": "Trabalho e Qualificação",
-      "acessos": 13433
+      "acessos": 13439
     },
     {
       "servico": "Mulher MS",
-      "acessos": 12973
+      "acessos": 12981
     },
     {
       "servico": "Passe Livre Intermunicipal",
-      "acessos": 11657
+      "acessos": 11652
     },
     {
       "servico": "Meio Ambiente",
-      "acessos": 11563
+      "acessos": 11572
     },
     {
       "servico": "Medicamentos",
-      "acessos": 11068
+      "acessos": 11077
     },
     {
       "servico": "BIM",
-      "acessos": 9366
+      "acessos": 9404
     },
     {
       "servico": "Cultura e Esporte",
-      "acessos": 9203
+      "acessos": 9218
     },
     {
       "servico": "Procon - MS",
-      "acessos": 8970
+      "acessos": 8973
     },
     {
       "servico": "Resultado de Exames LACEN",
-      "acessos": 8593
+      "acessos": 8645
     },
     {
       "servico": "AGEMS",
-      "acessos": 8308
+      "acessos": 8324
     },
     {
       "servico": "Autorização de Pesca Digital (Carteira)",
-      "acessos": 8074
+      "acessos": 8079
     },
     {
       "servico": "Estabelecimentos de Saúde",
-      "acessos": 7928
+      "acessos": 7939
     },
     {
       "servico": "Turismo",
-      "acessos": 7237
+      "acessos": 7241
     },
     {
       "servico": "Entretenimento",
-      "acessos": 7089
+      "acessos": 7096
     },
     {
       "servico": "Clube de Benefícios",
-      "acessos": 6879
+      "acessos": 6885
     },
     {
       "servico": "Agronegócio",
-      "acessos": 4961
+      "acessos": 4962
     },
     {
       "servico": "Carteira de Identificação Desportiva",
-      "acessos": 2679
+      "acessos": 2677
     },
     {
       "servico": "LeiaMS",
-      "acessos": 2199
+      "acessos": 2206
     },
     {
       "servico": "Diárias",
-      "acessos": 1371
-    },
-    {
-      "servico": "Receitas",
-      "acessos": 1041
+      "acessos": 1373
     },
     {
       "servico": "Endereços dos CRAS",
-      "acessos": 1038
+      "acessos": 1042
+    },
+    {
+      "servico": "Receitas",
+      "acessos": 1036
     },
     {
       "servico": "Corpo de Bombeiros Militar",
-      "acessos": 866
+      "acessos": 870
     },
     {
       "servico": "Licenciamento Ambiental",
-      "acessos": 856
+      "acessos": 857
     },
     {
       "servico": "Despesas",
-      "acessos": 782
+      "acessos": 783
     },
     {
       "servico": "Previsão Semanal",
-      "acessos": 651
+      "acessos": 652
     },
     {
       "servico": "Delegacias e Endereços",
-      "acessos": 618
+      "acessos": 616
     },
     {
       "servico": "Passagens",
@@ -788,27 +740,27 @@
     },
     {
       "servico": "Despesa",
-      "acessos": 576
-    },
-    {
-      "servico": "Simplificada",
-      "acessos": 441
+      "acessos": 577
     },
     {
       "servico": "Delegacias da Mulher",
-      "acessos": 438
+      "acessos": 441
+    },
+    {
+      "servico": "Simplificada",
+      "acessos": 433
     },
     {
       "servico": "Estrada Viva",
-      "acessos": 322
+      "acessos": 324
     },
     {
       "servico": "Pesquisa de Receita",
-      "acessos": 261
+      "acessos": 262
     },
     {
       "servico": "Detran - Destinação de Multas",
-      "acessos": 242
+      "acessos": 243
     },
     {
       "servico": "Combate à Violência",
@@ -816,7 +768,7 @@
     },
     {
       "servico": "Consolidada",
-      "acessos": 176
+      "acessos": 174
     },
     {
       "servico": "Registrar Notificação",

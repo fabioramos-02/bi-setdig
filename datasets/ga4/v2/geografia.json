@@ -1,126 +1,122 @@
 {
   "dia": [
     {
-      "cidade": "Campo Grande",
-      "visitas": 3
-    },
-    {
-      "cidade": "Dourados",
+      "cidade": "Sidrolandia",
       "visitas": 1
     }
   ],
   "semana": [
     {
       "cidade": "Campo Grande",
-      "visitas": 6890
+      "visitas": 7117
     },
     {
       "cidade": "Sao Paulo",
-      "visitas": 929
+      "visitas": 958
     },
     {
       "cidade": "Dourados",
-      "visitas": 829
+      "visitas": 889
     },
     {
       "cidade": "Joao Pessoa",
-      "visitas": 530
+      "visitas": 534
     },
     {
       "cidade": "Tres Lagoas",
-      "visitas": 418
+      "visitas": 426
     },
     {
       "cidade": "Belem",
-      "visitas": 417
+      "visitas": 415
     },
     {
       "cidade": "Ananindeua",
-      "visitas": 273
-    },
-    {
-      "cidade": "Rio de Janeiro",
-      "visitas": 228
+      "visitas": 283
     },
     {
       "cidade": "Corumba",
-      "visitas": 222
+      "visitas": 241
     },
     {
       "cidade": "Aquidauana",
-      "visitas": 221
+      "visitas": 225
     },
     {
       "cidade": "Ponta Pora",
-      "visitas": 202
+      "visitas": 224
+    },
+    {
+      "cidade": "Rio de Janeiro",
+      "visitas": 217
     },
     {
       "cidade": "Brasilia",
-      "visitas": 193
+      "visitas": 211
     },
     {
       "cidade": "Nova Andradina",
-      "visitas": 169
+      "visitas": 179
     },
     {
       "cidade": "Recife",
-      "visitas": 168
+      "visitas": 163
+    },
+    {
+      "cidade": "Navirai",
+      "visitas": 125
     },
     {
       "cidade": "Paranaiba",
+      "visitas": 117
+    },
+    {
+      "cidade": "Sidrolandia",
       "visitas": 109
     },
     {
       "cidade": "Chapadao do Sul",
-      "visitas": 108
-    },
-    {
-      "cidade": "Navirai",
-      "visitas": 103
-    },
-    {
-      "cidade": "Sidrolandia",
-      "visitas": 101
+      "visitas": 107
     },
     {
       "cidade": "Bonito",
-      "visitas": 84
+      "visitas": 95
     },
     {
       "cidade": "Amambai",
-      "visitas": 80
+      "visitas": 91
     },
     {
       "cidade": "Curitiba",
-      "visitas": 79
+      "visitas": 84
+    },
+    {
+      "cidade": "Nova Iguacu",
+      "visitas": 75
     },
     {
       "cidade": "Jardim",
       "visitas": 73
     },
     {
-      "cidade": "Nova Iguacu",
-      "visitas": 71
+      "cidade": "Guaira",
+      "visitas": 72
     },
     {
       "cidade": "Maringa",
-      "visitas": 62
-    },
-    {
-      "cidade": "Guaira",
-      "visitas": 61
+      "visitas": 72
     },
     {
       "cidade": "Ivinhema",
-      "visitas": 49
-    },
-    {
-      "cidade": "Campinas",
-      "visitas": 48
+      "visitas": 55
     },
     {
       "cidade": "Bataguassu",
-      "visitas": 46
+      "visitas": 53
+    },
+    {
+      "cidade": "Campinas",
+      "visitas": 51
     },
     {
       "cidade": "Santo Andre",
@@ -128,7 +124,19 @@
     },
     {
       "cidade": "Caarapo",
+      "visitas": 39
+    },
+    {
+      "cidade": "Marituba",
       "visitas": 35
+    },
+    {
+      "cidade": "Presidente Epitacio",
+      "visitas": 34
+    },
+    {
+      "cidade": "Salvador",
+      "visitas": 34
     },
     {
       "cidade": "Sao Joao de Meriti",
@@ -136,123 +144,115 @@
     },
     {
       "cidade": "Juazeiro do Norte",
-      "visitas": 32
-    },
-    {
-      "cidade": "Salvador",
-      "visitas": 31
+      "visitas": 30
     },
     {
       "cidade": "Goiania",
-      "visitas": 29
-    },
-    {
-      "cidade": "Marituba",
-      "visitas": 29
-    },
-    {
-      "cidade": "Cuiaba",
-      "visitas": 28
+      "visitas": 26
     },
     {
       "cidade": "Simoes Filho",
-      "visitas": 27
-    },
-    {
-      "cidade": "Fortaleza",
       "visitas": 25
     },
     {
-      "cidade": "Presidente Epitacio",
+      "cidade": "Londrina",
       "visitas": 23
     },
     {
-      "cidade": "Londrina",
+      "cidade": "Cuiaba",
+      "visitas": 22
+    },
+    {
+      "cidade": "Fortaleza",
+      "visitas": 21
+    },
+    {
+      "cidade": "Campo Mourao",
       "visitas": 20
     },
     {
       "cidade": "Itaperuna",
-      "visitas": 19
-    },
-    {
-      "cidade": "Campo Mourao",
-      "visitas": 18
-    },
-    {
-      "cidade": "Sao Jose do Rio Preto",
-      "visitas": 18
+      "visitas": 20
     },
     {
       "cidade": "Belo Horizonte",
-      "visitas": 17
-    },
-    {
-      "cidade": "Belford Roxo",
-      "visitas": 16
+      "visitas": 19
     },
     {
       "cidade": "Frutal",
+      "visitas": 19
+    },
+    {
+      "cidade": "Paranavai",
+      "visitas": 17
+    },
+    {
+      "cidade": "Sao Jose do Rio Preto",
+      "visitas": 17
+    },
+    {
+      "cidade": "Sao Luis",
       "visitas": 16
     },
     {
-      "cidade": "Florianopolis",
+      "cidade": "Santa Rita",
       "visitas": 15
+    },
+    {
+      "cidade": "Florianopolis",
+      "visitas": 14
     },
     {
       "cidade": "Uberlandia",
       "visitas": 14
     },
     {
-      "cidade": "Guarulhos",
+      "cidade": "Belford Roxo",
       "visitas": 13
-    },
-    {
-      "cidade": "Paranavai",
-      "visitas": 13
-    },
-    {
-      "cidade": "Nilopolis",
-      "visitas": 12
     },
     {
       "cidade": "Sao Bernardo do Campo",
-      "visitas": 12
+      "visitas": 13
     },
     {
       "cidade": "Castanhal",
-      "visitas": 11
+      "visitas": 12
     },
     {
       "cidade": "Iturama",
-      "visitas": 11
+      "visitas": 12
     },
     {
       "cidade": "Joinville",
+      "visitas": 12
+    },
+    {
+      "cidade": "Guarulhos",
       "visitas": 11
     },
     {
-      "cidade": "Sao Luis",
+      "cidade": "Nilopolis",
       "visitas": 11
     },
     {
-      "cidade": "Andradina",
+      "cidade": "Piracicaba",
+      "visitas": 11
+    },
+    {
+      "cidade": "Porto Alegre",
+      "visitas": 11
+    },
+    {
+      "cidade": "Sarandi",
+      "visitas": 11
+    },
+    {
+      "cidade": "Barueri",
       "visitas": 10
     },
     {
       "cidade": "Bauru",
       "visitas": 10
-    },
-    {
-      "cidade": "Piracicaba",
-      "visitas": 10
-    },
-    {
-      "cidade": "Santa Rita",
-      "visitas": 10
-    },
-    {
-      "cidade": "Cotia",
-      "visitas": 9
     },
     {
       "cidade": "Dracena",
@@ -267,27 +267,27 @@
       "visitas": 9
     },
     {
-      "cidade": "Vila Velha",
+      "cidade": "Mesquita",
       "visitas": 9
     },
     {
-      "cidade": "Barueri",
-      "visitas": 8
-    },
-    {
-      "cidade": "Maceio",
-      "visitas": 8
-    },
-    {
-      "cidade": "Mesquita",
-      "visitas": 8
-    },
-    {
       "cidade": "Osasco",
+      "visitas": 9
+    },
+    {
+      "cidade": "Presidente Prudente",
+      "visitas": 9
+    },
+    {
+      "cidade": "Sao Jose dos Campos",
+      "visitas": 9
+    },
+    {
+      "cidade": "Americana",
       "visitas": 8
     },
     {
-      "cidade": "Porto Alegre",
+      "cidade": "Cotia",
       "visitas": 8
     },
     {
@@ -295,40 +295,32 @@
       "visitas": 8
     },
     {
-      "cidade": "Sao Jose dos Campos",
-      "visitas": 8
-    },
-    {
-      "cidade": "Sarandi",
-      "visitas": 8
-    },
-    {
-      "cidade": "Sorocaba",
-      "visitas": 8
-    },
-    {
-      "cidade": "Embu",
-      "visitas": 7
-    },
-    {
-      "cidade": "Presidente Prudente",
-      "visitas": 7
-    },
-    {
       "cidade": "Ribeirao Preto",
-      "visitas": 7
+      "visitas": 8
     },
     {
-      "cidade": "Americana",
-      "visitas": 6
+      "cidade": "Santana de Parnaiba",
+      "visitas": 8
+    },
+    {
+      "cidade": "Vila Velha",
+      "visitas": 8
+    },
+    {
+      "cidade": "Andradina",
+      "visitas": 7
     },
     {
       "cidade": "Bayeux",
-      "visitas": 6
+      "visitas": 7
     },
     {
-      "cidade": "Botucatu",
-      "visitas": 6
+      "cidade": "Jacobina",
+      "visitas": 7
+    },
+    {
+      "cidade": "Sorocaba",
+      "visitas": 7
     },
     {
       "cidade": "Cabedelo",
@@ -339,7 +331,11 @@
       "visitas": 6
     },
     {
-      "cidade": "Ilha Solteira",
+      "cidade": "Caraguatatuba",
+      "visitas": 6
+    },
+    {
+      "cidade": "Cascavel",
       "visitas": 6
     },
     {
@@ -347,7 +343,19 @@
       "visitas": 6
     },
     {
-      "cidade": "Jacobina",
+      "cidade": "Jundiai",
+      "visitas": 6
+    },
+    {
+      "cidade": "Maceio",
+      "visitas": 6
+    },
+    {
+      "cidade": "Osvaldo Cruz",
+      "visitas": 6
+    },
+    {
+      "cidade": "Presidente Venceslau",
       "visitas": 6
     },
     {
@@ -359,7 +367,11 @@
       "visitas": 6
     },
     {
-      "cidade": "Santana de Parnaiba",
+      "cidade": "Santo Anastacio",
+      "visitas": 6
+    },
+    {
+      "cidade": "Suzano",
       "visitas": 6
     },
     {
@@ -367,19 +379,27 @@
       "visitas": 6
     },
     {
+      "cidade": "Vitoria",
+      "visitas": 6
+    },
+    {
+      "cidade": "Vitoria da Conquista",
+      "visitas": 6
+    },
+    {
       "cidade": "Braganca Paulista",
       "visitas": 5
     },
     {
-      "cidade": "Cascavel",
+      "cidade": "Carapicuiba",
       "visitas": 5
     },
     {
-      "cidade": "Franca",
+      "cidade": "Embu",
       "visitas": 5
     },
     {
-      "cidade": "Indaiatuba",
+      "cidade": "Ilha Solteira",
       "visitas": 5
     },
     {
@@ -387,43 +407,19 @@
       "visitas": 5
     },
     {
+      "cidade": "Itaquaquecetuba",
+      "visitas": 5
+    },
+    {
       "cidade": "Itatiba",
       "visitas": 5
     },
     {
-      "cidade": "Japeri",
-      "visitas": 5
-    },
-    {
-      "cidade": "Jundiai",
-      "visitas": 5
-    },
-    {
-      "cidade": "Macapa",
-      "visitas": 5
-    },
-    {
-      "cidade": "Osvaldo Cruz",
-      "visitas": 5
-    },
-    {
-      "cidade": "Paranhos",
-      "visitas": 5
-    },
-    {
-      "cidade": "Presidente Venceslau",
+      "cidade": "New York",
       "visitas": 5
     },
     {
       "cidade": "Santarem",
-      "visitas": 5
-    },
-    {
-      "cidade": "Sobral",
-      "visitas": 5
-    },
-    {
-      "cidade": "Suzano",
       "visitas": 5
     },
     {
@@ -435,23 +431,15 @@
       "visitas": 5
     },
     {
-      "cidade": "Vitoria da Conquista",
+      "cidade": "Votuporanga",
       "visitas": 5
     },
     {
-      "cidade": "Asuncion",
+      "cidade": "Birigui",
       "visitas": 4
     },
     {
-      "cidade": "Breves",
-      "visitas": 4
-    },
-    {
-      "cidade": "Caraguatatuba",
-      "visitas": 4
-    },
-    {
-      "cidade": "Carapicuiba",
+      "cidade": "Botucatu",
       "visitas": 4
     },
     {
@@ -463,15 +451,19 @@
       "visitas": 4
     },
     {
-      "cidade": "Itaquaquecetuba",
+      "cidade": "Franco da Rocha",
       "visitas": 4
     },
     {
-      "cidade": "Jales",
+      "cidade": "Indaiatuba",
       "visitas": 4
     },
     {
-      "cidade": "Juiz de Fora",
+      "cidade": "Itaguai",
+      "visitas": 4
+    },
+    {
+      "cidade": "Japeri",
       "visitas": 4
     },
     {
@@ -479,7 +471,11 @@
       "visitas": 4
     },
     {
-      "cidade": "New York",
+      "cidade": "Macapa",
+      "visitas": 4
+    },
+    {
+      "cidade": "Paranhos",
       "visitas": 4
     },
     {
@@ -487,19 +483,15 @@
       "visitas": 4
     },
     {
-      "cidade": "Santo Anastacio",
-      "visitas": 4
-    },
-    {
       "cidade": "Sao Jose de Ribamar",
       "visitas": 4
     },
     {
-      "cidade": "Sinop",
+      "cidade": "Sobral",
       "visitas": 4
     },
     {
-      "cidade": "Vitoria",
+      "cidade": "Teodoro Sampaio",
       "visitas": 4
     },
     {
@@ -515,11 +507,7 @@
       "visitas": 3
     },
     {
-      "cidade": "Barcarena",
-      "visitas": 3
-    },
-    {
-      "cidade": "Birigui",
+      "cidade": "Asuncion",
       "visitas": 3
     },
     {
@@ -527,11 +515,7 @@
       "visitas": 3
     },
     {
-      "cidade": "Castilho",
-      "visitas": 3
-    },
-    {
-      "cidade": "Franco da Rocha",
+      "cidade": "Cajamar",
       "visitas": 3
     },
     {
@@ -539,15 +523,15 @@
       "visitas": 3
     },
     {
-      "cidade": "Itaguai",
+      "cidade": "Itu",
       "visitas": 3
     },
     {
-      "cidade": "Jequie",
+      "cidade": "Jales",
       "visitas": 3
     },
     {
-      "cidade": "Mairipora",
+      "cidade": "Juiz de Fora",
       "visitas": 3
     },
     {
@@ -555,7 +539,11 @@
       "visitas": 3
     },
     {
-      "cidade": "Maracanau",
+      "cidade": "Miami",
+      "visitas": 3
+    },
+    {
+      "cidade": "Mogi das Cruzes",
       "visitas": 3
     },
     {
@@ -563,19 +551,15 @@
       "visitas": 3
     },
     {
-      "cidade": "Penapolis",
-      "visitas": 3
-    },
-    {
-      "cidade": "Pereira Barreto",
-      "visitas": 3
-    },
-    {
       "cidade": "Porto Seguro",
       "visitas": 3
     },
     {
-      "cidade": "Promissao",
+      "cidade": "Salto",
+      "visitas": 3
+    },
+    {
+      "cidade": "Santa Cruz De La Sierra",
       "visitas": 3
     },
     {
@@ -591,15 +575,15 @@
       "visitas": 3
     },
     {
+      "cidade": "Sao Jose dos Pinhais",
+      "visitas": 3
+    },
+    {
       "cidade": "Sao Lourenco da Serra",
       "visitas": 3
     },
     {
-      "cidade": "Serra",
-      "visitas": 3
-    },
-    {
-      "cidade": "Sumare",
+      "cidade": "Sinop",
       "visitas": 3
     },
     {
@@ -611,7 +595,11 @@
       "visitas": 3
     },
     {
-      "cidade": "Anapolis",
+      "cidade": "Abaetetuba",
+      "visitas": 2
+    },
+    {
+      "cidade": "Apucarana",
       "visitas": 2
     },
     {
@@ -619,15 +607,15 @@
       "visitas": 2
     },
     {
-      "cidade": "Aracatuba",
-      "visitas": 2
-    },
-    {
-      "cidade": "Atibaia",
-      "visitas": 2
-    },
-    {
       "cidade": "Bady Bassitt",
+      "visitas": 2
+    },
+    {
+      "cidade": "Balneario Camboriu",
+      "visitas": 2
+    },
+    {
+      "cidade": "Barcarena",
       "visitas": 2
     },
     {
@@ -639,10 +627,6 @@
       "visitas": 2
     },
     {
-      "cidade": "Cabo de Santo Agostinho",
-      "visitas": 2
-    },
-    {
       "cidade": "Cacapava",
       "visitas": 2
     },
@@ -651,15 +635,15 @@
       "visitas": 2
     },
     {
-      "cidade": "Candido Mota",
-      "visitas": 2
-    },
-    {
       "cidade": "Capao Bonito",
       "visitas": 2
     },
     {
       "cidade": "Capivari",
+      "visitas": 2
+    },
+    {
+      "cidade": "Castilho",
       "visitas": 2
     },
     {
@@ -675,7 +659,7 @@
       "visitas": 2
     },
     {
-      "cidade": "Contagem",
+      "cidade": "Embu-Guacu",
       "visitas": 2
     },
     {
@@ -683,7 +667,15 @@
       "visitas": 2
     },
     {
-      "cidade": "Francisco Morato",
+      "cidade": "Franca",
+      "visitas": 2
+    },
+    {
+      "cidade": "Guapimirim",
+      "visitas": 2
+    },
+    {
+      "cidade": "Guararema",
       "visitas": 2
     },
     {
@@ -703,11 +695,23 @@
       "visitas": 2
     },
     {
-      "cidade": "Itu",
+      "cidade": "Itajai",
+      "visitas": 2
+    },
+    {
+      "cidade": "Itapolis",
       "visitas": 2
     },
     {
       "cidade": "Jatai",
+      "visitas": 2
+    },
+    {
+      "cidade": "Jequie",
+      "visitas": 2
+    },
+    {
+      "cidade": "Ji-Parana",
       "visitas": 2
     },
     {
@@ -719,15 +723,15 @@
       "visitas": 2
     },
     {
-      "cidade": "Lencois Paulista",
+      "cidade": "Limeira",
       "visitas": 2
     },
     {
-      "cidade": "Lucas do Rio Verde",
+      "cidade": "Mairipora",
       "visitas": 2
     },
     {
-      "cidade": "Mariana",
+      "cidade": "Maraba",
       "visitas": 2
     },
     {
@@ -735,19 +739,11 @@
       "visitas": 2
     },
     {
-      "cidade": "Miami",
-      "visitas": 2
-    },
-    {
-      "cidade": "Mogi das Cruzes",
-      "visitas": 2
-    },
-    {
       "cidade": "Natal",
       "visitas": 2
     },
     {
-      "cidade": "Nova Odessa",
+      "cidade": "Nova Esperanca",
       "visitas": 2
     },
     {
@@ -763,23 +759,15 @@
       "visitas": 2
     },
     {
-      "cidade": "Palmas",
-      "visitas": 2
-    },
-    {
-      "cidade": "Para de Minas",
-      "visitas": 2
-    },
-    {
-      "cidade": "Paulinia",
-      "visitas": 2
-    },
-    {
-      "cidade": "Pindamonhangaba",
-      "visitas": 2
-    },
-    {
       "cidade": "Pirassununga",
+      "visitas": 2
+    },
+    {
+      "cidade": "Poa",
+      "visitas": 2
+    },
+    {
+      "cidade": "Promissao",
       "visitas": 2
     },
     {
@@ -787,142 +775,150 @@
       "visitas": 2
     },
     {
-      "cidade": "Quixeramobim",
-      "visitas": 2
-    },
-    {
-      "cidade": "Rio Claro",
-      "visitas": 2
-    },
-    {
       "cidade": "Rio Verde",
       "visitas": 2
     },
     {
-      "cidade": "Salto",
+      "cidade": "Salinopolis",
+      "visitas": 2
+    },
+    {
+      "cidade": "Santo Antonio de Padua",
+      "visitas": 2
+    },
+    {
+      "cidade": "Sao Goncalo",
+      "visitas": 2
+    },
+    {
+      "cidade": "Sao Joao da Boa Vista",
+      "visitas": 2
+    },
+    {
+      "cidade": "Sao Jose",
       "visitas": 2
     }
   ],
   "mes": [
     {
       "cidade": "Campo Grande",
-      "visitas": 19747
+      "visitas": 20105
     },
     {
       "cidade": "Sao Paulo",
-      "visitas": 2859
+      "visitas": 2878
     },
     {
       "cidade": "Dourados",
-      "visitas": 2599
+      "visitas": 2656
     },
     {
       "cidade": "Tres Lagoas",
-      "visitas": 1230
-    },
-    {
-      "cidade": "Joao Pessoa",
-      "visitas": 1138
+      "visitas": 1246
     },
     {
       "cidade": "Brasilia",
-      "visitas": 1135
+      "visitas": 1162
+    },
+    {
+      "cidade": "Joao Pessoa",
+      "visitas": 1156
     },
     {
       "cidade": "Belem",
-      "visitas": 1044
+      "visitas": 1057
     },
     {
       "cidade": "Ponta Pora",
-      "visitas": 660
+      "visitas": 672
     },
     {
       "cidade": "Rio de Janeiro",
-      "visitas": 631
+      "visitas": 635
     },
     {
       "cidade": "Ananindeua",
-      "visitas": 614
+      "visitas": 632
     },
     {
       "cidade": "Aquidauana",
-      "visitas": 612
+      "visitas": 625
     },
     {
       "cidade": "Corumba",
-      "visitas": 600
+      "visitas": 620
     },
     {
       "cidade": "Nova Andradina",
-      "visitas": 450
+      "visitas": 469
     },
     {
       "cidade": "Recife",
-      "visitas": 373
+      "visitas": 384
     },
     {
       "cidade": "Sidrolandia",
-      "visitas": 350
+      "visitas": 361
     },
     {
       "cidade": "Navirai",
-      "visitas": 317
+      "visitas": 325
     },
     {
       "cidade": "Paranaiba",
-      "visitas": 290
+      "visitas": 297
     },
     {
       "cidade": "Bonito",
-      "visitas": 265
+      "visitas": 275
     },
     {
       "cidade": "Chapadao do Sul",
-      "visitas": 262
-    },
-    {
-      "cidade": "Curitiba",
-      "visitas": 235
+      "visitas": 263
     },
     {
       "cidade": "Amambai",
-      "visitas": 231
+      "visitas": 240
     },
     {
-      "cidade": "Jardim",
-      "visitas": 194
+      "cidade": "Curitiba",
+      "visitas": 240
     },
     {
       "cidade": "Nova Iguacu",
       "visitas": 194
     },
     {
+      "cidade": "Jardim",
+      "visitas": 193
+    },
+    {
       "cidade": "Guaira",
-      "visitas": 178
+      "visitas": 187
     },
     {
       "cidade": "Ivinhema",
-      "visitas": 162
+      "visitas": 167
     },
     {
       "cidade": "Campinas",
-      "visitas": 143
+      "visitas": 145
     },
     {
       "cidade": "Bataguassu",
-      "visitas": 135
+      "visitas": 144
     },
     {
       "cidade": "Maringa",
-      "visitas": 133
+      "visitas": 136
     },
     {
       "cidade": "Caarapo",
-      "visitas": 128
+      "visitas": 133
     },
     {
       "cidade": "Santo Andre",
-      "visitas": 107
+      "visitas": 108
     },
     {
       "cidade": "Goiania",
@@ -930,51 +926,55 @@
     },
     {
       "cidade": "Salvador",
-      "visitas": 91
+      "visitas": 95
     },
     {
       "cidade": "Presidente Epitacio",
-      "visitas": 84
+      "visitas": 94
     },
     {
       "cidade": "Marituba",
-      "visitas": 78
+      "visitas": 84
     },
     {
       "cidade": "Sao Joao de Meriti",
-      "visitas": 77
-    },
-    {
-      "cidade": "Fortaleza",
-      "visitas": 73
-    },
-    {
-      "cidade": "Cuiaba",
-      "visitas": 72
+      "visitas": 78
     },
     {
       "cidade": "Juazeiro do Norte",
+      "visitas": 75
+    },
+    {
+      "cidade": "Cuiaba",
       "visitas": 71
     },
     {
       "cidade": "Frutal",
-      "visitas": 70
+      "visitas": 71
     },
     {
       "cidade": "Sao Jose do Rio Preto",
+      "visitas": 71
+    },
+    {
+      "cidade": "Fortaleza",
       "visitas": 70
+    },
+    {
+      "cidade": "Belo Horizonte",
+      "visitas": 55
     },
     {
       "cidade": "Guarulhos",
       "visitas": 55
     },
     {
-      "cidade": "Belo Horizonte",
-      "visitas": 53
+      "cidade": "Florianopolis",
+      "visitas": 54
     },
     {
-      "cidade": "Florianopolis",
-      "visitas": 53
+      "cidade": "Paranavai",
+      "visitas": 52
     },
     {
       "cidade": "Simoes Filho",
@@ -982,30 +982,26 @@
     },
     {
       "cidade": "Londrina",
-      "visitas": 49
-    },
-    {
-      "cidade": "Paranavai",
-      "visitas": 48
-    },
-    {
-      "cidade": "Andradina",
-      "visitas": 47
+      "visitas": 50
     },
     {
       "cidade": "Campo Mourao",
-      "visitas": 45
+      "visitas": 47
     },
     {
       "cidade": "Uberlandia",
       "visitas": 45
     },
     {
-      "cidade": "Iturama",
+      "cidade": "Nilopolis",
+      "visitas": 44
+    },
+    {
+      "cidade": "Andradina",
       "visitas": 43
     },
     {
-      "cidade": "Nilopolis",
+      "cidade": "Iturama",
       "visitas": 43
     },
     {
@@ -1013,7 +1009,19 @@
       "visitas": 41
     },
     {
+      "cidade": "Sao Luis",
+      "visitas": 40
+    },
+    {
       "cidade": "Presidente Prudente",
+      "visitas": 38
+    },
+    {
+      "cidade": "Castanhal",
+      "visitas": 37
+    },
+    {
+      "cidade": "Itaperuna",
       "visitas": 37
     },
     {
@@ -1021,87 +1029,83 @@
       "visitas": 36
     },
     {
-      "cidade": "Castanhal",
-      "visitas": 36
-    },
-    {
-      "cidade": "Itaperuna",
-      "visitas": 36
-    },
-    {
-      "cidade": "Sao Luis",
-      "visitas": 36
-    },
-    {
       "cidade": "Sao Bernardo do Campo",
-      "visitas": 34
+      "visitas": 35
+    },
+    {
+      "cidade": "Joinville",
+      "visitas": 31
+    },
+    {
+      "cidade": "Porto Alegre",
+      "visitas": 31
+    },
+    {
+      "cidade": "Bauru",
+      "visitas": 30
     },
     {
       "cidade": "Duque de Caxias",
       "visitas": 30
     },
     {
-      "cidade": "Porto Alegre",
+      "cidade": "Santa Rita",
       "visitas": 30
-    },
-    {
-      "cidade": "Santo Anastacio",
-      "visitas": 30
-    },
-    {
-      "cidade": "Bauru",
-      "visitas": 29
-    },
-    {
-      "cidade": "Joinville",
-      "visitas": 29
     },
     {
       "cidade": "Rondonopolis",
-      "visitas": 28
+      "visitas": 29
     },
     {
-      "cidade": "Santa Rita",
-      "visitas": 26
+      "cidade": "Santo Anastacio",
+      "visitas": 29
     },
     {
       "cidade": "Barueri",
-      "visitas": 25
+      "visitas": 26
     },
     {
       "cidade": "Indaiatuba",
-      "visitas": 24
+      "visitas": 25
     },
     {
       "cidade": "Vila Velha",
       "visitas": 24
     },
     {
-      "cidade": "Porto Velho",
+      "cidade": "Ribeirao Preto",
+      "visitas": 22
+    },
+    {
+      "cidade": "Sarandi",
+      "visitas": 22
+    },
+    {
+      "cidade": "Sorocaba",
       "visitas": 22
     },
     {
       "cidade": "Sao Jose dos Campos",
-      "visitas": 22
+      "visitas": 21
     },
     {
       "cidade": "Manaus",
-      "visitas": 21
+      "visitas": 20
     },
     {
-      "cidade": "Ribeirao Preto",
-      "visitas": 21
+      "cidade": "Porto Velho",
+      "visitas": 20
     },
     {
-      "cidade": "Sarandi",
-      "visitas": 21
+      "cidade": "Braganca Paulista",
+      "visitas": 19
     },
     {
-      "cidade": "Sorocaba",
-      "visitas": 21
+      "cidade": "Dracena",
+      "visitas": 19
     },
     {
-      "cidade": "Jundiai",
+      "cidade": "Jacobina",
       "visitas": 19
     },
     {
@@ -1109,28 +1113,12 @@
       "visitas": 19
     },
     {
-      "cidade": "Braganca Paulista",
-      "visitas": 18
-    },
-    {
-      "cidade": "Cascavel",
-      "visitas": 18
-    },
-    {
-      "cidade": "Dracena",
-      "visitas": 18
-    },
-    {
-      "cidade": "Jacobina",
-      "visitas": 18
-    },
-    {
-      "cidade": "Asuncion",
-      "visitas": 17
-    },
-    {
       "cidade": "Bayeux",
-      "visitas": 17
+      "visitas": 18
+    },
+    {
+      "cidade": "Jundiai",
+      "visitas": 18
     },
     {
       "cidade": "Botucatu",
@@ -1153,15 +1141,15 @@
       "visitas": 17
     },
     {
-      "cidade": "Campina Grande",
+      "cidade": "Americana",
       "visitas": 16
     },
     {
-      "cidade": "Cotia",
+      "cidade": "Asuncion",
       "visitas": 16
     },
     {
-      "cidade": "Foz do Iguacu",
+      "cidade": "Cascavel",
       "visitas": 16
     },
     {
@@ -1173,11 +1161,35 @@
       "visitas": 16
     },
     {
-      "cidade": "Americana",
+      "cidade": "Vitoria",
+      "visitas": 16
+    },
+    {
+      "cidade": "Campina Grande",
       "visitas": 15
     },
     {
-      "cidade": "Ilha Solteira",
+      "cidade": "Cotia",
+      "visitas": 15
+    },
+    {
+      "cidade": "Foz do Iguacu",
+      "visitas": 15
+    },
+    {
+      "cidade": "Itaquaquecetuba",
+      "visitas": 15
+    },
+    {
+      "cidade": "Mesquita",
+      "visitas": 15
+    },
+    {
+      "cidade": "Presidente Venceslau",
+      "visitas": 15
+    },
+    {
+      "cidade": "Santana de Parnaiba",
       "visitas": 15
     },
     {
@@ -1185,11 +1197,11 @@
       "visitas": 15
     },
     {
-      "cidade": "Vitoria",
+      "cidade": "Valinhos",
       "visitas": 15
     },
     {
-      "cidade": "Barcarena",
+      "cidade": "Cabedelo",
       "visitas": 14
     },
     {
@@ -1197,7 +1209,7 @@
       "visitas": 14
     },
     {
-      "cidade": "Itaquaquecetuba",
+      "cidade": "Ilha Solteira",
       "visitas": 14
     },
     {
@@ -1209,11 +1221,7 @@
       "visitas": 14
     },
     {
-      "cidade": "Mesquita",
-      "visitas": 14
-    },
-    {
-      "cidade": "Presidente Venceslau",
+      "cidade": "Mogi das Cruzes",
       "visitas": 14
     },
     {
@@ -1221,23 +1229,19 @@
       "visitas": 14
     },
     {
-      "cidade": "Sinop",
-      "visitas": 14
-    },
-    {
       "cidade": "Sobral",
       "visitas": 14
     },
     {
-      "cidade": "Cabedelo",
+      "cidade": "Barcarena",
       "visitas": 13
     },
     {
-      "cidade": "Itajai",
+      "cidade": "Feira de Santana",
       "visitas": 13
     },
     {
-      "cidade": "Mogi das Cruzes",
+      "cidade": "Jales",
       "visitas": 13
     },
     {
@@ -1249,23 +1253,15 @@
       "visitas": 13
     },
     {
-      "cidade": "Santana de Parnaiba",
+      "cidade": "Sinop",
       "visitas": 13
-    },
-    {
-      "cidade": "Valinhos",
-      "visitas": 13
-    },
-    {
-      "cidade": "Feira de Santana",
-      "visitas": 12
-    },
-    {
-      "cidade": "Jales",
-      "visitas": 12
     },
     {
       "cidade": "Suzano",
+      "visitas": 13
+    },
+    {
+      "cidade": "Itajai",
       "visitas": 12
     },
     {
@@ -1273,7 +1269,11 @@
       "visitas": 11
     },
     {
-      "cidade": "Santa Isabel",
+      "cidade": "Embu",
+      "visitas": 11
+    },
+    {
+      "cidade": "Japeri",
       "visitas": 11
     },
     {
@@ -1285,15 +1285,7 @@
       "visitas": 10
     },
     {
-      "cidade": "Embu",
-      "visitas": 10
-    },
-    {
       "cidade": "Greerton",
-      "visitas": 10
-    },
-    {
-      "cidade": "Japeri",
       "visitas": 10
     },
     {
@@ -1305,19 +1297,15 @@
       "visitas": 10
     },
     {
-      "cidade": "Olimpia",
+      "cidade": "Sao Jose dos Pinhais",
       "visitas": 10
-    },
-    {
-      "cidade": "Paranhos",
-      "visitas": 10
-    },
-    {
-      "cidade": "Altamira",
-      "visitas": 9
     },
     {
       "cidade": "Boa Vista",
+      "visitas": 9
+    },
+    {
+      "cidade": "Caraguatatuba",
       "visitas": 9
     },
     {
@@ -1337,7 +1325,19 @@
       "visitas": 9
     },
     {
+      "cidade": "New York",
+      "visitas": 9
+    },
+    {
       "cidade": "Niteroi",
+      "visitas": 9
+    },
+    {
+      "cidade": "Olimpia",
+      "visitas": 9
+    },
+    {
+      "cidade": "Osvaldo Cruz",
       "visitas": 9
     },
     {
@@ -1349,16 +1349,16 @@
       "visitas": 9
     },
     {
-      "cidade": "Sao Carlos",
+      "cidade": "Sao Joao da Boa Vista",
       "visitas": 9
     },
     {
-      "cidade": "Sao Jose dos Pinhais",
-      "visitas": 9
+      "cidade": "Abaetetuba",
+      "visitas": 8
     },
     {
-      "cidade": "Umuarama",
-      "visitas": 9
+      "cidade": "Altamira",
+      "visitas": 8
     },
     {
       "cidade": "Amparo",
@@ -1377,7 +1377,19 @@
       "visitas": 8
     },
     {
+      "cidade": "Araraquara",
+      "visitas": 8
+    },
+    {
+      "cidade": "Barretos",
+      "visitas": 8
+    },
+    {
       "cidade": "Blumenau",
+      "visitas": 8
+    },
+    {
+      "cidade": "Cajamar",
       "visitas": 8
     },
     {
@@ -1385,11 +1397,19 @@
       "visitas": 8
     },
     {
-      "cidade": "New York",
+      "cidade": "Carapicuiba",
       "visitas": 8
     },
     {
-      "cidade": "Osvaldo Cruz",
+      "cidade": "Miami",
+      "visitas": 8
+    },
+    {
+      "cidade": "Paranhos",
+      "visitas": 8
+    },
+    {
+      "cidade": "Santa Isabel",
       "visitas": 8
     },
     {
@@ -1397,7 +1417,7 @@
       "visitas": 8
     },
     {
-      "cidade": "Sao Joao da Boa Vista",
+      "cidade": "Sao Carlos",
       "visitas": 8
     },
     {
@@ -1413,23 +1433,23 @@
       "visitas": 8
     },
     {
-      "cidade": "Valenca",
+      "cidade": "Umuarama",
       "visitas": 8
     },
     {
-      "cidade": "Abaetetuba",
-      "visitas": 7
+      "cidade": "Valenca",
+      "visitas": 8
     },
     {
       "cidade": "Aracaju",
       "visitas": 7
     },
     {
-      "cidade": "Araraquara",
+      "cidade": "Balneario Camboriu",
       "visitas": 7
     },
     {
-      "cidade": "Barretos",
+      "cidade": "Birigui",
       "visitas": 7
     },
     {
@@ -1449,19 +1469,11 @@
       "visitas": 7
     },
     {
-      "cidade": "Caraguatatuba",
-      "visitas": 7
-    },
-    {
-      "cidade": "Carapicuiba",
+      "cidade": "Franco da Rocha",
       "visitas": 7
     },
     {
       "cidade": "Itaguai",
-      "visitas": 7
-    },
-    {
-      "cidade": "Jau",
       "visitas": 7
     },
     {
@@ -1473,15 +1485,11 @@
       "visitas": 7
     },
     {
-      "cidade": "Miami",
+      "cidade": "Poa",
       "visitas": 7
     },
     {
-      "cidade": "Primavera do Leste",
-      "visitas": 7
-    },
-    {
-      "cidade": "Rio Branco",
+      "cidade": "Santa Cruz De La Sierra",
       "visitas": 7
     },
     {
@@ -1489,31 +1497,31 @@
       "visitas": 7
     },
     {
-      "cidade": "Balneario Camboriu",
-      "visitas": 6
+      "cidade": "Toledo",
+      "visitas": 7
     },
     {
-      "cidade": "Birigui",
-      "visitas": 6
+      "cidade": "Uberaba",
+      "visitas": 7
     },
     {
-      "cidade": "Cajamar",
-      "visitas": 6
-    },
-    {
-      "cidade": "Caucaia",
-      "visitas": 6
+      "cidade": "Votuporanga",
+      "visitas": 7
     },
     {
       "cidade": "Caxias do Sul",
       "visitas": 6
     },
     {
-      "cidade": "Franco da Rocha",
+      "cidade": "Cubatao",
       "visitas": 6
     },
     {
       "cidade": "Lagarto",
+      "visitas": 6
+    },
+    {
+      "cidade": "Limeira",
       "visitas": 6
     },
     {
@@ -1525,23 +1533,27 @@
       "visitas": 6
     },
     {
-      "cidade": "Piedade",
-      "visitas": 6
-    },
-    {
-      "cidade": "Poa",
-      "visitas": 6
-    },
-    {
       "cidade": "Porto Seguro",
       "visitas": 6
     },
     {
-      "cidade": "Santa Cruz De La Sierra",
+      "cidade": "Primavera do Leste",
       "visitas": 6
     },
     {
-      "cidade": "Sao Goncalo",
+      "cidade": "Rio Branco",
+      "visitas": 6
+    },
+    {
+      "cidade": "Rio Claro",
+      "visitas": 6
+    },
+    {
+      "cidade": "Rio Verde",
+      "visitas": 6
+    },
+    {
+      "cidade": "Salto",
       "visitas": 6
     },
     {
@@ -1550,14 +1562,6 @@
     },
     {
       "cidade": "Teresina",
-      "visitas": 6
-    },
-    {
-      "cidade": "Toledo",
-      "visitas": 6
-    },
-    {
-      "cidade": "Uberaba",
       "visitas": 6
     },
     {
@@ -1573,94 +1577,86 @@
       "visitas": 5
     },
     {
+      "cidade": "Campos do Jordao",
+      "visitas": 5
+    },
+    {
       "cidade": "Capitan Carmelo Peralta",
       "visitas": 5
     },
     {
-      "cidade": "Contagem",
+      "cidade": "Caucaia",
       "visitas": 5
     },
     {
-      "cidade": "Cubatao",
-      "visitas": 5
-    },
-    {
-      "cidade": "Encarnacion",
-      "visitas": 5
-    },
-    {
-      "cidade": "Iguatu",
-      "visitas": 5
-    },
-    {
-      "cidade": "Itapema",
+      "cidade": "Embu-Guacu",
       "visitas": 5
     }
   ],
   "ano": [
     {
       "cidade": "Campo Grande",
-      "visitas": 108403
+      "visitas": 108451
     },
     {
       "cidade": "Brasilia",
-      "visitas": 25393
+      "visitas": 25374
     },
     {
       "cidade": "Sao Paulo",
-      "visitas": 20435
+      "visitas": 20448
     },
     {
       "cidade": "Dourados",
-      "visitas": 19064
+      "visitas": 19090
     },
     {
       "cidade": "Tres Lagoas",
-      "visitas": 8066
+      "visitas": 8073
     },
     {
       "cidade": "Goiania",
-      "visitas": 6872
+      "visitas": 6857
     },
     {
       "cidade": "Ponta Pora",
-      "visitas": 5741
+      "visitas": 5739
     },
     {
       "cidade": "Rio Branco",
-      "visitas": 5213
+      "visitas": 5198
     },
     {
       "cidade": "Corumba",
-      "visitas": 4295
+      "visitas": 4309
     },
     {
       "cidade": "Aquidauana",
-      "visitas": 4213
+      "visitas": 4222
     },
     {
       "cidade": "Joao Pessoa",
-      "visitas": 3928
+      "visitas": 3929
     },
     {
       "cidade": "Belem",
-      "visitas": 3605
+      "visitas": 3614
     },
     {
       "cidade": "Rio de Janeiro",
-      "visitas": 3409
+      "visitas": 3413
     },
     {
       "cidade": "Nova Andradina",
-      "visitas": 2906
+      "visitas": 2911
     },
     {
       "cidade": "Sidrolandia",
-      "visitas": 2560
+      "visitas": 2565
     },
     {
       "cidade": "Campinas",
-      "visitas": 2520
+      "visitas": 2525
     },
     {
       "cidade": "Chapadao do Sul",
@@ -1668,79 +1664,79 @@
     },
     {
       "cidade": "Curitiba",
-      "visitas": 2329
+      "visitas": 2332
     },
     {
       "cidade": "Navirai",
-      "visitas": 2222
+      "visitas": 2232
     },
     {
       "cidade": "Paranaiba",
-      "visitas": 2094
+      "visitas": 2097
     },
     {
       "cidade": "Ananindeua",
-      "visitas": 2075
+      "visitas": 2080
     },
     {
       "cidade": "Bonito",
-      "visitas": 2045
+      "visitas": 2049
     },
     {
       "cidade": "Recife",
-      "visitas": 1709
+      "visitas": 1713
     },
     {
       "cidade": "Porto Velho",
-      "visitas": 1534
+      "visitas": 1529
     },
     {
       "cidade": "Ivinhema",
-      "visitas": 1382
+      "visitas": 1377
     },
     {
       "cidade": "Jardim",
-      "visitas": 1380
+      "visitas": 1377
     },
     {
       "cidade": "Amambai",
-      "visitas": 1251
+      "visitas": 1256
     },
     {
       "cidade": "Juiz de Fora",
       "visitas": 987
     },
     {
-      "cidade": "Sao Jose do Rio Preto",
+      "cidade": "Presidente Epitacio",
       "visitas": 912
     },
     {
-      "cidade": "Presidente Epitacio",
-      "visitas": 907
-    },
-    {
-      "cidade": "Fortaleza",
-      "visitas": 879
+      "cidade": "Sao Jose do Rio Preto",
+      "visitas": 909
     },
     {
       "cidade": "Guaira",
+      "visitas": 883
+    },
+    {
+      "cidade": "Fortaleza",
       "visitas": 877
     },
     {
       "cidade": "Nova Iguacu",
-      "visitas": 839
+      "visitas": 841
     },
     {
       "cidade": "Cuiaba",
-      "visitas": 837
+      "visitas": 835
     },
     {
       "cidade": "Caarapo",
-      "visitas": 818
+      "visitas": 822
     },
     {
       "cidade": "Salvador",
-      "visitas": 762
+      "visitas": 767
     },
     {
       "cidade": "Florianopolis",
@@ -1752,11 +1748,11 @@
     },
     {
       "cidade": "Bataguassu",
-      "visitas": 702
+      "visitas": 708
     },
     {
       "cidade": "Belo Horizonte",
-      "visitas": 641
+      "visitas": 639
     },
     {
       "cidade": "Palmas",
@@ -1764,7 +1760,7 @@
     },
     {
       "cidade": "Frutal",
-      "visitas": 627
+      "visitas": 626
     },
     {
       "cidade": "Governador Valadares",
@@ -1772,51 +1768,51 @@
     },
     {
       "cidade": "Guarulhos",
-      "visitas": 482
+      "visitas": 481
     },
     {
       "cidade": "Bauru",
-      "visitas": 459
+      "visitas": 460
     },
     {
       "cidade": "Andradina",
-      "visitas": 457
+      "visitas": 456
     },
     {
       "cidade": "Uberlandia",
-      "visitas": 444
+      "visitas": 441
     },
     {
       "cidade": "Santo Andre",
-      "visitas": 425
+      "visitas": 426
     },
     {
       "cidade": "Porto Alegre",
-      "visitas": 417
+      "visitas": 419
     },
     {
       "cidade": "Marituba",
-      "visitas": 389
+      "visitas": 391
     },
     {
       "cidade": "Presidente Prudente",
-      "visitas": 382
+      "visitas": 381
     },
     {
       "cidade": "Maceio",
-      "visitas": 371
+      "visitas": 370
     },
     {
       "cidade": "Sao Joao de Meriti",
-      "visitas": 338
+      "visitas": 336
     },
     {
       "cidade": "Santo Anastacio",
-      "visitas": 331
+      "visitas": 333
     },
     {
       "cidade": "Juazeiro do Norte",
-      "visitas": 324
+      "visitas": 326
     },
     {
       "cidade": "Iturama",
@@ -1824,7 +1820,7 @@
     },
     {
       "cidade": "Sorocaba",
-      "visitas": 297
+      "visitas": 298
     },
     {
       "cidade": "Terra Roxa",
@@ -1832,15 +1828,15 @@
     },
     {
       "cidade": "Ribeirao Preto",
-      "visitas": 287
+      "visitas": 286
     },
     {
       "cidade": "Duque de Caxias",
-      "visitas": 266
+      "visitas": 265
     },
     {
       "cidade": "Nilopolis",
-      "visitas": 259
+      "visitas": 260
     },
     {
       "cidade": "Sao Bernardo do Campo",
@@ -1852,27 +1848,27 @@
     },
     {
       "cidade": "Sao Jose dos Campos",
-      "visitas": 254
+      "visitas": 255
     },
     {
       "cidade": "Joinville",
-      "visitas": 245
+      "visitas": 246
     },
     {
       "cidade": "Londrina",
-      "visitas": 240
+      "visitas": 241
     },
     {
       "cidade": "Castanhal",
-      "visitas": 232
+      "visitas": 233
     },
     {
       "cidade": "Paranavai",
-      "visitas": 229
+      "visitas": 232
     },
     {
       "cidade": "Sao Luis",
-      "visitas": 229
+      "visitas": 232
     },
     {
       "cidade": "Boa Vista",
@@ -1884,7 +1880,7 @@
     },
     {
       "cidade": "Barueri",
-      "visitas": 207
+      "visitas": 208
     },
     {
       "cidade": "Dracena",
@@ -1896,7 +1892,7 @@
     },
     {
       "cidade": "Asuncion",
-      "visitas": 194
+      "visitas": 193
     },
     {
       "cidade": "Penapolis",
@@ -1907,24 +1903,24 @@
       "visitas": 180
     },
     {
-      "cidade": "Simoes Filho",
+      "cidade": "Itu",
       "visitas": 179
     },
     {
-      "cidade": "Itu",
-      "visitas": 178
+      "cidade": "Simoes Filho",
+      "visitas": 179
     },
     {
       "cidade": "Botucatu",
       "visitas": 177
     },
     {
-      "cidade": "Cascavel",
-      "visitas": 174
+      "cidade": "Indaiatuba",
+      "visitas": 175
     },
     {
-      "cidade": "Indaiatuba",
-      "visitas": 174
+      "cidade": "Cascavel",
+      "visitas": 173
     },
     {
       "cidade": "Foz do Iguacu",
@@ -1932,14 +1928,14 @@
     },
     {
       "cidade": "Santos",
-      "visitas": 169
-    },
-    {
-      "cidade": "Osasco",
       "visitas": 168
     },
     {
       "cidade": "Jundiai",
+      "visitas": 167
+    },
+    {
+      "cidade": "Osasco",
       "visitas": 167
     },
     {
@@ -1959,12 +1955,12 @@
       "visitas": 162
     },
     {
-      "cidade": "Aracatuba",
-      "visitas": 160
+      "cidade": "Santa Rita",
+      "visitas": 162
     },
     {
-      "cidade": "Santa Rita",
-      "visitas": 159
+      "cidade": "Aracatuba",
+      "visitas": 160
     },
     {
       "cidade": "Suzano",
@@ -1976,11 +1972,11 @@
     },
     {
       "cidade": "Mogi das Cruzes",
-      "visitas": 146
+      "visitas": 148
     },
     {
       "cidade": "Cotia",
-      "visitas": 145
+      "visitas": 144
     },
     {
       "cidade": "Presidente Venceslau",
@@ -1992,15 +1988,15 @@
     },
     {
       "cidade": "Campo Mourao",
-      "visitas": 137
+      "visitas": 138
     },
     {
       "cidade": "Braganca Paulista",
-      "visitas": 130
+      "visitas": 131
     },
     {
       "cidade": "Vitoria",
-      "visitas": 127
+      "visitas": 128
     },
     {
       "cidade": "Olimpia",
@@ -2008,6 +2004,10 @@
     },
     {
       "cidade": "Jales",
+      "visitas": 121
+    },
+    {
+      "cidade": "Santana de Parnaiba",
       "visitas": 120
     },
     {
@@ -2019,8 +2019,8 @@
       "visitas": 118
     },
     {
-      "cidade": "Santana de Parnaiba",
-      "visitas": 118
+      "cidade": "Osvaldo Cruz",
+      "visitas": 115
     },
     {
       "cidade": "Sao Sebastiao",
@@ -2028,10 +2028,6 @@
     },
     {
       "cidade": "Itajai",
-      "visitas": 114
-    },
-    {
-      "cidade": "Osvaldo Cruz",
       "visitas": 114
     },
     {
@@ -2048,7 +2044,7 @@
     },
     {
       "cidade": "Sao Jose dos Pinhais",
-      "visitas": 107
+      "visitas": 108
     },
     {
       "cidade": "Americana",
@@ -2068,15 +2064,15 @@
     },
     {
       "cidade": "Balneario Camboriu",
-      "visitas": 100
+      "visitas": 101
     },
     {
       "cidade": "Piracicaba",
-      "visitas": 100
+      "visitas": 101
     },
     {
       "cidade": "Sao Joao da Boa Vista",
-      "visitas": 100
+      "visitas": 101
     },
     {
       "cidade": "Sinop",
@@ -2088,22 +2084,22 @@
     },
     {
       "cidade": "Cajamar",
-      "visitas": 97
+      "visitas": 99
     },
     {
       "cidade": "Caraguatatuba",
-      "visitas": 97
+      "visitas": 99
     },
     {
       "cidade": "Bayeux",
       "visitas": 96
     },
     {
-      "cidade": "Cabo Frio",
-      "visitas": 94
+      "cidade": "Feira de Santana",
+      "visitas": 95
     },
     {
-      "cidade": "Feira de Santana",
+      "cidade": "Cabo Frio",
       "visitas": 94
     },
     {
@@ -2112,42 +2108,42 @@
     },
     {
       "cidade": "Araraquara",
-      "visitas": 92
-    },
-    {
-      "cidade": "Niteroi",
-      "visitas": 90
+      "visitas": 93
     },
     {
       "cidade": "Porto Seguro",
       "visitas": 90
     },
     {
-      "cidade": "Paranhos",
+      "cidade": "Juquitiba",
       "visitas": 89
     },
     {
-      "cidade": "Juquitiba",
-      "visitas": 88
+      "cidade": "Niteroi",
+      "visitas": 89
     },
     {
       "cidade": "Barretos",
-      "visitas": 87
+      "visitas": 88
+    },
+    {
+      "cidade": "Paranhos",
+      "visitas": 88
     },
     {
       "cidade": "Toledo",
-      "visitas": 87
+      "visitas": 88
     },
     {
       "cidade": "Praia Grande",
       "visitas": 85
     },
     {
-      "cidade": "Paulinia",
-      "visitas": 83
+      "cidade": "Uberaba",
+      "visitas": 84
     },
     {
-      "cidade": "Uberaba",
+      "cidade": "Paulinia",
       "visitas": 83
     },
     {
@@ -2168,7 +2164,7 @@
     },
     {
       "cidade": "Abaetetuba",
-      "visitas": 79
+      "visitas": 78
     },
     {
       "cidade": "Santa Isabel",
@@ -2187,11 +2183,19 @@
       "visitas": 76
     },
     {
+      "cidade": "Salto",
+      "visitas": 76
+    },
+    {
+      "cidade": "Valinhos",
+      "visitas": 76
+    },
+    {
       "cidade": "Amparo",
       "visitas": 75
     },
     {
-      "cidade": "Salto",
+      "cidade": "Rio Claro",
       "visitas": 75
     },
     {
@@ -2201,14 +2205,6 @@
     {
       "cidade": "Ubatuba",
       "visitas": 75
-    },
-    {
-      "cidade": "Rio Claro",
-      "visitas": 74
-    },
-    {
-      "cidade": "Valinhos",
-      "visitas": 74
     },
     {
       "cidade": "Mesquita",
@@ -2236,7 +2232,7 @@
     },
     {
       "cidade": "Embu",
-      "visitas": 69
+      "visitas": 70
     },
     {
       "cidade": "Rio das Ostras",
@@ -2245,6 +2241,10 @@
     {
       "cidade": "Serra Negra",
       "visitas": 69
+    },
+    {
+      "cidade": "Campos do Jordao",
+      "visitas": 67
     },
     {
       "cidade": "Diadema",
@@ -2259,12 +2259,12 @@
       "visitas": 66
     },
     {
-      "cidade": "Campos do Jordao",
-      "visitas": 66
-    },
-    {
       "cidade": "Jacarei",
       "visitas": 65
+    },
+    {
+      "cidade": "Cubatao",
+      "visitas": 64
     },
     {
       "cidade": "Encarnacion",
@@ -2277,10 +2277,6 @@
     {
       "cidade": "Marica",
       "visitas": 64
-    },
-    {
-      "cidade": "Cubatao",
-      "visitas": 63
     },
     {
       "cidade": "Ponta Grossa",
@@ -2303,6 +2299,10 @@
       "visitas": 61
     },
     {
+      "cidade": "Rio Verde",
+      "visitas": 60
+    },
+    {
       "cidade": "Castilho",
       "visitas": 59
     },
@@ -2319,10 +2319,6 @@
       "visitas": 59
     },
     {
-      "cidade": "Rio Verde",
-      "visitas": 59
-    },
-    {
       "cidade": "Ibiuna",
       "visitas": 58
     },
@@ -2331,15 +2327,11 @@
       "visitas": 58
     },
     {
-      "cidade": "Cidade Ocidental",
-      "visitas": 57
-    },
-    {
-      "cidade": "Itapema",
-      "visitas": 57
-    },
-    {
       "cidade": "Miami",
+      "visitas": 58
+    },
+    {
+      "cidade": "Cidade Ocidental",
       "visitas": 57
     },
     {
@@ -2347,7 +2339,15 @@
       "visitas": 56
     },
     {
+      "cidade": "Carapicuiba",
+      "visitas": 56
+    },
+    {
       "cidade": "Caxias do Sul",
+      "visitas": 56
+    },
+    {
+      "cidade": "Itapema",
       "visitas": 56
     },
     {
@@ -2355,15 +2355,7 @@
       "visitas": 56
     },
     {
-      "cidade": "Carapicuiba",
-      "visitas": 55
-    },
-    {
       "cidade": "Caucaia",
-      "visitas": 55
-    },
-    {
-      "cidade": "Contagem",
       "visitas": 55
     },
     {
@@ -2375,16 +2367,20 @@
       "visitas": 55
     },
     {
-      "cidade": "Pindamonhangaba",
-      "visitas": 55
-    },
-    {
       "cidade": "Santa Izabel do Para",
       "visitas": 55
     },
     {
       "cidade": "Sao Jose",
       "visitas": 55
+    },
+    {
+      "cidade": "Votuporanga",
+      "visitas": 55
+    },
+    {
+      "cidade": "Contagem",
+      "visitas": 54
     },
     {
       "cidade": "Guaruja",
