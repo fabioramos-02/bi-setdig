@@ -1,16 +1,29 @@
 {
-  "dia": [],
+  "dia": [
+    {
+      "termo": "ipva",
+      "buscas": 5
+    }
+  ],
   "semana": [
     {
       "termo": "ipva",
-      "buscas": 17
-    },
-    {
-      "termo": "procon",
-      "buscas": 5
+      "buscas": 33
     },
     {
       "termo": "inscrição estadual",
+      "buscas": 6
+    },
+    {
+      "termo": "procon",
+      "buscas": 6
+    },
+    {
+      "termo": "servidor",
+      "buscas": 4
+    },
+    {
+      "termo": "itcd",
       "buscas": 2
     },
     {
@@ -18,7 +31,37 @@
       "buscas": 1
     },
     {
+      "termo": "fundação estadual jornalista luiz chagas de rádio e televisão",
+      "buscas": 1
+    },
+    {
       "termo": "habilitar ficha",
+      "buscas": 1
+    },
+    {
+      "termo": "substituição tributária",
+      "buscas": 1
+    },
+    {
+      "termo": "web email",
+      "buscas": 1
+    }
+  ],
+  "mes": [
+    {
+      "termo": "ipva",
+      "buscas": 16
+    },
+    {
+      "termo": "inscrição estadual",
+      "buscas": 4
+    },
+    {
+      "termo": "servidor",
+      "buscas": 4
+    },
+    {
+      "termo": "fundação estadual jornalista luiz chagas de rádio e televisão",
       "buscas": 1
     },
     {
@@ -26,23 +69,26 @@
       "buscas": 1
     },
     {
-      "termo": "substituição tributária",
+      "termo": "procon",
+      "buscas": 1
+    },
+    {
+      "termo": "web email",
       "buscas": 1
     }
   ],
-  "mes": [],
   "ano": [
     {
       "termo": "ipva",
-      "buscas": 35161
+      "buscas": 35177
     },
     {
       "termo": "inscrição estadual",
-      "buscas": 16098
+      "buscas": 16102
     },
     {
       "termo": "procon",
-      "buscas": 8061
+      "buscas": 8062
     },
     {
       "termo": "substituição tributária",
@@ -50,7 +96,7 @@
     },
     {
       "termo": "itcd",
-      "buscas": 2283
+      "buscas": 2284
     },
     {
       "termo": "cidadão",
@@ -62,7 +108,7 @@
     },
     {
       "termo": "servidor",
-      "buscas": 1370
+      "buscas": 1374
     },
     {
       "termo": "empresa",
@@ -98,7 +144,7 @@
     },
     {
       "termo": "fundação estadual jornalista luiz chagas de rádio e televisão",
-      "buscas": 178
+      "buscas": 179
     },
     {
       "termo": "gestão pública",
@@ -106,7 +152,7 @@
     },
     {
       "termo": "web email",
-      "buscas": 152
+      "buscas": 153
     },
     {
       "termo": "boletim",

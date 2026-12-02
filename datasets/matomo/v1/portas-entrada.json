@@ -2,149 +2,149 @@
   "dia": [
     {
       "pagina": "/",
-      "entradas": 202
+      "entradas": 200
     },
     {
       "pagina": "/workspace",
-      "entradas": 40
+      "entradas": 35
     },
     {
       "pagina": "/workspace/minha-area/meus-sistemas",
-      "entradas": 10
+      "entradas": 13
+    },
+    {
+      "pagina": "/financas-e-impostos/ipva-consulta-de-debito54/",
+      "entradas": 11
+    },
+    {
+      "pagina": "/orgao/detrandepartamento-estadual-de-transito-de-mato-grosso-do-sul151/8",
+      "entradas": 9
+    },
+    {
+      "pagina": "/buscar/q=ipva",
+      "entradas": 5
     },
     {
       "pagina": "/transito-e-transportes/emitir-guia-de-licenciamento-anual100/",
       "entradas": 5
     },
     {
-      "pagina": "/financas-e-impostos/ipva-consulta-de-debito54/",
+      "pagina": "/financas-e-impostos/ipva-reducao-do-ipva-para-proprietario-ou-possuidor-paraplegico-ou-portador-de-deficiencia-fisica104/",
       "entradas": 4
     },
     {
-      "pagina": "/orgao/detrandepartamento-estadual-de-transito-de-mato-grosso-do-sul151/8",
+      "pagina": "/orgao/escolagovfundacao-escola-de-governo22/servicos",
       "entradas": 4
-    },
-    {
-      "pagina": "/financas-e-impostos/documento-de-arrecadacao-do-estado-de-mato-grosso-do-sul-daems-emissao5/",
-      "entradas": 3
-    },
-    {
-      "pagina": "/orgao/ageprevagencia-de-previdencia-social-de-mato-grosso-do-sul65/servicos",
-      "entradas": 2
-    },
-    {
-      "pagina": "/orgao/agraeragencia-de-desenvolvimento-agrario-e-extensao-rural-de-mato-grosso-do-sul71/servicos",
-      "entradas": 2
     },
     {
       "pagina": "/orgao/cbmmscorpo-de-bombeiros-militar109/servicos",
-      "entradas": 2
+      "entradas": 3
     }
   ],
   "semana": [
     {
       "pagina": "/",
-      "entradas": 1063
+      "entradas": 1906
+    },
+    {
+      "pagina": "/workspace",
+      "entradas": 474
+    },
+    {
+      "pagina": "/orgao/detrandepartamento-estadual-de-transito-de-mato-grosso-do-sul151/8",
+      "entradas": 109
+    },
+    {
+      "pagina": "/financas-e-impostos/ipva-consulta-de-debito54/",
+      "entradas": 105
+    },
+    {
+      "pagina": "/workspace/minha-area/meus-sistemas",
+      "entradas": 102
+    },
+    {
+      "pagina": "/transito-e-transportes/emitir-guia-de-licenciamento-anual100/",
+      "entradas": 58
+    },
+    {
+      "pagina": "/orgao/cbmmscorpo-de-bombeiros-militar109/servicos",
+      "entradas": 39
+    },
+    {
+      "pagina": "/orgao/sefaz-mssecretaria-de-estado-de-fazenda-de-mato-grosso-do-sul87/servicos",
+      "entradas": 36
+    },
+    {
+      "pagina": "/orgao/escolagovfundacao-escola-de-governo22/servicos",
+      "entradas": 35
+    },
+    {
+      "pagina": "/buscar/q=ipva",
+      "entradas": 33
+    }
+  ],
+  "mes": [
+    {
+      "pagina": "/",
+      "entradas": 1045
     },
     {
       "pagina": "/workspace",
       "entradas": 257
     },
     {
-      "pagina": "/orgao/detrandepartamento-estadual-de-transito-de-mato-grosso-do-sul151/8",
-      "entradas": 51
+      "pagina": "/financas-e-impostos/ipva-consulta-de-debito54/",
+      "entradas": 67
     },
     {
       "pagina": "/workspace/minha-area/meus-sistemas",
-      "entradas": 49
+      "entradas": 63
     },
     {
-      "pagina": "/financas-e-impostos/ipva-consulta-de-debito54/",
-      "entradas": 42
+      "pagina": "/orgao/detrandepartamento-estadual-de-transito-de-mato-grosso-do-sul151/8",
+      "entradas": 62
     },
     {
       "pagina": "/transito-e-transportes/emitir-guia-de-licenciamento-anual100/",
-      "entradas": 35
+      "entradas": 28
     },
     {
-      "pagina": "/orgao/cbmmscorpo-de-bombeiros-militar109/servicos",
-      "entradas": 21
+      "pagina": "/orgao/sefaz-mssecretaria-de-estado-de-fazenda-de-mato-grosso-do-sul87/servicos",
+      "entradas": 22
     },
     {
-      "pagina": "/orgao/escolagovfundacao-escola-de-governo22/servicos",
+      "pagina": "/direitos-e-cidadania/expedicao-de-carteira-de-identidade127",
       "entradas": 20
     },
     {
-      "pagina": "/orgao/iagroagencia-estadual-de-defesa-sanitaria-animal-de-vegetal-de-mato-grosso-do-sul74/servicos",
-      "entradas": 19
-    },
-    {
-      "pagina": "/buscar/q=ipva",
-      "entradas": 17
-    }
-  ],
-  "mes": [
-    {
-      "pagina": "/",
-      "entradas": 202
-    },
-    {
-      "pagina": "/workspace",
-      "entradas": 40
-    },
-    {
-      "pagina": "/workspace/minha-area/meus-sistemas",
-      "entradas": 10
-    },
-    {
-      "pagina": "/transito-e-transportes/emitir-guia-de-licenciamento-anual100/",
-      "entradas": 5
-    },
-    {
-      "pagina": "/financas-e-impostos/ipva-consulta-de-debito54/",
-      "entradas": 4
-    },
-    {
-      "pagina": "/orgao/detrandepartamento-estadual-de-transito-de-mato-grosso-do-sul151/8",
-      "entradas": 4
+      "pagina": "/orgao/cbmmscorpo-de-bombeiros-militar109/servicos",
+      "entradas": 20
     },
     {
       "pagina": "/financas-e-impostos/documento-de-arrecadacao-do-estado-de-mato-grosso-do-sul-daems-emissao5/",
-      "entradas": 3
-    },
-    {
-      "pagina": "/orgao/ageprevagencia-de-previdencia-social-de-mato-grosso-do-sul65/servicos",
-      "entradas": 2
-    },
-    {
-      "pagina": "/orgao/agraeragencia-de-desenvolvimento-agrario-e-extensao-rural-de-mato-grosso-do-sul71/servicos",
-      "entradas": 2
-    },
-    {
-      "pagina": "/orgao/cbmmscorpo-de-bombeiros-militar109/servicos",
-      "entradas": 2
+      "entradas": 19
     }
   ],
   "ano": [
     {
       "pagina": "/",
-      "entradas": 1218591
+      "entradas": 1219434
     },
     {
       "pagina": "/orgao/detrandepartamento-estadual-de-transito-de-mato-grosso-do-sul151/8",
-      "entradas": 300989
+      "entradas": 301047
     },
     {
       "pagina": "/transito-e-transportes/emitir-guia-de-licenciamento-anual100/",
-      "entradas": 194150
+      "entradas": 194173
     },
     {
       "pagina": "/direitos-e-cidadania/expedicao-de-carteira-de-identidade127",
-      "entradas": 150405
+      "entradas": 150425
     },
     {
       "pagina": "/workspace/minha-area/meus-sistemas",
-      "entradas": 136941
+      "entradas": 136994
     },
     {
       "pagina": "/noticias/ - Others",
@@ -152,19 +152,19 @@
     },
     {
       "pagina": "/orgao/sefaz-mssecretaria-de-estado-de-fazenda-de-mato-grosso-do-sul87/servicos",
-      "entradas": 110511
+      "entradas": 110532
     },
     {
       "pagina": "/financas-e-impostos/portal-e-fazenda-cadastro135/",
-      "entradas": 82424
+      "entradas": 82437
     },
     {
       "pagina": "/workspace",
-      "entradas": 79904
+      "entradas": 80121
     },
     {
       "pagina": "/financas-e-impostos/ipva-consulta-de-debito54/",
-      "entradas": 77460
+      "entradas": 77523
     }
   ]
 }

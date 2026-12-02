@@ -517,54 +517,65 @@
     "bytes": 418
   },
   {
+    "dataset": "visao-geral",
+    "source": "ga4",
+    "owner": "SETDIG",
+    "updatedAt": "2026-12-02T06:09:19.160642+00:00",
+    "frequency": "daily",
+    "version": "v2",
+    "schema": "data-platform/schemas/ga4-visao-geral.schema.json",
+    "rows": 13,
+    "bytes": 1714
+  },
+  {
     "dataset": "visitas-resumo",
     "source": "matomo",
     "owner": "SETDIG",
-    "updatedAt": "2026-12-01T12:30:05.010058+00:00",
+    "updatedAt": "2026-12-02T12:30:04.688672+00:00",
     "frequency": "daily",
     "version": "v1",
     "schema": "data-platform/schemas/matomo-visitas-resumo.schema.json",
     "rows": 1,
-    "bytes": 106
+    "bytes": 109
   },
   {
     "dataset": "navegadores",
     "source": "matomo",
     "owner": "SETDIG",
-    "updatedAt": "2026-12-01T12:30:14.789142+00:00",
+    "updatedAt": "2026-12-02T12:30:12.287046+00:00",
     "frequency": "daily",
     "version": "v1",
     "schema": "data-platform/schemas/matomo-navegadores.schema.json",
-    "rows": 16,
-    "bytes": 1141
+    "rows": 19,
+    "bytes": 1346
   },
   {
     "dataset": "dispositivos",
     "source": "matomo",
     "owner": "SETDIG",
-    "updatedAt": "2026-12-01T12:30:14.793076+00:00",
+    "updatedAt": "2026-12-02T12:30:12.290562+00:00",
     "frequency": "daily",
     "version": "v1",
     "schema": "data-platform/schemas/matomo-dispositivos.schema.json",
     "rows": 12,
-    "bytes": 858
+    "bytes": 868
   },
   {
     "dataset": "horarios",
     "source": "matomo",
     "owner": "SETDIG",
-    "updatedAt": "2026-12-01T12:30:14.796840+00:00",
+    "updatedAt": "2026-12-02T12:30:12.292807+00:00",
     "frequency": "daily",
     "version": "v1",
     "schema": "data-platform/schemas/matomo-horarios.schema.json",
     "rows": 96,
-    "bytes": 5195
+    "bytes": 5223
   },
   {
     "dataset": "geografia",
     "source": "matomo",
     "owner": "SETDIG",
-    "updatedAt": "2026-12-01T12:30:14.799686+00:00",
+    "updatedAt": "2026-12-02T12:30:12.294984+00:00",
     "frequency": "daily",
     "version": "v1",
     "schema": "data-platform/schemas/matomo-geografia.schema.json",
@@ -575,40 +586,40 @@
     "dataset": "paginas-mais-acessadas",
     "source": "matomo",
     "owner": "SETDIG",
-    "updatedAt": "2026-12-01T12:30:14.802462+00:00",
+    "updatedAt": "2026-12-02T12:30:12.297000+00:00",
     "frequency": "daily",
     "version": "v1",
     "schema": "data-platform/schemas/matomo-paginas-mais-acessadas.schema.json",
     "rows": 80,
-    "bytes": 10068
+    "bytes": 10121
   },
   {
     "dataset": "busca",
     "source": "matomo",
     "owner": "SETDIG",
-    "updatedAt": "2026-12-01T12:30:14.805320+00:00",
+    "updatedAt": "2026-12-02T12:30:12.298868+00:00",
     "frequency": "daily",
     "version": "v1",
     "schema": "data-platform/schemas/matomo-busca.schema.json",
-    "rows": 27,
-    "bytes": 1790
+    "rows": 38,
+    "bytes": 2547
   },
   {
     "dataset": "busca-total",
     "source": "matomo",
     "owner": "SETDIG",
-    "updatedAt": "2026-12-01T12:30:14.808443+00:00",
+    "updatedAt": "2026-12-02T12:30:12.300935+00:00",
     "frequency": "daily",
     "version": "v1",
     "schema": "data-platform/schemas/matomo-busca-total.schema.json",
     "rows": 4,
-    "bytes": 58
+    "bytes": 59
   },
   {
     "dataset": "visitas-diarias",
     "source": "matomo",
     "owner": "SETDIG",
-    "updatedAt": "2026-12-01T12:30:18.825306+00:00",
+    "updatedAt": "2026-12-02T12:30:14.149551+00:00",
     "frequency": "daily",
     "version": "v1",
     "schema": "data-platform/schemas/matomo-visitas-diarias.schema.json",
@@ -619,51 +630,51 @@
     "dataset": "perfil-filtro",
     "source": "matomo",
     "owner": "SETDIG",
-    "updatedAt": "2026-12-01T12:30:21.395432+00:00",
+    "updatedAt": "2026-12-02T12:30:16.864032+00:00",
     "frequency": "daily",
     "version": "v1",
     "schema": "data-platform/schemas/matomo-perfil-filtro.schema.json",
     "rows": 4,
-    "bytes": 44265
+    "bytes": 44372
   },
   {
     "dataset": "servicos-mais-acessados",
     "source": "matomo",
     "owner": "SETDIG",
-    "updatedAt": "2026-12-01T12:30:21.400289+00:00",
+    "updatedAt": "2026-12-02T12:30:16.867467+00:00",
     "frequency": "daily",
     "version": "v1",
     "schema": "data-platform/schemas/matomo-servicos-mais-acessados.schema.json",
     "rows": 60,
-    "bytes": 13151
+    "bytes": 13564
   },
   {
     "dataset": "demanda-por-orgao",
     "source": "matomo",
     "owner": "SETDIG",
-    "updatedAt": "2026-12-01T12:30:21.402763+00:00",
+    "updatedAt": "2026-12-02T12:30:16.869810+00:00",
     "frequency": "daily",
     "version": "v1",
     "schema": "data-platform/schemas/matomo-demanda-por-orgao.schema.json",
-    "rows": 90,
-    "bytes": 14194
+    "rows": 110,
+    "bytes": 17449
   },
   {
     "dataset": "acessos-cartas",
     "source": "matomo",
     "owner": "SETDIG",
-    "updatedAt": "2026-12-01T12:30:21.405593+00:00",
+    "updatedAt": "2026-12-02T12:30:16.872509+00:00",
     "frequency": "daily",
     "version": "v1",
     "schema": "data-platform/schemas/matomo-acessos-cartas.schema.json",
-    "rows": 1023,
-    "bytes": 345546
+    "rows": 1271,
+    "bytes": 436490
   },
   {
     "dataset": "eventos-perfil-navegacao",
     "source": "matomo",
     "owner": "SETDIG",
-    "updatedAt": "2026-12-01T12:30:23.816521+00:00",
+    "updatedAt": "2026-12-02T12:30:19.266436+00:00",
     "frequency": "daily",
     "version": "v1",
     "schema": "data-platform/schemas/matomo-eventos-perfil-navegacao.schema.json",
@@ -674,29 +685,29 @@
     "dataset": "portas-entrada",
     "source": "matomo",
     "owner": "SETDIG",
-    "updatedAt": "2026-12-01T12:30:26.316543+00:00",
+    "updatedAt": "2026-12-02T12:30:21.685016+00:00",
     "frequency": "daily",
     "version": "v1",
     "schema": "data-platform/schemas/matomo-portas-entrada.schema.json",
     "rows": 40,
-    "bytes": 4222
+    "bytes": 4104
   },
   {
     "dataset": "fuga-hub",
     "source": "matomo",
     "owner": "SETDIG",
-    "updatedAt": "2026-12-01T12:30:26.319663+00:00",
+    "updatedAt": "2026-12-02T12:30:21.688096+00:00",
     "frequency": "daily",
     "version": "v1",
     "schema": "data-platform/schemas/matomo-fuga-hub.schema.json",
-    "rows": 36,
-    "bytes": 2742
+    "rows": 40,
+    "bytes": 3071
   },
   {
     "dataset": "sites",
     "source": "matomo",
     "owner": "SETDIG",
-    "updatedAt": "2026-12-01T12:30:26.554580+00:00",
+    "updatedAt": "2026-12-02T12:30:21.906358+00:00",
     "frequency": "daily",
     "version": "v1",
     "schema": "data-platform/schemas/matomo-sites.schema.json",
@@ -707,18 +718,18 @@
     "dataset": "itens",
     "source": "tfs",
     "owner": "SETDIG",
-    "updatedAt": "2026-12-01T12:30:39.412436+00:00",
+    "updatedAt": "2026-12-02T12:30:33.930923+00:00",
     "frequency": "daily",
     "version": "v1",
     "schema": "data-platform/schemas/tfs-itens.schema.json",
-    "rows": 2419,
-    "bytes": 2008058
+    "rows": 2435,
+    "bytes": 2022670
   },
   {
     "dataset": "sprints",
     "source": "tfs",
     "owner": "SETDIG",
-    "updatedAt": "2026-12-01T12:30:39.746627+00:00",
+    "updatedAt": "2026-12-02T12:30:34.194499+00:00",
     "frequency": "daily",
     "version": "v1",
     "schema": "data-platform/schemas/tfs-sprints.schema.json",
@@ -729,22 +740,11 @@
     "dataset": "painel-time",
     "source": "tfs",
     "owner": "SETDIG",
-    "updatedAt": "2026-12-01T12:30:46.363895+00:00",
+    "updatedAt": "2026-12-02T12:30:40.209665+00:00",
     "frequency": "daily",
     "version": "v1",
     "schema": "data-platform/schemas/tfs-painel-time.schema.json",
     "rows": 14,
     "bytes": 2276
-  },
-  {
-    "dataset": "visao-geral",
-    "source": "ga4",
-    "owner": "SETDIG",
-    "updatedAt": "2026-12-02T06:09:19.160642+00:00",
-    "frequency": "daily",
-    "version": "v2",
-    "schema": "data-platform/schemas/ga4-visao-geral.schema.json",
-    "rows": 13,
-    "bytes": 1714
   }
 ]
