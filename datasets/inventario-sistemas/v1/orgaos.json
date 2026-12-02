@@ -10,35 +10,35 @@
     "sigla": "AGEHAB",
     "enviouInventario": true,
     "sistemasResponsavel": 2,
-    "sistemasDeOutrosQueUsa": 16,
+    "sistemasDeOutrosQueUsa": 15,
     "orgaosQueUsamSeus": 0
   },
   {
     "sigla": "AGEMS",
     "enviouInventario": true,
     "sistemasResponsavel": 15,
-    "sistemasDeOutrosQueUsa": 20,
+    "sistemasDeOutrosQueUsa": 17,
     "orgaosQueUsamSeus": 1
   },
   {
     "sigla": "AGEPREV",
     "enviouInventario": true,
     "sistemasResponsavel": 8,
-    "sistemasDeOutrosQueUsa": 22,
+    "sistemasDeOutrosQueUsa": 20,
     "orgaosQueUsamSeus": 9
   },
   {
     "sigla": "AGESUL",
     "enviouInventario": true,
     "sistemasResponsavel": 1,
-    "sistemasDeOutrosQueUsa": 28,
+    "sistemasDeOutrosQueUsa": 24,
     "orgaosQueUsamSeus": 0
   },
   {
     "sigla": "AGRAER",
     "enviouInventario": true,
     "sistemasResponsavel": 7,
-    "sistemasDeOutrosQueUsa": 11,
+    "sistemasDeOutrosQueUsa": 9,
     "orgaosQueUsamSeus": 0
   },
   {
@@ -59,22 +59,22 @@
     "sigla": "CGE-MS",
     "enviouInventario": true,
     "sistemasResponsavel": 4,
-    "sistemasDeOutrosQueUsa": 21,
+    "sistemasDeOutrosQueUsa": 20,
     "orgaosQueUsamSeus": 2
   },
   {
     "sigla": "DATASUS-MS",
     "enviouInventario": false,
-    "sistemasResponsavel": 10,
+    "sistemasResponsavel": 9,
     "sistemasDeOutrosQueUsa": 0,
     "orgaosQueUsamSeus": 0
   },
   {
     "sigla": "DETRAN",
     "enviouInventario": true,
-    "sistemasResponsavel": 17,
+    "sistemasResponsavel": 16,
     "sistemasDeOutrosQueUsa": 1,
-    "orgaosQueUsamSeus": 1
+    "orgaosQueUsamSeus": 0
   },
   {
     "sigla": "ESCOLAGOV",
@@ -87,7 +87,7 @@
     "sigla": "FUNDECT",
     "enviouInventario": true,
     "sistemasResponsavel": 1,
-    "sistemasDeOutrosQueUsa": 22,
+    "sistemasDeOutrosQueUsa": 21,
     "orgaosQueUsamSeus": 0
   },
   {
@@ -136,15 +136,15 @@
     "sigla": "JUCEMS",
     "enviouInventario": true,
     "sistemasResponsavel": 0,
-    "sistemasDeOutrosQueUsa": 27,
+    "sistemasDeOutrosQueUsa": 26,
     "orgaosQueUsamSeus": 0
   },
   {
     "sigla": "PGE",
     "enviouInventario": true,
-    "sistemasResponsavel": 7,
-    "sistemasDeOutrosQueUsa": 13,
-    "orgaosQueUsamSeus": 1
+    "sistemasResponsavel": 5,
+    "sistemasDeOutrosQueUsa": 12,
+    "orgaosQueUsamSeus": 0
   },
   {
     "sigla": "PROCON",
@@ -156,22 +156,22 @@
   {
     "sigla": "SAD",
     "enviouInventario": true,
-    "sistemasResponsavel": 35,
-    "sistemasDeOutrosQueUsa": 6,
+    "sistemasResponsavel": 29,
+    "sistemasDeOutrosQueUsa": 5,
     "orgaosQueUsamSeus": 18
   },
   {
     "sigla": "SEAD",
     "enviouInventario": true,
     "sistemasResponsavel": 11,
-    "sistemasDeOutrosQueUsa": 31,
+    "sistemasDeOutrosQueUsa": 30,
     "orgaosQueUsamSeus": 1
   },
   {
     "sigla": "SEC",
     "enviouInventario": true,
     "sistemasResponsavel": 0,
-    "sistemasDeOutrosQueUsa": 23,
+    "sistemasDeOutrosQueUsa": 22,
     "orgaosQueUsamSeus": 0
   },
   {
@@ -184,9 +184,9 @@
   {
     "sigla": "SEFAZ",
     "enviouInventario": false,
-    "sistemasResponsavel": 11,
+    "sistemasResponsavel": 9,
     "sistemasDeOutrosQueUsa": 0,
-    "orgaosQueUsamSeus": 16
+    "orgaosQueUsamSeus": 15
   },
   {
     "sigla": "SEGOV",
@@ -213,7 +213,7 @@
     "sigla": "SES",
     "enviouInventario": true,
     "sistemasResponsavel": 27,
-    "sistemasDeOutrosQueUsa": 5,
+    "sistemasDeOutrosQueUsa": 4,
     "orgaosQueUsamSeus": 2
   },
   {
@@ -227,7 +227,7 @@
     "sigla": "SETESC",
     "enviouInventario": true,
     "sistemasResponsavel": 1,
-    "sistemasDeOutrosQueUsa": 34,
+    "sistemasDeOutrosQueUsa": 29,
     "orgaosQueUsamSeus": 1
   },
   {

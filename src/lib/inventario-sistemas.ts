@@ -152,8 +152,10 @@ export function panoramaInventario(d: DadosInventario): Panorama {
   const comoLer =
     `Cada sistema conta uma vez, no órgão responsável por ele. ${n(enviaram.length)} de ${n(orgaos.length)} órgãos ` +
     `enviaram inventário; os sistemas dos demais aparecem porque outros órgãos disseram usá-los, então a lista ` +
-    `desses órgãos pode estar incompleta. A criticidade ainda não foi avaliada ` +
-    `(${n(nAvaliados)} de ${n(d.sistemas.length)} sistemas), por isso não há ranking de sistemas críticos.`;
+    `desses órgãos pode estar incompleta. ` +
+    (nAvaliados === 0
+      ? "A criticidade ainda não foi avaliada, por isso não há ranking de sistemas críticos."
+      : `A criticidade foi avaliada em ${n(nAvaliados)} de ${n(d.sistemas.length)} sistemas.`);
 
   return {
     nSistemas: d.sistemas.length,
@@ -194,7 +196,7 @@ export function pontosDeAtencao(d: DadosInventario): PontoAtencao[] {
   const out: PontoAtencao[] = [];
   if (p.nAvaliados < p.nSistemas)
     out.push({
-      titulo: "Criticidade ainda não avaliada",
+      titulo: p.nAvaliados === 0 ? "Criticidade ainda não avaliada" : "Criticidade avaliada só em parte",
       texto: `${n(p.nSistemas - p.nAvaliados)} de ${n(p.nSistemas)} sistemas sem as 8 perguntas de criticidade respondidas. Sem isso não dá para saber quais sistemas precisam de mais proteção.`,
       tom: "alerta",
     });

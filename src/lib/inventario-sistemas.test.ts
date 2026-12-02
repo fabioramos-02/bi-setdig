@@ -123,7 +123,7 @@ test("completude e pontos de atenção", () => {
   assert.equal(comp.find((c) => c.campo === "orgao")?.preenchidos, 5);
   assert.equal(comp.find((c) => c.campo === "gestor")?.pct, 17);
   const pts = pontosDeAtencao(dados()).map((p) => p.titulo);
-  assert.ok(pts.includes("Criticidade ainda não avaliada"));
+  assert.ok(pts.includes("Criticidade avaliada só em parte"));
   assert.ok(pts.includes("Sistema sem órgão responsável"));
 });
 

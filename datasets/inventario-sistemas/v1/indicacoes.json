@@ -689,19 +689,6 @@
     ]
   },
   {
-    "sistemaId": "sis-040",
-    "orgao": "SES",
-    "tipo": "proprio",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário_de_Sistemas_que_Tratam_Dados_Pessoais_Atualizado.xlsx",
-        "linha": 8,
-        "nomeComoVeio": "CNES"
-      }
-    ]
-  },
-  {
     "sistemaId": "sis-041",
     "orgao": "SES",
     "tipo": "proprio",
@@ -971,19 +958,6 @@
         "arquivo": "Detran - Inventário de Sistemas que Tratam Dados Pessoais LGPD.xlsx",
         "linha": 9,
         "nomeComoVeio": "PAINEIS DE BUSINESS INTELLIGENCE"
-      }
-    ]
-  },
-  {
-    "sistemaId": "sis-062",
-    "orgao": "AGESUL",
-    "tipo": "outro",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário GERAL AGESUL.xlsx",
-        "linha": 18,
-        "nomeComoVeio": "SGI DETRAN"
       }
     ]
   },
@@ -1417,71 +1391,6 @@
     ]
   },
   {
-    "sistemaId": "sis-095",
-    "orgao": "AGEMS",
-    "tipo": "outro",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário de Sistemas  AGEMS (1).xlsx",
-        "linha": 21,
-        "nomeComoVeio": "Sistema de consulta de pareceres"
-      }
-    ]
-  },
-  {
-    "sistemaId": "sis-095",
-    "orgao": "PGE",
-    "tipo": "proprio",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário de Sistemas que Tratam Dados Pessoais - Compilação PGE MS.xlsx",
-        "linha": 20,
-        "nomeComoVeio": "Alfresco"
-      }
-    ]
-  },
-  {
-    "sistemaId": "sis-096",
-    "orgao": "AGEMS",
-    "tipo": "outro",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário de Sistemas  AGEMS (1).xlsx",
-        "linha": 20,
-        "nomeComoVeio": "Ações Judiciais"
-      }
-    ]
-  },
-  {
-    "sistemaId": "sis-096",
-    "orgao": "PGE",
-    "tipo": "outro",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário de Sistemas que Tratam Dados Pessoais - Compilação PGE MS.xlsx",
-        "linha": 10,
-        "nomeComoVeio": "Sistema da Procuradoria Geral do Estado (PGENET)"
-      }
-    ]
-  },
-  {
-    "sistemaId": "sis-096",
-    "orgao": "PGE",
-    "tipo": "proprio",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário de Sistemas que Tratam Dados Pessoais - Compilação PGE MS.xlsx",
-        "linha": 6,
-        "nomeComoVeio": "Sistema da Procuradoria Geral do Estado"
-      }
-    ]
-  },
-  {
     "sistemaId": "sis-097",
     "orgao": "PGE",
     "tipo": "proprio",
@@ -1727,19 +1636,6 @@
         "arquivo": "GERAL Inventário de Sistemas SEAD.xlsx",
         "linha": 11,
         "nomeComoVeio": "MS ATIVOS - CONSISTHR"
-      }
-    ]
-  },
-  {
-    "sistemaId": "sis-107",
-    "orgao": "SETESC",
-    "tipo": "outro",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário de Sistemas - SETESC (2).xlsx",
-        "linha": 9,
-        "nomeComoVeio": "Diário Oficial de Mato Grosso do Sul"
       }
     ]
   },
@@ -2363,71 +2259,6 @@
     ]
   },
   {
-    "sistemaId": "sis-114",
-    "orgao": "SES",
-    "tipo": "proprio",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário_de_Sistemas_que_Tratam_Dados_Pessoais_Atualizado.xlsx",
-        "linha": 50,
-        "nomeComoVeio": "PCA"
-      }
-    ]
-  },
-  {
-    "sistemaId": "sis-115",
-    "orgao": "AGEHAB",
-    "tipo": "outro",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário de Sistemas que Tratam Dados Pessoais (10).xlsx",
-        "linha": 11,
-        "nomeComoVeio": "Sistema de Planejamento de Compras"
-      }
-    ]
-  },
-  {
-    "sistemaId": "sis-115",
-    "orgao": "AGESUL",
-    "tipo": "outro",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário GERAL AGESUL.xlsx",
-        "linha": 14,
-        "nomeComoVeio": "PLANO DE COMPRAS"
-      }
-    ]
-  },
-  {
-    "sistemaId": "sis-115",
-    "orgao": "SAD",
-    "tipo": "outro",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário de Sistemas que Tratam Dados Pessoais - DAD (1).xlsx",
-        "linha": 15,
-        "nomeComoVeio": "Siga Plano de Compras"
-      }
-    ]
-  },
-  {
-    "sistemaId": "sis-115",
-    "orgao": "SETESC",
-    "tipo": "outro",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário de Sistemas - SETESC (2).xlsx",
-        "linha": 15,
-        "nomeComoVeio": "PCA2024"
-      }
-    ]
-  },
-  {
     "sistemaId": "sis-116",
     "orgao": "AGEMS",
     "tipo": "outro",
@@ -2528,45 +2359,6 @@
         "arquivo": "GERAL Inventário de Sistemas SEAD.xlsx",
         "linha": 16,
         "nomeComoVeio": "PORTAL RH/MS"
-      }
-    ]
-  },
-  {
-    "sistemaId": "sis-118",
-    "orgao": "SES",
-    "tipo": "proprio",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário_de_Sistemas_que_Tratam_Dados_Pessoais_Atualizado.xlsx",
-        "linha": 51,
-        "nomeComoVeio": "Red HAT- Open Shift"
-      }
-    ]
-  },
-  {
-    "sistemaId": "sis-119",
-    "orgao": "AGESUL",
-    "tipo": "outro",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário GERAL AGESUL.xlsx",
-        "linha": 20,
-        "nomeComoVeio": "SIGA"
-      }
-    ]
-  },
-  {
-    "sistemaId": "sis-119",
-    "orgao": "AGRAER",
-    "tipo": "outro",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário de Sistemas que Tratam Dados Pessoais (11).xlsx",
-        "linha": 15,
-        "nomeComoVeio": "SISTEMA INTEGRADO DE GESTÃO ADMINISTRATIVA"
       }
     ]
   },
@@ -4267,58 +4059,6 @@
     ]
   },
   {
-    "sistemaId": "sis-136",
-    "orgao": "AGEPREV",
-    "tipo": "outro",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Ageprev - Inventário de Sistemas que Tratam Dados Pessoais - Versão 04.10.24.xlsx",
-        "linha": 6,
-        "nomeComoVeio": "Gestão de Patrimônio"
-      }
-    ]
-  },
-  {
-    "sistemaId": "sis-136",
-    "orgao": "CGE-MS",
-    "tipo": "outro",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário de Sistemas que Tratam Dados Pessoais COMPLETO 15 out 24.xlsx.pdf",
-        "linha": 2,
-        "nomeComoVeio": "Sistema Gestor de Patrimônio"
-      }
-    ]
-  },
-  {
-    "sistemaId": "sis-136",
-    "orgao": "SEC",
-    "tipo": "outro",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário de Sistemas - SEC.xlsx",
-        "linha": 14,
-        "nomeComoVeio": "SISTEMA GESTOR DE PATRIMONIO"
-      }
-    ]
-  },
-  {
-    "sistemaId": "sis-136",
-    "orgao": "SETESC",
-    "tipo": "outro",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário de Sistemas - SETESC (2).xlsx",
-        "linha": 35,
-        "nomeComoVeio": "Sistema Gestor de Patrimônio"
-      }
-    ]
-  },
-  {
     "sistemaId": "sis-137",
     "orgao": "AGESUL",
     "tipo": "outro",
@@ -4636,97 +4376,6 @@
     ]
   },
   {
-    "sistemaId": "sis-153",
-    "orgao": "AGEMS",
-    "tipo": "outro",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário de Sistemas  AGEMS (1).xlsx",
-        "linha": 10,
-        "nomeComoVeio": "Plano de gestão de Desenvolvimento Individual"
-      }
-    ]
-  },
-  {
-    "sistemaId": "sis-153",
-    "orgao": "AGEPREV",
-    "tipo": "outro",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Ageprev - Inventário de Sistemas que Tratam Dados Pessoais - Versão 04.10.24.xlsx",
-        "linha": 11,
-        "nomeComoVeio": "Gestão por competência- Plano de Gestão de Desenvolvimento Individual"
-      }
-    ]
-  },
-  {
-    "sistemaId": "sis-153",
-    "orgao": "AGESUL",
-    "tipo": "outro",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário GERAL AGESUL.xlsx",
-        "linha": 13,
-        "nomeComoVeio": "Gestão por Competência"
-      }
-    ]
-  },
-  {
-    "sistemaId": "sis-153",
-    "orgao": "JUCEMS",
-    "tipo": "outro",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário de Sistemas - JUCEMS.xlsx",
-        "linha": 11,
-        "nomeComoVeio": "PLANO DE GESTÃO DE DESEMPENHO INDIVIDUAL"
-      }
-    ]
-  },
-  {
-    "sistemaId": "sis-153",
-    "orgao": "PGE",
-    "tipo": "outro",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário de Sistemas que Tratam Dados Pessoais - Compilação PGE MS.xlsx",
-        "linha": 8,
-        "nomeComoVeio": "Plano de Gestão de Desenvolvimento Individual (SAD)"
-      }
-    ]
-  },
-  {
-    "sistemaId": "sis-153",
-    "orgao": "SEAD",
-    "tipo": "outro",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "GERAL Inventário de Sistemas SEAD.xlsx",
-        "linha": 14,
-        "nomeComoVeio": "PLANO DE GESTÃO DE DESEMPENHO INDIVIDUAL"
-      }
-    ]
-  },
-  {
-    "sistemaId": "sis-153",
-    "orgao": "SETESC",
-    "tipo": "outro",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário de Sistemas - SETESC (2).xlsx",
-        "linha": 13,
-        "nomeComoVeio": "Gestão por Competência"
-      }
-    ]
-  },
-  {
     "sistemaId": "sis-154",
     "orgao": "JUCEMS",
     "tipo": "outro",
@@ -4970,84 +4619,6 @@
         "arquivo": "Inventário de Sistemas - SEC.xlsx",
         "linha": 23,
         "nomeComoVeio": "SISTEMA INTEGRADO DE EXECUÇÃO ORÇAMENTÁRIA, ADMINISTRAÇÃO FINANCEIRA, CONTABILIDADE E CONTROLE"
-      }
-    ]
-  },
-  {
-    "sistemaId": "sis-157",
-    "orgao": "AGRAER",
-    "tipo": "outro",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário de Sistemas que Tratam Dados Pessoais (11).xlsx",
-        "linha": 17,
-        "nomeComoVeio": "TRANSFEREMS"
-      }
-    ]
-  },
-  {
-    "sistemaId": "sis-157",
-    "orgao": "FUNDECT",
-    "tipo": "outro",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "INVENTARIO SISTEMAS FUNDECT 01.07 (1).xlsx",
-        "linha": 10,
-        "nomeComoVeio": "TRANSFEREMS CONTROLE CONVENIOS E TERMOS OUTORGA"
-      }
-    ]
-  },
-  {
-    "sistemaId": "sis-157",
-    "orgao": "SAD",
-    "tipo": "outro",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário de Sistemas que Tratam Dados Pessoais (14).xlsx",
-        "linha": 18,
-        "nomeComoVeio": "TRANSFERE MS"
-      }
-    ]
-  },
-  {
-    "sistemaId": "sis-157",
-    "orgao": "SES",
-    "tipo": "outro",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário_de_Sistemas_que_Tratam_Dados_Pessoais_Atualizado.xlsx",
-        "linha": 7,
-        "nomeComoVeio": "siafic/transfere"
-      }
-    ]
-  },
-  {
-    "sistemaId": "sis-157",
-    "orgao": "SES",
-    "tipo": "proprio",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário_de_Sistemas_que_Tratam_Dados_Pessoais_Atualizado.xlsx",
-        "linha": 53,
-        "nomeComoVeio": "siafic/transfere"
-      }
-    ]
-  },
-  {
-    "sistemaId": "sis-157",
-    "orgao": "SETESC",
-    "tipo": "outro",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário de Sistemas - SETESC (2).xlsx",
-        "linha": 39,
-        "nomeComoVeio": "TransfereMS"
       }
     ]
   },
