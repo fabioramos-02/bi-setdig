@@ -2,87 +2,87 @@
   "dia": [
     {
       "newVsReturning": "returning",
-      "activeUsers": 1,
-      "sessions": 1,
-      "screenPageViews": 1
+      "activeUsers": 5,
+      "sessions": 5,
+      "screenPageViews": 5
     }
   ],
   "semana": [
     {
       "newVsReturning": "returning",
-      "activeUsers": 12331,
-      "sessions": 22171,
-      "screenPageViews": 49187
+      "activeUsers": 13648,
+      "sessions": 26306,
+      "screenPageViews": 62996
     },
     {
       "newVsReturning": "new",
-      "activeUsers": 1572,
-      "sessions": 1539,
-      "screenPageViews": 3441
+      "activeUsers": 1835,
+      "sessions": 1789,
+      "screenPageViews": 3877
     },
     {
       "newVsReturning": "",
       "activeUsers": 0,
-      "sessions": 1258,
-      "screenPageViews": 111
+      "sessions": 1329,
+      "screenPageViews": 108
     },
     {
       "newVsReturning": "(not set)",
       "activeUsers": 0,
-      "sessions": 4253,
-      "screenPageViews": 83
+      "sessions": 4247,
+      "screenPageViews": 74
     }
   ],
   "mes": [
     {
       "newVsReturning": "returning",
-      "activeUsers": 31052,
-      "sessions": 82613,
-      "screenPageViews": 168252
+      "activeUsers": 32102,
+      "sessions": 88781,
+      "screenPageViews": 186334
     },
     {
       "newVsReturning": "new",
-      "activeUsers": 6023,
-      "sessions": 6078,
-      "screenPageViews": 13758
+      "activeUsers": 6430,
+      "sessions": 6380,
+      "screenPageViews": 14475
     },
     {
       "newVsReturning": "",
       "activeUsers": 0,
-      "sessions": 1258,
-      "screenPageViews": 111
+      "sessions": 1329,
+      "screenPageViews": 108
     },
     {
       "newVsReturning": "(not set)",
       "activeUsers": 0,
-      "sessions": 20115,
-      "screenPageViews": 320
+      "sessions": 20280,
+      "screenPageViews": 330
     }
   ],
   "ano": [
     {
       "newVsReturning": "returning",
-      "activeUsers": 129912,
-      "sessions": 1196715,
-      "screenPageViews": 2627972
+      "activeUsers": 130120,
+      "sessions": 1197501,
+      "screenPageViews": 2637439
     },
     {
       "newVsReturning": "new",
-      "activeUsers": 100838,
-      "sessions": 99278,
-      "screenPageViews": 250447
+      "activeUsers": 100809,
+      "sessions": 99329,
+      "screenPageViews": 250630
     },
     {
       "newVsReturning": "",
       "activeUsers": 0,
-      "sessions": 1258,
-      "screenPageViews": 111
+      "sessions": 1329,
+      "screenPageViews": 108
     },
     {
       "newVsReturning": "(not set)",
       "activeUsers": 0,
-      "sessions": 267774,
-      "screenPageViews": 4568
+      "sessions": 267462,
+      "screenPageViews": 4569
     }
   ]
 }

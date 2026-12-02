@@ -451,17 +451,6 @@
     "bytes": 1180
   },
   {
-    "dataset": "visao-geral",
-    "source": "ga4",
-    "owner": "SETDIG",
-    "updatedAt": "2026-12-01T06:09:36.811141+00:00",
-    "frequency": "daily",
-    "version": "v2",
-    "schema": "data-platform/schemas/ga4-visao-geral.schema.json",
-    "rows": 13,
-    "bytes": 1714
-  },
-  {
     "dataset": "plataforma",
     "source": "ga4",
     "owner": "SETDIG",
@@ -746,5 +735,16 @@
     "schema": "data-platform/schemas/tfs-painel-time.schema.json",
     "rows": 14,
     "bytes": 2276
+  },
+  {
+    "dataset": "visao-geral",
+    "source": "ga4",
+    "owner": "SETDIG",
+    "updatedAt": "2026-12-02T06:09:19.160642+00:00",
+    "frequency": "daily",
+    "version": "v2",
+    "schema": "data-platform/schemas/ga4-visao-geral.schema.json",
+    "rows": 13,
+    "bytes": 1714
   }
 ]
