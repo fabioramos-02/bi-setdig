@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import type { StatusIntervalo } from "@/components/dashboard/AvisoSnapshotAproximado";
+import { AvisoVisitasIncompletas } from "@/components/dashboard/AvisoVisitasIncompletas";
 import { ContentTopBar } from "@/components/ds/ContentTopBar";
 import { ExportarRelatorioButton } from "@/components/dashboard/ExportarRelatorioButton";
 import { RelatorioCapa } from "@/components/dashboard/RelatorioCapa";
@@ -349,6 +350,7 @@ export function PortalMsClient({
       </ContentTopBar>
       <main className="flex-1 p-4 sm:p-6">
         <RelatorioCapa titulo="Portal Único" filtro={rotuloPeriodoResolvido(estado) || "período atual"} />
+        <AvisoVisitasIncompletas />
         <Tabs items={abas} ativa={abaAtiva} onAtivaChange={setAbaAtiva} />
       </main>
     </div>

@@ -746,5 +746,16 @@
     "schema": "data-platform/schemas/inventario-sistemas-meta.schema.json",
     "rows": 1,
     "bytes": 1180
+  },
+  {
+    "dataset": "acessos-cartas-ate-2026-10-21",
+    "source": "matomo",
+    "owner": "SETDIG",
+    "updatedAt": "2026-12-02T17:15:29.258438+00:00",
+    "frequency": "manual",
+    "version": "v1",
+    "schema": "data-platform/schemas/matomo-acessos-cartas-ate-2026-10-21.schema.json",
+    "rows": 1143,
+    "bytes": 121171
   }
 ]

@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import type { StatusIntervalo } from "@/components/dashboard/AvisoSnapshotAproximado";
+import { AvisoVisitasIncompletas } from "@/components/dashboard/AvisoVisitasIncompletas";
 import { ContentTopBar } from "@/components/ds/ContentTopBar";
 import { ExportarRelatorioButton } from "@/components/dashboard/ExportarRelatorioButton";
 import { RelatorioCapa } from "@/components/dashboard/RelatorioCapa";
@@ -15,6 +16,7 @@ import { AtualizacoesTab, type DadosAtualizacoes } from "./AtualizacoesTab";
 import { usePeriodo } from "@/lib/periodo-context";
 import { chavePeriodoFixo, ehPeriodoCorrente, intervaloDoBucket, rotuloPeriodoResolvido } from "@/lib/period-filter";
 import type { InventarioResumo, InventarioOrgao, CartaRelacao, PeriodoFixo } from "@/lib/data";
+import type { LinhaAcessosCenso } from "@/lib/acessos-censo";
 import { agregarPorCarta, cartasDosAcessos, type AcessoSlug, type CartaVisita, type RankVisita } from "@/lib/acessos-cartas";
 
 const ROTULO_PERIODO = { dia: "no dia", semana: "na semana", mes: "no mês", ano: "no ano", intervalo: "no intervalo" };
@@ -37,12 +39,14 @@ export function ServicosClient({
   orgaos,
   relacao,
   acessosGravados,
+  acessosCenso,
   atualizacoes,
 }: {
   resumo: InventarioResumo;
   orgaos: InventarioOrgao[];
   relacao: CartaRelacao[];
   acessosGravados: Record<PeriodoFixo, AcessoSlug[]>;
+  acessosCenso: { linhas: LinhaAcessosCenso[]; porCarta: CartaVisita[] };
   atualizacoes: DadosAtualizacoes;
 }) {
   const { estado, min, max } = usePeriodo();
@@ -144,6 +148,7 @@ export function ServicosClient({
       label: "3. Órgãos e Setores",
       content: (
         <OrgaosSetoresTab
+          acessosCenso={acessosCenso}
           live={dados}
           orgaos={orgaos}
           cartas={cartasAtivas}
@@ -185,6 +190,7 @@ export function ServicosClient({
       </ContentTopBar>
       <main className="flex-1 p-4 sm:p-6">
         <RelatorioCapa titulo="Carta de Serviços" filtro={filtroRelatorio} />
+        <AvisoVisitasIncompletas />
         <Tabs items={abas} ativa={abaAtiva} onAtivaChange={setAbaAtiva} />
       </main>
     </div>

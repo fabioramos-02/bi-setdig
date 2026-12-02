@@ -9,8 +9,11 @@ import {
   getCartasAtualizacoesDiarias,
   getDatasetUpdatedAt,
   getMatomoAcessosCartas,
+  getMatomoAcessosAteQueda,
+  getCensoTodos,
 } from "@/lib/data";
-import type { AcessoSlug } from "@/lib/acessos-cartas";
+import { cartasDosAcessos, type AcessoSlug } from "@/lib/acessos-cartas";
+import { cruzarAcessosCenso } from "@/lib/acessos-censo";
 import type { PeriodoFixo } from "@/lib/data";
 import { ServicosClient } from "./ServicosClient";
 
@@ -40,8 +43,15 @@ export default function ServicosPage() {
     (["dia", "semana", "mes", "ano"] as PeriodoFixo[]).map((k) => [k, (acessos[k] ?? []).map((a): AcessoSlug => [a.slug, a.visitas])]),
   ) as Record<PeriodoFixo, AcessoSlug[]>;
 
+  const cartasAteQueda = cartasDosAcessos(getMatomoAcessosAteQueda().map((a): AcessoSlug => [a.slug, a.visitas]), relacao);
+  const acessosCenso = {
+    linhas: cruzarAcessosCenso(cartasAteQueda, getCensoTodos(), new Map(orgaos.map((o) => [o.orgaoSigla, o.ativos]))),
+    porCarta: cartasAteQueda,
+  };
+
   return (
     <ServicosClient
+      acessosCenso={acessosCenso}
       resumo={resumo}
       orgaos={orgaos}
       relacao={relacao}

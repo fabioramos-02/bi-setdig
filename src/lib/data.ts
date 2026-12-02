@@ -229,6 +229,12 @@ export function getMatomoAcessosCartas(): BreakdownPorPeriodo<AcessoCarta> {
   return readDataset<BreakdownPorPeriodo<AcessoCarta>>("matomo", "v1", "acessos-cartas") ?? BREAKDOWN_VAZIO;
 }
 
+/** Acessos por carta em período FECHADO (01/01 a 21/10/2026), anterior à falha
+ * na contagem de visitas — estático de propósito, não reage ao filtro. */
+export function getMatomoAcessosAteQueda(): { slug: string; visitas: number }[] {
+  return readDataset<{ slug: string; visitas: number }[]>("matomo", "v1", "acessos-cartas-ate-2026-10-21") ?? [];
+}
+
 // --- Fluxo de navegação — 2 relatórios leves (não N+1), porta de
 // matomo-analytics-dashboard/views/portal/tab4_jornada.py. Breakdown real por
 // período (ADR-007). ("Padrão Comportamental" via Transitions foi removido do

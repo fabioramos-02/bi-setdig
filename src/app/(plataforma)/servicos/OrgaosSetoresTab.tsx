@@ -10,6 +10,9 @@ import { agruparOrgaosSetores, type OrgaoGrupo } from "@/lib/servicos";
 import { calcularInsightConcentracaoOrgaos } from "@/lib/insights";
 import type { InventarioOrgao, CartaRelacao } from "@/lib/data";
 import type { LiveServicos } from "./ServicosClient";
+import type { LinhaAcessosCenso } from "@/lib/acessos-censo";
+import type { CartaVisita } from "@/lib/acessos-cartas";
+import { AcessosCensoSecao } from "./AcessosCensoSecao";
 import { CartasMaisAcessadas } from "./CartasMaisAcessadas";
 
 /** Demanda (acessos no período) × oferta (nº de cartas cadastradas) por órgão
@@ -19,12 +22,14 @@ import { CartasMaisAcessadas } from "./CartasMaisAcessadas";
  * em vez de dado falso. */
 export function OrgaosSetoresTab({
   live,
+  acessosCenso,
   orgaos,
   cartas,
   status,
   rotuloPeriodo,
 }: {
   live: LiveServicos | null;
+  acessosCenso: { linhas: LinhaAcessosCenso[]; porCarta: CartaVisita[] };
   orgaos: InventarioOrgao[];
   cartas: CartaRelacao[];
   status: StatusIntervalo;
@@ -47,6 +52,8 @@ export function OrgaosSetoresTab({
         status={status}
         mensagemFallback="Não foi possível buscar os acessos do período escolhido agora. Mostrando os acessos do período atual, da última atualização diária."
       />
+
+      <AcessosCensoSecao linhas={acessosCenso.linhas} porCarta={acessosCenso.porCarta} />
 
       <div className="grid gap-6 grid-cols-1 lg:grid-cols-2">
         <DashboardSection title={`Órgãos com mais acessos ${rotuloPeriodo}`}>
