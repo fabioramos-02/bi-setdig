@@ -2,34 +2,22 @@
   "dia": [
     {
       "dominio": "e-ms.ms.gov.br",
-      "saidas": 31
+      "saidas": 32
     },
     {
       "dominio": "www.sefaz.ms.gov.br",
-      "saidas": 10
+      "saidas": 6
     },
     {
       "dominio": "eservicos.sefaz.ms.gov.br",
-      "saidas": 5
-    },
-    {
-      "dominio": "ms.gov.br",
-      "saidas": 4
-    },
-    {
-      "dominio": "www.meudetran.ms.gov.br",
-      "saidas": 4
-    },
-    {
-      "dominio": "servicos.efazenda.ms.gov.br",
       "saidas": 3
     },
     {
-      "dominio": "aacpdappls.net.ms.gov.br",
-      "saidas": 1
+      "dominio": "ms.gov.br",
+      "saidas": 2
     },
     {
-      "dominio": "boat.sigo.ms.gov.br",
+      "dominio": "antecedentes.sejusp.ms.gov.br",
       "saidas": 1
     },
     {
@@ -37,134 +25,142 @@
       "saidas": 1
     },
     {
-      "dominio": "licenciamento.imasul.ms.gov.br",
+      "dominio": "portalservicos.procon.ms.gov.br",
+      "saidas": 1
+    },
+    {
+      "dominio": "www.pge.ms.gov.br",
+      "saidas": 1
+    },
+    {
+      "dominio": "www.servicos.iagro.ms.gov.br",
       "saidas": 1
     }
   ],
   "semana": [
     {
       "dominio": "e-ms.ms.gov.br",
-      "saidas": 338
+      "saidas": 480
     },
     {
       "dominio": "www.sefaz.ms.gov.br",
-      "saidas": 144
+      "saidas": 182
     },
     {
       "dominio": "eservicos.sefaz.ms.gov.br",
-      "saidas": 53
-    },
-    {
-      "dominio": "ms.gov.br",
-      "saidas": 44
+      "saidas": 88
     },
     {
       "dominio": "servicos.efazenda.ms.gov.br",
-      "saidas": 44
+      "saidas": 82
+    },
+    {
+      "dominio": "ms.gov.br",
+      "saidas": 62
     },
     {
       "dominio": "www.meudetran.ms.gov.br",
-      "saidas": 37
+      "saidas": 48
     },
     {
       "dominio": "servicos.sejusp.ms.gov.br",
+      "saidas": 24
+    },
+    {
+      "dominio": "aacpdappls.net.ms.gov.br",
       "saidas": 20
     },
     {
       "dominio": "www.servicos.iagro.ms.gov.br",
-      "saidas": 15
+      "saidas": 17
     },
     {
-      "dominio": "aacpdappls.net.ms.gov.br",
-      "saidas": 14
-    },
-    {
-      "dominio": "www.cursos.ms.gov.br",
+      "dominio": "devir.pc.ms.gov.br",
       "saidas": 12
     }
   ],
   "mes": [
     {
       "dominio": "e-ms.ms.gov.br",
-      "saidas": 189
+      "saidas": 331
     },
     {
       "dominio": "www.sefaz.ms.gov.br",
-      "saidas": 88
+      "saidas": 126
     },
     {
       "dominio": "eservicos.sefaz.ms.gov.br",
-      "saidas": 32
+      "saidas": 67
     },
     {
       "dominio": "servicos.efazenda.ms.gov.br",
-      "saidas": 29
+      "saidas": 67
     },
     {
       "dominio": "ms.gov.br",
-      "saidas": 25
+      "saidas": 43
     },
     {
       "dominio": "www.meudetran.ms.gov.br",
-      "saidas": 18
+      "saidas": 29
     },
     {
       "dominio": "servicos.sejusp.ms.gov.br",
-      "saidas": 13
+      "saidas": 17
     },
     {
       "dominio": "aacpdappls.net.ms.gov.br",
-      "saidas": 10
+      "saidas": 16
+    },
+    {
+      "dominio": "devir.pc.ms.gov.br",
+      "saidas": 8
     },
     {
       "dominio": "www.escolagov.ms.gov.br",
-      "saidas": 7
-    },
-    {
-      "dominio": "www.cursos.ms.gov.br",
-      "saidas": 6
+      "saidas": 8
     }
   ],
   "ano": [
     {
       "dominio": "www.meudetran.ms.gov.br",
-      "saidas": 102510
+      "saidas": 102521
     },
     {
       "dominio": "servicos.efazenda.ms.gov.br",
-      "saidas": 100407
+      "saidas": 100445
     },
     {
       "dominio": "eservicos.sefaz.ms.gov.br",
-      "saidas": 93355
+      "saidas": 93390
     },
     {
       "dominio": "www.sefaz.ms.gov.br",
-      "saidas": 89294
+      "saidas": 89332
     },
     {
       "dominio": "portalservicos.jucems.ms.gov.br",
-      "saidas": 57653
+      "saidas": 57655
     },
     {
       "dominio": "servicos.sejusp.ms.gov.br",
-      "saidas": 57054
+      "saidas": 57058
     },
     {
       "dominio": "ms.gov.br",
-      "saidas": 55042
+      "saidas": 55060
     },
     {
       "dominio": "e-ms.ms.gov.br",
-      "saidas": 47483
+      "saidas": 47625
     },
     {
       "dominio": "antecedentes.sejusp.ms.gov.br",
-      "saidas": 30904
+      "saidas": 30908
     },
     {
       "dominio": "devir.pc.ms.gov.br",
-      "saidas": 24544
+      "saidas": 24550
     }
   ]
 }

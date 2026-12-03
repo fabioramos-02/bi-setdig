@@ -2,7 +2,7 @@
   {
     "titulo": "REUNIÃO",
     "tipo": "numero",
-    "total": 234
+    "total": 237
   },
   {
     "titulo": "EPIC",
@@ -12,17 +12,17 @@
   {
     "titulo": "FEATURE",
     "tipo": "numero",
-    "total": 116
+    "total": 118
   },
   {
     "titulo": "PBI",
     "tipo": "numero",
-    "total": 415
+    "total": 416
   },
   {
     "titulo": "TASK",
     "tipo": "numero",
-    "total": 1868
+    "total": 1890
   },
   {
     "titulo": "APLICATIVO",
@@ -52,7 +52,7 @@
   {
     "titulo": "EM DESENVOLVIMENTO",
     "tipo": "numero",
-    "total": 16
+    "total": 11
   },
   {
     "titulo": "DESCONTINUADOS",
@@ -62,7 +62,7 @@
   {
     "titulo": "TASK's ' sem UST's",
     "tipo": "grafico",
-    "total": 237,
+    "total": 231,
     "grupos": [
       {
         "rotulo": "Sem sprint",
@@ -70,7 +70,7 @@
       },
       {
         "rotulo": "Sprint 8",
-        "qtd": 64
+        "qtd": 58
       },
       {
         "rotulo": "Sprint 7",
@@ -105,15 +105,15 @@
   {
     "titulo": "PACOTES DE ENTREGA",
     "tipo": "grafico",
-    "total": 415,
+    "total": 416,
     "grupos": [
       {
         "rotulo": "Em Produção",
-        "qtd": 207
+        "qtd": 213
       },
       {
         "rotulo": "A fazer",
-        "qtd": 84
+        "qtd": 85
       },
       {
         "rotulo": "Área de Negócios",
@@ -125,18 +125,18 @@
       },
       {
         "rotulo": "Em Desenvolvimento",
-        "qtd": 16
+        "qtd": 11
       },
       {
         "rotulo": "Impedido",
         "qtd": 9
       },
       {
-        "rotulo": "Aguardando Validação do Órgão",
-        "qtd": 3
+        "rotulo": "Em Homologação",
+        "qtd": 2
       },
       {
-        "rotulo": "Em Homologação",
+        "rotulo": "Aguardando Validação do Órgão",
         "qtd": 2
       }
     ]

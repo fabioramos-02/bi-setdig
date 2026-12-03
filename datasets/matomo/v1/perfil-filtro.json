@@ -1,19 +1,19 @@
 {
   "dia": {
     "resumo": {
-      "homeVisitors": 200,
-      "atribuiveis": 2,
-      "proxyRatePct": 1.0,
-      "usoRealPct": 0.015,
-      "umACada": 6667,
+      "homeVisitors": 158,
+      "atribuiveis": 0,
+      "proxyRatePct": 0.0,
+      "usoRealPct": 0.0,
+      "umACada": 0,
       "limiarPct": 2.0
     },
     "distribuicao": [
       {
         "perfil": "CIDADAO",
         "perfilLabel": "Cidadão",
-        "visitas": 2,
-        "participacaoPct": 100.0
+        "visitas": 0,
+        "participacaoPct": 0.0
       },
       {
         "perfil": "SERVIDOR_PUBLICO",
@@ -23,30 +23,6 @@
       }
     ],
     "topServicos": [
-      {
-        "servico": "Termo de Verificação Fiscal (TVF)/Apreensão (TA)",
-        "perfil": "EMPRESA",
-        "perfilLabel": "Empresa",
-        "path": "/financas-e-impostos/termo-de-verificacao-fiscal-tvf-ou-termo-de-apreensao-ta-baixa-ou-alteracao99",
-        "visitas": 2,
-        "exclusivo": false
-      },
-      {
-        "servico": "Emissão da CNH",
-        "perfil": "CIDADAO",
-        "perfilLabel": "Cidadão",
-        "path": "/transito-e-transportes/emissao-da-carteira-nacional-de-habilitacao174",
-        "visitas": 1,
-        "exclusivo": true
-      },
-      {
-        "servico": "Boletim on-line de acidente sem vítimas",
-        "perfil": "CIDADAO",
-        "perfilLabel": "Cidadão",
-        "path": "/seguranca/051-boletim-on-line-de-acidente-de-transito-atendimento-sem-vitimas170",
-        "visitas": 1,
-        "exclusivo": true
-      },
       {
         "servico": "Certidão tributária estadual",
         "perfil": "CIDADAO",
@@ -70,6 +46,22 @@
         "path": "/transito-e-transportes/emissao-de-crlv-e-licenciamento-digital13",
         "visitas": 0,
         "exclusivo": false
+      },
+      {
+        "servico": "Emissão da CNH",
+        "perfil": "CIDADAO",
+        "perfilLabel": "Cidadão",
+        "path": "/transito-e-transportes/emissao-da-carteira-nacional-de-habilitacao174",
+        "visitas": 0,
+        "exclusivo": true
+      },
+      {
+        "servico": "Boletim on-line de acidente sem vítimas",
+        "perfil": "CIDADAO",
+        "perfilLabel": "Cidadão",
+        "path": "/seguranca/051-boletim-on-line-de-acidente-de-transito-atendimento-sem-vitimas170",
+        "visitas": 0,
+        "exclusivo": true
       },
       {
         "servico": "Delegacia Virtual (DEVIR)",
@@ -100,6 +92,14 @@
         "perfil": "SERVIDOR_PUBLICO",
         "perfilLabel": "Servidor Público",
         "path": "/ciencia-e-tecnologia/conceder-acesso-ao-matomo70",
+        "visitas": 0,
+        "exclusivo": true
+      },
+      {
+        "servico": "Solicitar acesso ao Grafana",
+        "perfil": "SERVIDOR_PUBLICO",
+        "perfilLabel": "Servidor Público",
+        "path": "/ciencia-e-tecnologia/solicitar-acesso-ao-grafana21",
         "visitas": 0,
         "exclusivo": true
       }
@@ -135,7 +135,7 @@
           "orgao": "Departamento Estadual de Trânsito de Mato Grosso do Sul",
           "icone": "directions_car",
           "path": "/transito-e-transportes/emissao-da-carteira-nacional-de-habilitacao174",
-          "visitas": 1,
+          "visitas": 0,
           "exclusivo": true
         },
         {
@@ -143,7 +143,7 @@
           "orgao": "Polícia Militar de Mato Grosso do Sul",
           "icone": "security",
           "path": "/seguranca/051-boletim-on-line-de-acidente-de-transito-atendimento-sem-vitimas170",
-          "visitas": 1,
+          "visitas": 0,
           "exclusivo": true
         },
         {
@@ -267,7 +267,7 @@
           "orgao": "Secretaria de Estado de Fazenda de Mato Grosso do Sul",
           "icone": "currency_exchange",
           "path": "/financas-e-impostos/termo-de-verificacao-fiscal-tvf-ou-termo-de-apreensao-ta-baixa-ou-alteracao99",
-          "visitas": 2,
+          "visitas": 0,
           "exclusivo": false
         }
       ],
@@ -285,7 +285,7 @@
           "orgao": "Secretaria de Estado de Fazenda de Mato Grosso do Sul",
           "icone": "currency_exchange",
           "path": "/financas-e-impostos/termo-de-verificacao-fiscal-tvf-ou-termo-de-apreensao-ta-baixa-ou-alteracao99",
-          "visitas": 2,
+          "visitas": 0,
           "exclusivo": false
         }
       ]
@@ -293,42 +293,50 @@
   },
   "semana": {
     "resumo": {
-      "homeVisitors": 1906,
-      "atribuiveis": 18,
-      "proxyRatePct": 0.9444,
-      "usoRealPct": 0.0142,
-      "umACada": 7059,
+      "homeVisitors": 2705,
+      "atribuiveis": 26,
+      "proxyRatePct": 0.9612,
+      "usoRealPct": 0.0144,
+      "umACada": 6936,
       "limiarPct": 2.0
     },
     "distribuicao": [
       {
         "perfil": "CIDADAO",
         "perfilLabel": "Cidadão",
-        "visitas": 18,
-        "participacaoPct": 100.0
+        "visitas": 25,
+        "participacaoPct": 96.1538
       },
       {
         "perfil": "SERVIDOR_PUBLICO",
         "perfilLabel": "Servidor Público",
-        "visitas": 0,
-        "participacaoPct": 0.0
+        "visitas": 1,
+        "participacaoPct": 3.8462
       }
     ],
     "topServicos": [
-      {
-        "servico": "Termo de Verificação Fiscal (TVF)/Apreensão (TA)",
-        "perfil": "EMPRESA",
-        "perfilLabel": "Empresa",
-        "path": "/financas-e-impostos/termo-de-verificacao-fiscal-tvf-ou-termo-de-apreensao-ta-baixa-ou-alteracao99",
-        "visitas": 9,
-        "exclusivo": false
-      },
       {
         "servico": "Delegacia Virtual (DEVIR)",
         "perfil": "CIDADAO",
         "perfilLabel": "Cidadão",
         "path": "/seguranca/delegacia-virtual-devir105",
-        "visitas": 8,
+        "visitas": 13,
+        "exclusivo": true
+      },
+      {
+        "servico": "Termo de Verificação Fiscal (TVF)/Apreensão (TA)",
+        "perfil": "EMPRESA",
+        "perfilLabel": "Empresa",
+        "path": "/financas-e-impostos/termo-de-verificacao-fiscal-tvf-ou-termo-de-apreensao-ta-baixa-ou-alteracao99",
+        "visitas": 12,
+        "exclusivo": false
+      },
+      {
+        "servico": "Boletim on-line de acidente sem vítimas",
+        "perfil": "CIDADAO",
+        "perfilLabel": "Cidadão",
+        "path": "/seguranca/051-boletim-on-line-de-acidente-de-transito-atendimento-sem-vitimas170",
+        "visitas": 6,
         "exclusivo": true
       },
       {
@@ -340,19 +348,11 @@
         "exclusivo": true
       },
       {
-        "servico": "Boletim on-line de acidente sem vítimas",
-        "perfil": "CIDADAO",
-        "perfilLabel": "Cidadão",
-        "path": "/seguranca/051-boletim-on-line-de-acidente-de-transito-atendimento-sem-vitimas170",
-        "visitas": 4,
-        "exclusivo": true
-      },
-      {
         "servico": "Certidão tributária estadual",
         "perfil": "CIDADAO",
         "perfilLabel": "Cidadão",
         "path": "/financas-e-impostos/certidao-tributaria-estadual-emissao-certidao-circunstanciada-de-debitos-estaduais174",
-        "visitas": 2,
+        "visitas": 4,
         "exclusivo": false
       },
       {
@@ -360,6 +360,14 @@
         "perfil": "CIDADAO",
         "perfilLabel": "Cidadão",
         "path": "/assistencia-social/solicitacao-de-inclusao-no-programa-mais-social118",
+        "visitas": 1,
+        "exclusivo": true
+      },
+      {
+        "servico": "Primeiro acesso aos canais institucionais",
+        "perfil": "SERVIDOR_PUBLICO",
+        "perfilLabel": "Servidor Público",
+        "path": "/ciencia-e-tecnologia/solicitar-primeiro-acesso-aos-canais-institucionais-oficiais9",
         "visitas": 1,
         "exclusivo": true
       },
@@ -386,14 +394,6 @@
         "path": "/empresa-industria-e-comercio/solicitar-emissao-de-2a-via-de-conta-de-agua-e-esgoto113",
         "visitas": 0,
         "exclusivo": false
-      },
-      {
-        "servico": "Conceder acesso ao Matomo",
-        "perfil": "SERVIDOR_PUBLICO",
-        "perfilLabel": "Servidor Público",
-        "path": "/ciencia-e-tecnologia/conceder-acesso-ao-matomo70",
-        "visitas": 0,
-        "exclusivo": true
       }
     ],
     "servicosPorPerfil": {
@@ -403,7 +403,7 @@
           "orgao": "Secretaria de Estado de Fazenda de Mato Grosso do Sul",
           "icone": "currency_exchange",
           "path": "/financas-e-impostos/certidao-tributaria-estadual-emissao-certidao-circunstanciada-de-debitos-estaduais174",
-          "visitas": 2,
+          "visitas": 4,
           "exclusivo": false
         },
         {
@@ -435,7 +435,299 @@
           "orgao": "Polícia Militar de Mato Grosso do Sul",
           "icone": "security",
           "path": "/seguranca/051-boletim-on-line-de-acidente-de-transito-atendimento-sem-vitimas170",
+          "visitas": 6,
+          "exclusivo": true
+        },
+        {
+          "servico": "Delegacia Virtual (DEVIR)",
+          "orgao": "Polícia Civil de Mato Grosso do Sul",
+          "icone": "security",
+          "path": "/seguranca/delegacia-virtual-devir105",
+          "visitas": 13,
+          "exclusivo": true
+        },
+        {
+          "servico": "2ª via de conta de água/esgoto",
+          "orgao": "Empresa de Saneamento de Mato Grosso do Sul",
+          "icone": "apartment",
+          "path": "/empresa-industria-e-comercio/solicitar-emissao-de-2a-via-de-conta-de-agua-e-esgoto113",
+          "visitas": 0,
+          "exclusivo": false
+        },
+        {
+          "servico": "Inclusão no Programa Mais Social",
+          "orgao": "Secretaria de Estado de Assistência Social e Direitos Humanos",
+          "icone": "diversity_3",
+          "path": "/assistencia-social/solicitacao-de-inclusao-no-programa-mais-social118",
+          "visitas": 1,
+          "exclusivo": true
+        }
+      ],
+      "SERVIDOR_PUBLICO": [
+        {
+          "servico": "Conceder acesso ao Matomo",
+          "orgao": "Secretaria de Estado de Governo e Gestão Estratégica de Mato Grosso do Sul",
+          "icone": "biotech",
+          "path": "/ciencia-e-tecnologia/conceder-acesso-ao-matomo70",
+          "visitas": 0,
+          "exclusivo": true
+        },
+        {
+          "servico": "Consultar Fila ambulatorial",
+          "orgao": "Secretaria de Estado de Saúde de Mato Grosso do Sul",
+          "icone": "medical_services",
+          "path": "/saude-e-cuidado/consultar-fila-ambulatorial118",
+          "visitas": 0,
+          "exclusivo": false
+        },
+        {
+          "servico": "Solicitar acesso ao Grafana",
+          "orgao": "Secretaria de Estado de Governo e Gestão Estratégica de Mato Grosso do Sul",
+          "icone": "biotech",
+          "path": "/ciencia-e-tecnologia/solicitar-acesso-ao-grafana21",
+          "visitas": 0,
+          "exclusivo": true
+        },
+        {
+          "servico": "Primeiro acesso aos canais institucionais",
+          "orgao": "Secretaria de Estado de Governo e Gestão Estratégica de Mato Grosso do Sul",
+          "icone": "biotech",
+          "path": "/ciencia-e-tecnologia/solicitar-primeiro-acesso-aos-canais-institucionais-oficiais9",
+          "visitas": 1,
+          "exclusivo": true
+        },
+        {
+          "servico": "Aumento de quota de e-mail oficial",
+          "orgao": "Secretaria de Estado de Governo e Gestão Estratégica de Mato Grosso do Sul",
+          "icone": "biotech",
+          "path": "/ciencia-e-tecnologia/solicitar-aumento-de-quota-de-e-mail-oficial87",
+          "visitas": 0,
+          "exclusivo": true
+        },
+        {
+          "servico": "Liberação/bloqueio de acesso à internet",
+          "orgao": "Secretaria de Estado de Governo e Gestão Estratégica de Mato Grosso do Sul",
+          "icone": "biotech",
+          "path": "/ciencia-e-tecnologia/solicitar-liberacao-ou-bloqueio-de-acesso-a-conteudo-da-internet93",
+          "visitas": 0,
+          "exclusivo": true
+        },
+        {
+          "servico": "Acesso aos sistemas institucionais SETDIG",
+          "orgao": "Secretaria de Estado de Governo e Gestão Estratégica de Mato Grosso do Sul",
+          "icone": "biotech",
+          "path": "/ciencia-e-tecnologia/solicitar-acesso-aos-sistemas-institucionais-mantidos-pela-setdig91",
+          "visitas": 0,
+          "exclusivo": true
+        },
+        {
+          "servico": "Treinamento do WordPress",
+          "orgao": "Secretaria de Estado de Governo e Gestão Estratégica de Mato Grosso do Sul",
+          "icone": "biotech",
+          "path": "/ciencia-e-tecnologia/solicitar-treinamento-do-wordpress70",
+          "visitas": 0,
+          "exclusivo": true
+        }
+      ],
+      "EMPRESA": [
+        {
+          "servico": "Certidão tributária estadual",
+          "orgao": "Secretaria de Estado de Fazenda de Mato Grosso do Sul",
+          "icone": "currency_exchange",
+          "path": "/financas-e-impostos/certidao-tributaria-estadual-emissao-certidao-circunstanciada-de-debitos-estaduais174",
           "visitas": 4,
+          "exclusivo": false
+        },
+        {
+          "servico": "Emitir CRLV-e (licenciamento digital)",
+          "orgao": "Departamento Estadual de Trânsito de Mato Grosso do Sul",
+          "icone": "directions_car",
+          "path": "/transito-e-transportes/emissao-de-crlv-e-licenciamento-digital13",
+          "visitas": 0,
+          "exclusivo": false
+        },
+        {
+          "servico": "2ª via de conta de água/esgoto",
+          "orgao": "Empresa de Saneamento de Mato Grosso do Sul",
+          "icone": "apartment",
+          "path": "/empresa-industria-e-comercio/solicitar-emissao-de-2a-via-de-conta-de-agua-e-esgoto113",
+          "visitas": 0,
+          "exclusivo": false
+        },
+        {
+          "servico": "Termo de Verificação Fiscal (TVF)/Apreensão (TA)",
+          "orgao": "Secretaria de Estado de Fazenda de Mato Grosso do Sul",
+          "icone": "currency_exchange",
+          "path": "/financas-e-impostos/termo-de-verificacao-fiscal-tvf-ou-termo-de-apreensao-ta-baixa-ou-alteracao99",
+          "visitas": 12,
+          "exclusivo": false
+        }
+      ],
+      "GESTAO_PUBLICA": [
+        {
+          "servico": "Certidão tributária estadual",
+          "orgao": "Secretaria de Estado de Fazenda de Mato Grosso do Sul",
+          "icone": "currency_exchange",
+          "path": "/financas-e-impostos/certidao-tributaria-estadual-emissao-certidao-circunstanciada-de-debitos-estaduais174",
+          "visitas": 4,
+          "exclusivo": false
+        },
+        {
+          "servico": "Termo de Verificação Fiscal (TVF)/Apreensão (TA)",
+          "orgao": "Secretaria de Estado de Fazenda de Mato Grosso do Sul",
+          "icone": "currency_exchange",
+          "path": "/financas-e-impostos/termo-de-verificacao-fiscal-tvf-ou-termo-de-apreensao-ta-baixa-ou-alteracao99",
+          "visitas": 12,
+          "exclusivo": false
+        }
+      ]
+    }
+  },
+  "mes": {
+    "resumo": {
+      "homeVisitors": 1844,
+      "atribuiveis": 19,
+      "proxyRatePct": 1.0304,
+      "usoRealPct": 0.0155,
+      "umACada": 6470,
+      "limiarPct": 2.0
+    },
+    "distribuicao": [
+      {
+        "perfil": "CIDADAO",
+        "perfilLabel": "Cidadão",
+        "visitas": 18,
+        "participacaoPct": 94.7368
+      },
+      {
+        "perfil": "SERVIDOR_PUBLICO",
+        "perfilLabel": "Servidor Público",
+        "visitas": 1,
+        "participacaoPct": 5.2632
+      }
+    ],
+    "topServicos": [
+      {
+        "servico": "Termo de Verificação Fiscal (TVF)/Apreensão (TA)",
+        "perfil": "EMPRESA",
+        "perfilLabel": "Empresa",
+        "path": "/financas-e-impostos/termo-de-verificacao-fiscal-tvf-ou-termo-de-apreensao-ta-baixa-ou-alteracao99",
+        "visitas": 9,
+        "exclusivo": false
+      },
+      {
+        "servico": "Delegacia Virtual (DEVIR)",
+        "perfil": "CIDADAO",
+        "perfilLabel": "Cidadão",
+        "path": "/seguranca/delegacia-virtual-devir105",
+        "visitas": 8,
+        "exclusivo": true
+      },
+      {
+        "servico": "Boletim on-line de acidente sem vítimas",
+        "perfil": "CIDADAO",
+        "perfilLabel": "Cidadão",
+        "path": "/seguranca/051-boletim-on-line-de-acidente-de-transito-atendimento-sem-vitimas170",
+        "visitas": 6,
+        "exclusivo": true
+      },
+      {
+        "servico": "Certidão tributária estadual",
+        "perfil": "CIDADAO",
+        "perfilLabel": "Cidadão",
+        "path": "/financas-e-impostos/certidao-tributaria-estadual-emissao-certidao-circunstanciada-de-debitos-estaduais174",
+        "visitas": 3,
+        "exclusivo": false
+      },
+      {
+        "servico": "Emissão da CNH",
+        "perfil": "CIDADAO",
+        "perfilLabel": "Cidadão",
+        "path": "/transito-e-transportes/emissao-da-carteira-nacional-de-habilitacao174",
+        "visitas": 3,
+        "exclusivo": true
+      },
+      {
+        "servico": "Inclusão no Programa Mais Social",
+        "perfil": "CIDADAO",
+        "perfilLabel": "Cidadão",
+        "path": "/assistencia-social/solicitacao-de-inclusao-no-programa-mais-social118",
+        "visitas": 1,
+        "exclusivo": true
+      },
+      {
+        "servico": "Primeiro acesso aos canais institucionais",
+        "perfil": "SERVIDOR_PUBLICO",
+        "perfilLabel": "Servidor Público",
+        "path": "/ciencia-e-tecnologia/solicitar-primeiro-acesso-aos-canais-institucionais-oficiais9",
+        "visitas": 1,
+        "exclusivo": true
+      },
+      {
+        "servico": "Consultar Fila ambulatorial",
+        "perfil": "CIDADAO",
+        "perfilLabel": "Cidadão",
+        "path": "/saude-e-cuidado/consultar-fila-ambulatorial118",
+        "visitas": 0,
+        "exclusivo": false
+      },
+      {
+        "servico": "Emitir CRLV-e (licenciamento digital)",
+        "perfil": "CIDADAO",
+        "perfilLabel": "Cidadão",
+        "path": "/transito-e-transportes/emissao-de-crlv-e-licenciamento-digital13",
+        "visitas": 0,
+        "exclusivo": false
+      },
+      {
+        "servico": "2ª via de conta de água/esgoto",
+        "perfil": "CIDADAO",
+        "perfilLabel": "Cidadão",
+        "path": "/empresa-industria-e-comercio/solicitar-emissao-de-2a-via-de-conta-de-agua-e-esgoto113",
+        "visitas": 0,
+        "exclusivo": false
+      }
+    ],
+    "servicosPorPerfil": {
+      "CIDADAO": [
+        {
+          "servico": "Certidão tributária estadual",
+          "orgao": "Secretaria de Estado de Fazenda de Mato Grosso do Sul",
+          "icone": "currency_exchange",
+          "path": "/financas-e-impostos/certidao-tributaria-estadual-emissao-certidao-circunstanciada-de-debitos-estaduais174",
+          "visitas": 3,
+          "exclusivo": false
+        },
+        {
+          "servico": "Consultar Fila ambulatorial",
+          "orgao": "Secretaria de Estado de Saúde de Mato Grosso do Sul",
+          "icone": "medical_services",
+          "path": "/saude-e-cuidado/consultar-fila-ambulatorial118",
+          "visitas": 0,
+          "exclusivo": false
+        },
+        {
+          "servico": "Emitir CRLV-e (licenciamento digital)",
+          "orgao": "Departamento Estadual de Trânsito de Mato Grosso do Sul",
+          "icone": "directions_car",
+          "path": "/transito-e-transportes/emissao-de-crlv-e-licenciamento-digital13",
+          "visitas": 0,
+          "exclusivo": false
+        },
+        {
+          "servico": "Emissão da CNH",
+          "orgao": "Departamento Estadual de Trânsito de Mato Grosso do Sul",
+          "icone": "directions_car",
+          "path": "/transito-e-transportes/emissao-da-carteira-nacional-de-habilitacao174",
+          "visitas": 3,
+          "exclusivo": true
+        },
+        {
+          "servico": "Boletim on-line de acidente sem vítimas",
+          "orgao": "Polícia Militar de Mato Grosso do Sul",
+          "icone": "security",
+          "path": "/seguranca/051-boletim-on-line-de-acidente-de-transito-atendimento-sem-vitimas170",
+          "visitas": 6,
           "exclusivo": true
         },
         {
@@ -493,7 +785,7 @@
           "orgao": "Secretaria de Estado de Governo e Gestão Estratégica de Mato Grosso do Sul",
           "icone": "biotech",
           "path": "/ciencia-e-tecnologia/solicitar-primeiro-acesso-aos-canais-institucionais-oficiais9",
-          "visitas": 0,
+          "visitas": 1,
           "exclusivo": true
         },
         {
@@ -535,7 +827,7 @@
           "orgao": "Secretaria de Estado de Fazenda de Mato Grosso do Sul",
           "icone": "currency_exchange",
           "path": "/financas-e-impostos/certidao-tributaria-estadual-emissao-certidao-circunstanciada-de-debitos-estaduais174",
-          "visitas": 2,
+          "visitas": 3,
           "exclusivo": false
         },
         {
@@ -569,7 +861,7 @@
           "orgao": "Secretaria de Estado de Fazenda de Mato Grosso do Sul",
           "icone": "currency_exchange",
           "path": "/financas-e-impostos/certidao-tributaria-estadual-emissao-certidao-circunstanciada-de-debitos-estaduais174",
-          "visitas": 2,
+          "visitas": 3,
           "exclusivo": false
         },
         {
@@ -578,298 +870,6 @@
           "icone": "currency_exchange",
           "path": "/financas-e-impostos/termo-de-verificacao-fiscal-tvf-ou-termo-de-apreensao-ta-baixa-ou-alteracao99",
           "visitas": 9,
-          "exclusivo": false
-        }
-      ]
-    }
-  },
-  "mes": {
-    "resumo": {
-      "homeVisitors": 1045,
-      "atribuiveis": 11,
-      "proxyRatePct": 1.0526,
-      "usoRealPct": 0.0158,
-      "umACada": 6333,
-      "limiarPct": 2.0
-    },
-    "distribuicao": [
-      {
-        "perfil": "CIDADAO",
-        "perfilLabel": "Cidadão",
-        "visitas": 11,
-        "participacaoPct": 100.0
-      },
-      {
-        "perfil": "SERVIDOR_PUBLICO",
-        "perfilLabel": "Servidor Público",
-        "visitas": 0,
-        "participacaoPct": 0.0
-      }
-    ],
-    "topServicos": [
-      {
-        "servico": "Termo de Verificação Fiscal (TVF)/Apreensão (TA)",
-        "perfil": "EMPRESA",
-        "perfilLabel": "Empresa",
-        "path": "/financas-e-impostos/termo-de-verificacao-fiscal-tvf-ou-termo-de-apreensao-ta-baixa-ou-alteracao99",
-        "visitas": 6,
-        "exclusivo": false
-      },
-      {
-        "servico": "Boletim on-line de acidente sem vítimas",
-        "perfil": "CIDADAO",
-        "perfilLabel": "Cidadão",
-        "path": "/seguranca/051-boletim-on-line-de-acidente-de-transito-atendimento-sem-vitimas170",
-        "visitas": 4,
-        "exclusivo": true
-      },
-      {
-        "servico": "Emissão da CNH",
-        "perfil": "CIDADAO",
-        "perfilLabel": "Cidadão",
-        "path": "/transito-e-transportes/emissao-da-carteira-nacional-de-habilitacao174",
-        "visitas": 3,
-        "exclusivo": true
-      },
-      {
-        "servico": "Delegacia Virtual (DEVIR)",
-        "perfil": "CIDADAO",
-        "perfilLabel": "Cidadão",
-        "path": "/seguranca/delegacia-virtual-devir105",
-        "visitas": 3,
-        "exclusivo": true
-      },
-      {
-        "servico": "Certidão tributária estadual",
-        "perfil": "CIDADAO",
-        "perfilLabel": "Cidadão",
-        "path": "/financas-e-impostos/certidao-tributaria-estadual-emissao-certidao-circunstanciada-de-debitos-estaduais174",
-        "visitas": 1,
-        "exclusivo": false
-      },
-      {
-        "servico": "Inclusão no Programa Mais Social",
-        "perfil": "CIDADAO",
-        "perfilLabel": "Cidadão",
-        "path": "/assistencia-social/solicitacao-de-inclusao-no-programa-mais-social118",
-        "visitas": 1,
-        "exclusivo": true
-      },
-      {
-        "servico": "Consultar Fila ambulatorial",
-        "perfil": "CIDADAO",
-        "perfilLabel": "Cidadão",
-        "path": "/saude-e-cuidado/consultar-fila-ambulatorial118",
-        "visitas": 0,
-        "exclusivo": false
-      },
-      {
-        "servico": "Emitir CRLV-e (licenciamento digital)",
-        "perfil": "CIDADAO",
-        "perfilLabel": "Cidadão",
-        "path": "/transito-e-transportes/emissao-de-crlv-e-licenciamento-digital13",
-        "visitas": 0,
-        "exclusivo": false
-      },
-      {
-        "servico": "2ª via de conta de água/esgoto",
-        "perfil": "CIDADAO",
-        "perfilLabel": "Cidadão",
-        "path": "/empresa-industria-e-comercio/solicitar-emissao-de-2a-via-de-conta-de-agua-e-esgoto113",
-        "visitas": 0,
-        "exclusivo": false
-      },
-      {
-        "servico": "Conceder acesso ao Matomo",
-        "perfil": "SERVIDOR_PUBLICO",
-        "perfilLabel": "Servidor Público",
-        "path": "/ciencia-e-tecnologia/conceder-acesso-ao-matomo70",
-        "visitas": 0,
-        "exclusivo": true
-      }
-    ],
-    "servicosPorPerfil": {
-      "CIDADAO": [
-        {
-          "servico": "Certidão tributária estadual",
-          "orgao": "Secretaria de Estado de Fazenda de Mato Grosso do Sul",
-          "icone": "currency_exchange",
-          "path": "/financas-e-impostos/certidao-tributaria-estadual-emissao-certidao-circunstanciada-de-debitos-estaduais174",
-          "visitas": 1,
-          "exclusivo": false
-        },
-        {
-          "servico": "Consultar Fila ambulatorial",
-          "orgao": "Secretaria de Estado de Saúde de Mato Grosso do Sul",
-          "icone": "medical_services",
-          "path": "/saude-e-cuidado/consultar-fila-ambulatorial118",
-          "visitas": 0,
-          "exclusivo": false
-        },
-        {
-          "servico": "Emitir CRLV-e (licenciamento digital)",
-          "orgao": "Departamento Estadual de Trânsito de Mato Grosso do Sul",
-          "icone": "directions_car",
-          "path": "/transito-e-transportes/emissao-de-crlv-e-licenciamento-digital13",
-          "visitas": 0,
-          "exclusivo": false
-        },
-        {
-          "servico": "Emissão da CNH",
-          "orgao": "Departamento Estadual de Trânsito de Mato Grosso do Sul",
-          "icone": "directions_car",
-          "path": "/transito-e-transportes/emissao-da-carteira-nacional-de-habilitacao174",
-          "visitas": 3,
-          "exclusivo": true
-        },
-        {
-          "servico": "Boletim on-line de acidente sem vítimas",
-          "orgao": "Polícia Militar de Mato Grosso do Sul",
-          "icone": "security",
-          "path": "/seguranca/051-boletim-on-line-de-acidente-de-transito-atendimento-sem-vitimas170",
-          "visitas": 4,
-          "exclusivo": true
-        },
-        {
-          "servico": "Delegacia Virtual (DEVIR)",
-          "orgao": "Polícia Civil de Mato Grosso do Sul",
-          "icone": "security",
-          "path": "/seguranca/delegacia-virtual-devir105",
-          "visitas": 3,
-          "exclusivo": true
-        },
-        {
-          "servico": "2ª via de conta de água/esgoto",
-          "orgao": "Empresa de Saneamento de Mato Grosso do Sul",
-          "icone": "apartment",
-          "path": "/empresa-industria-e-comercio/solicitar-emissao-de-2a-via-de-conta-de-agua-e-esgoto113",
-          "visitas": 0,
-          "exclusivo": false
-        },
-        {
-          "servico": "Inclusão no Programa Mais Social",
-          "orgao": "Secretaria de Estado de Assistência Social e Direitos Humanos",
-          "icone": "diversity_3",
-          "path": "/assistencia-social/solicitacao-de-inclusao-no-programa-mais-social118",
-          "visitas": 1,
-          "exclusivo": true
-        }
-      ],
-      "SERVIDOR_PUBLICO": [
-        {
-          "servico": "Conceder acesso ao Matomo",
-          "orgao": "Secretaria de Estado de Governo e Gestão Estratégica de Mato Grosso do Sul",
-          "icone": "biotech",
-          "path": "/ciencia-e-tecnologia/conceder-acesso-ao-matomo70",
-          "visitas": 0,
-          "exclusivo": true
-        },
-        {
-          "servico": "Consultar Fila ambulatorial",
-          "orgao": "Secretaria de Estado de Saúde de Mato Grosso do Sul",
-          "icone": "medical_services",
-          "path": "/saude-e-cuidado/consultar-fila-ambulatorial118",
-          "visitas": 0,
-          "exclusivo": false
-        },
-        {
-          "servico": "Solicitar acesso ao Grafana",
-          "orgao": "Secretaria de Estado de Governo e Gestão Estratégica de Mato Grosso do Sul",
-          "icone": "biotech",
-          "path": "/ciencia-e-tecnologia/solicitar-acesso-ao-grafana21",
-          "visitas": 0,
-          "exclusivo": true
-        },
-        {
-          "servico": "Primeiro acesso aos canais institucionais",
-          "orgao": "Secretaria de Estado de Governo e Gestão Estratégica de Mato Grosso do Sul",
-          "icone": "biotech",
-          "path": "/ciencia-e-tecnologia/solicitar-primeiro-acesso-aos-canais-institucionais-oficiais9",
-          "visitas": 0,
-          "exclusivo": true
-        },
-        {
-          "servico": "Aumento de quota de e-mail oficial",
-          "orgao": "Secretaria de Estado de Governo e Gestão Estratégica de Mato Grosso do Sul",
-          "icone": "biotech",
-          "path": "/ciencia-e-tecnologia/solicitar-aumento-de-quota-de-e-mail-oficial87",
-          "visitas": 0,
-          "exclusivo": true
-        },
-        {
-          "servico": "Liberação/bloqueio de acesso à internet",
-          "orgao": "Secretaria de Estado de Governo e Gestão Estratégica de Mato Grosso do Sul",
-          "icone": "biotech",
-          "path": "/ciencia-e-tecnologia/solicitar-liberacao-ou-bloqueio-de-acesso-a-conteudo-da-internet93",
-          "visitas": 0,
-          "exclusivo": true
-        },
-        {
-          "servico": "Acesso aos sistemas institucionais SETDIG",
-          "orgao": "Secretaria de Estado de Governo e Gestão Estratégica de Mato Grosso do Sul",
-          "icone": "biotech",
-          "path": "/ciencia-e-tecnologia/solicitar-acesso-aos-sistemas-institucionais-mantidos-pela-setdig91",
-          "visitas": 0,
-          "exclusivo": true
-        },
-        {
-          "servico": "Treinamento do WordPress",
-          "orgao": "Secretaria de Estado de Governo e Gestão Estratégica de Mato Grosso do Sul",
-          "icone": "biotech",
-          "path": "/ciencia-e-tecnologia/solicitar-treinamento-do-wordpress70",
-          "visitas": 0,
-          "exclusivo": true
-        }
-      ],
-      "EMPRESA": [
-        {
-          "servico": "Certidão tributária estadual",
-          "orgao": "Secretaria de Estado de Fazenda de Mato Grosso do Sul",
-          "icone": "currency_exchange",
-          "path": "/financas-e-impostos/certidao-tributaria-estadual-emissao-certidao-circunstanciada-de-debitos-estaduais174",
-          "visitas": 1,
-          "exclusivo": false
-        },
-        {
-          "servico": "Emitir CRLV-e (licenciamento digital)",
-          "orgao": "Departamento Estadual de Trânsito de Mato Grosso do Sul",
-          "icone": "directions_car",
-          "path": "/transito-e-transportes/emissao-de-crlv-e-licenciamento-digital13",
-          "visitas": 0,
-          "exclusivo": false
-        },
-        {
-          "servico": "2ª via de conta de água/esgoto",
-          "orgao": "Empresa de Saneamento de Mato Grosso do Sul",
-          "icone": "apartment",
-          "path": "/empresa-industria-e-comercio/solicitar-emissao-de-2a-via-de-conta-de-agua-e-esgoto113",
-          "visitas": 0,
-          "exclusivo": false
-        },
-        {
-          "servico": "Termo de Verificação Fiscal (TVF)/Apreensão (TA)",
-          "orgao": "Secretaria de Estado de Fazenda de Mato Grosso do Sul",
-          "icone": "currency_exchange",
-          "path": "/financas-e-impostos/termo-de-verificacao-fiscal-tvf-ou-termo-de-apreensao-ta-baixa-ou-alteracao99",
-          "visitas": 6,
-          "exclusivo": false
-        }
-      ],
-      "GESTAO_PUBLICA": [
-        {
-          "servico": "Certidão tributária estadual",
-          "orgao": "Secretaria de Estado de Fazenda de Mato Grosso do Sul",
-          "icone": "currency_exchange",
-          "path": "/financas-e-impostos/certidao-tributaria-estadual-emissao-certidao-circunstanciada-de-debitos-estaduais174",
-          "visitas": 1,
-          "exclusivo": false
-        },
-        {
-          "servico": "Termo de Verificação Fiscal (TVF)/Apreensão (TA)",
-          "orgao": "Secretaria de Estado de Fazenda de Mato Grosso do Sul",
-          "icone": "currency_exchange",
-          "path": "/financas-e-impostos/termo-de-verificacao-fiscal-tvf-ou-termo-de-apreensao-ta-baixa-ou-alteracao99",
-          "visitas": 6,
           "exclusivo": false
         }
       ]
@@ -877,10 +877,10 @@
   },
   "ano": {
     "resumo": {
-      "homeVisitors": 1219434,
-      "atribuiveis": 117838,
-      "proxyRatePct": 9.6633,
-      "usoRealPct": 0.145,
+      "homeVisitors": 1220233,
+      "atribuiveis": 117846,
+      "proxyRatePct": 9.6577,
+      "usoRealPct": 0.1449,
       "umACada": 690,
       "limiarPct": 2.0
     },
@@ -888,14 +888,14 @@
       {
         "perfil": "CIDADAO",
         "perfilLabel": "Cidadão",
-        "visitas": 117336,
-        "participacaoPct": 99.574
+        "visitas": 117343,
+        "participacaoPct": 99.5732
       },
       {
         "perfil": "SERVIDOR_PUBLICO",
         "perfilLabel": "Servidor Público",
-        "visitas": 502,
-        "participacaoPct": 0.426
+        "visitas": 503,
+        "participacaoPct": 0.4268
       }
     ],
     "topServicos": [
@@ -904,7 +904,7 @@
         "perfil": "CIDADAO",
         "perfilLabel": "Cidadão",
         "path": "/seguranca/delegacia-virtual-devir105",
-        "visitas": 53795,
+        "visitas": 53800,
         "exclusivo": true
       },
       {
@@ -936,7 +936,7 @@
         "perfil": "EMPRESA",
         "perfilLabel": "Empresa",
         "path": "/financas-e-impostos/termo-de-verificacao-fiscal-tvf-ou-termo-de-apreensao-ta-baixa-ou-alteracao99",
-        "visitas": 18803,
+        "visitas": 18806,
         "exclusivo": false
       },
       {
@@ -944,7 +944,7 @@
         "perfil": "CIDADAO",
         "perfilLabel": "Cidadão",
         "path": "/financas-e-impostos/certidao-tributaria-estadual-emissao-certidao-circunstanciada-de-debitos-estaduais174",
-        "visitas": 9405,
+        "visitas": 9407,
         "exclusivo": false
       },
       {
@@ -952,7 +952,7 @@
         "perfil": "CIDADAO",
         "perfilLabel": "Cidadão",
         "path": "/seguranca/051-boletim-on-line-de-acidente-de-transito-atendimento-sem-vitimas170",
-        "visitas": 5241,
+        "visitas": 5243,
         "exclusivo": true
       },
       {
@@ -987,7 +987,7 @@
           "orgao": "Secretaria de Estado de Fazenda de Mato Grosso do Sul",
           "icone": "currency_exchange",
           "path": "/financas-e-impostos/certidao-tributaria-estadual-emissao-certidao-circunstanciada-de-debitos-estaduais174",
-          "visitas": 9405,
+          "visitas": 9407,
           "exclusivo": false
         },
         {
@@ -1019,7 +1019,7 @@
           "orgao": "Polícia Militar de Mato Grosso do Sul",
           "icone": "security",
           "path": "/seguranca/051-boletim-on-line-de-acidente-de-transito-atendimento-sem-vitimas170",
-          "visitas": 5241,
+          "visitas": 5243,
           "exclusivo": true
         },
         {
@@ -1027,7 +1027,7 @@
           "orgao": "Polícia Civil de Mato Grosso do Sul",
           "icone": "security",
           "path": "/seguranca/delegacia-virtual-devir105",
-          "visitas": 53795,
+          "visitas": 53800,
           "exclusivo": true
         },
         {
@@ -1077,7 +1077,7 @@
           "orgao": "Secretaria de Estado de Governo e Gestão Estratégica de Mato Grosso do Sul",
           "icone": "biotech",
           "path": "/ciencia-e-tecnologia/solicitar-primeiro-acesso-aos-canais-institucionais-oficiais9",
-          "visitas": 89,
+          "visitas": 90,
           "exclusivo": true
         },
         {
@@ -1119,7 +1119,7 @@
           "orgao": "Secretaria de Estado de Fazenda de Mato Grosso do Sul",
           "icone": "currency_exchange",
           "path": "/financas-e-impostos/certidao-tributaria-estadual-emissao-certidao-circunstanciada-de-debitos-estaduais174",
-          "visitas": 9405,
+          "visitas": 9407,
           "exclusivo": false
         },
         {
@@ -1143,7 +1143,7 @@
           "orgao": "Secretaria de Estado de Fazenda de Mato Grosso do Sul",
           "icone": "currency_exchange",
           "path": "/financas-e-impostos/termo-de-verificacao-fiscal-tvf-ou-termo-de-apreensao-ta-baixa-ou-alteracao99",
-          "visitas": 18803,
+          "visitas": 18806,
           "exclusivo": false
         }
       ],
@@ -1153,7 +1153,7 @@
           "orgao": "Secretaria de Estado de Fazenda de Mato Grosso do Sul",
           "icone": "currency_exchange",
           "path": "/financas-e-impostos/certidao-tributaria-estadual-emissao-certidao-circunstanciada-de-debitos-estaduais174",
-          "visitas": 9405,
+          "visitas": 9407,
           "exclusivo": false
         },
         {
@@ -1161,7 +1161,7 @@
           "orgao": "Secretaria de Estado de Fazenda de Mato Grosso do Sul",
           "icone": "currency_exchange",
           "path": "/financas-e-impostos/termo-de-verificacao-fiscal-tvf-ou-termo-de-apreensao-ta-baixa-ou-alteracao99",
-          "visitas": 18803,
+          "visitas": 18806,
           "exclusivo": false
         }
       ]

@@ -2,32 +2,44 @@
   "dia": [
     {
       "termo": "ipva",
-      "buscas": 5
+      "buscas": 3
     }
   ],
   "semana": [
     {
       "termo": "ipva",
-      "buscas": 33
+      "buscas": 52
     },
     {
       "termo": "inscrição estadual",
-      "buscas": 6
+      "buscas": 7
     },
     {
       "termo": "procon",
-      "buscas": 6
+      "buscas": 7
     },
     {
       "termo": "servidor",
-      "buscas": 4
+      "buscas": 6
     },
     {
       "termo": "itcd",
       "buscas": 2
     },
     {
+      "termo": "substituição tributária",
+      "buscas": 2
+    },
+    {
+      "termo": "autoparcelamento",
+      "buscas": 1
+    },
+    {
       "termo": "carnaval",
+      "buscas": 1
+    },
+    {
+      "termo": "cidadão",
       "buscas": 1
     },
     {
@@ -39,10 +51,6 @@
       "buscas": 1
     },
     {
-      "termo": "substituição tributária",
-      "buscas": 1
-    },
-    {
       "termo": "web email",
       "buscas": 1
     }
@@ -50,15 +58,27 @@
   "mes": [
     {
       "termo": "ipva",
-      "buscas": 16
-    },
-    {
-      "termo": "inscrição estadual",
-      "buscas": 4
+      "buscas": 35
     },
     {
       "termo": "servidor",
-      "buscas": 4
+      "buscas": 6
+    },
+    {
+      "termo": "inscrição estadual",
+      "buscas": 5
+    },
+    {
+      "termo": "procon",
+      "buscas": 2
+    },
+    {
+      "termo": "autoparcelamento",
+      "buscas": 1
+    },
+    {
+      "termo": "cidadão",
+      "buscas": 1
     },
     {
       "termo": "fundação estadual jornalista luiz chagas de rádio e televisão",
@@ -69,7 +89,7 @@
       "buscas": 1
     },
     {
-      "termo": "procon",
+      "termo": "substituição tributária",
       "buscas": 1
     },
     {
@@ -80,19 +100,19 @@
   "ano": [
     {
       "termo": "ipva",
-      "buscas": 35177
+      "buscas": 35196
     },
     {
       "termo": "inscrição estadual",
-      "buscas": 16102
+      "buscas": 16103
     },
     {
       "termo": "procon",
-      "buscas": 8062
+      "buscas": 8063
     },
     {
       "termo": "substituição tributária",
-      "buscas": 5628
+      "buscas": 5629
     },
     {
       "termo": "itcd",
@@ -100,15 +120,15 @@
     },
     {
       "termo": "cidadão",
-      "buscas": 1776
+      "buscas": 1777
     },
     {
       "termo": "autoparcelamento",
-      "buscas": 1750
+      "buscas": 1751
     },
     {
       "termo": "servidor",
-      "buscas": 1374
+      "buscas": 1376
     },
     {
       "termo": "empresa",
