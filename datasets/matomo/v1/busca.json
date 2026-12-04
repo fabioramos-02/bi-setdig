@@ -1,29 +1,28 @@
 {
-  "dia": [
-    {
-      "termo": "ipva",
-      "buscas": 3
-    }
-  ],
+  "dia": [],
   "semana": [
     {
       "termo": "ipva",
-      "buscas": 52
+      "buscas": 61
+    },
+    {
+      "termo": "procon",
+      "buscas": 10
+    },
+    {
+      "termo": "servidor",
+      "buscas": 8
     },
     {
       "termo": "inscrição estadual",
       "buscas": 7
     },
     {
-      "termo": "procon",
-      "buscas": 7
-    },
-    {
-      "termo": "servidor",
-      "buscas": 6
-    },
-    {
       "termo": "itcd",
+      "buscas": 4
+    },
+    {
+      "termo": "fundação estadual jornalista luiz chagas de rádio e televisão",
       "buscas": 2
     },
     {
@@ -43,10 +42,6 @@
       "buscas": 1
     },
     {
-      "termo": "fundação estadual jornalista luiz chagas de rádio e televisão",
-      "buscas": 1
-    },
-    {
       "termo": "habilitar ficha",
       "buscas": 1
     },
@@ -58,11 +53,11 @@
   "mes": [
     {
       "termo": "ipva",
-      "buscas": 35
+      "buscas": 44
     },
     {
       "termo": "servidor",
-      "buscas": 6
+      "buscas": 8
     },
     {
       "termo": "inscrição estadual",
@@ -70,6 +65,14 @@
     },
     {
       "termo": "procon",
+      "buscas": 5
+    },
+    {
+      "termo": "itcd",
+      "buscas": 3
+    },
+    {
+      "termo": "fundação estadual jornalista luiz chagas de rádio e televisão",
       "buscas": 2
     },
     {
@@ -78,14 +81,6 @@
     },
     {
       "termo": "cidadão",
-      "buscas": 1
-    },
-    {
-      "termo": "fundação estadual jornalista luiz chagas de rádio e televisão",
-      "buscas": 1
-    },
-    {
-      "termo": "itcd",
       "buscas": 1
     },
     {
@@ -100,7 +95,7 @@
   "ano": [
     {
       "termo": "ipva",
-      "buscas": 35196
+      "buscas": 35205
     },
     {
       "termo": "inscrição estadual",
@@ -108,7 +103,7 @@
     },
     {
       "termo": "procon",
-      "buscas": 8063
+      "buscas": 8066
     },
     {
       "termo": "substituição tributária",
@@ -116,7 +111,7 @@
     },
     {
       "termo": "itcd",
-      "buscas": 2284
+      "buscas": 2286
     },
     {
       "termo": "cidadão",
@@ -128,7 +123,7 @@
     },
     {
       "termo": "servidor",
-      "buscas": 1376
+      "buscas": 1378
     },
     {
       "termo": "empresa",
@@ -164,7 +159,7 @@
     },
     {
       "termo": "fundação estadual jornalista luiz chagas de rádio e televisão",
-      "buscas": 179
+      "buscas": 180
     },
     {
       "termo": "gestão pública",

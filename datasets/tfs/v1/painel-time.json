@@ -2,7 +2,7 @@
   {
     "titulo": "REUNIÃO",
     "tipo": "numero",
-    "total": 237
+    "total": 239
   },
   {
     "titulo": "EPIC",
@@ -22,12 +22,12 @@
   {
     "titulo": "TASK",
     "tipo": "numero",
-    "total": 1890
+    "total": 1891
   },
   {
     "titulo": "APLICATIVO",
     "tipo": "numero",
-    "total": 36
+    "total": 37
   },
   {
     "titulo": "DESPRIORIZADO",
@@ -52,7 +52,7 @@
   {
     "titulo": "EM DESENVOLVIMENTO",
     "tipo": "numero",
-    "total": 11
+    "total": 10
   },
   {
     "titulo": "DESCONTINUADOS",
@@ -62,15 +62,11 @@
   {
     "titulo": "TASK's ' sem UST's",
     "tipo": "grafico",
-    "total": 231,
+    "total": 226,
     "grupos": [
       {
         "rotulo": "Sem sprint",
-        "qtd": 93
-      },
-      {
-        "rotulo": "Sprint 8",
-        "qtd": 58
+        "qtd": 139
       },
       {
         "rotulo": "Sprint 7",
@@ -85,8 +81,12 @@
         "qtd": 17
       },
       {
+        "rotulo": "Sprint 8",
+        "qtd": 9
+      },
+      {
         "rotulo": "Sprint 6",
-        "qtd": 5
+        "qtd": 3
       },
       {
         "rotulo": "Sprint 2",
@@ -109,7 +109,7 @@
     "grupos": [
       {
         "rotulo": "Em Produção",
-        "qtd": 213
+        "qtd": 214
       },
       {
         "rotulo": "A fazer",
@@ -125,7 +125,7 @@
       },
       {
         "rotulo": "Em Desenvolvimento",
-        "qtd": 11
+        "qtd": 10
       },
       {
         "rotulo": "Impedido",
