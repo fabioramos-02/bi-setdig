@@ -2,301 +2,305 @@
   "dia": [
     {
       "hora": "0",
-      "sessoes": 21
+      "sessoes": 9
+    },
+    {
+      "hora": "1",
+      "sessoes": 1
     }
   ],
   "semana": [
     {
       "hora": "0",
-      "sessoes": 404
+      "sessoes": 433
     },
     {
       "hora": "1",
-      "sessoes": 200
+      "sessoes": 220
     },
     {
       "hora": "2",
-      "sessoes": 135
+      "sessoes": 146
     },
     {
       "hora": "3",
-      "sessoes": 133
+      "sessoes": 152
     },
     {
       "hora": "4",
-      "sessoes": 209
+      "sessoes": 245
     },
     {
       "hora": "5",
-      "sessoes": 575
+      "sessoes": 695
     },
     {
       "hora": "6",
-      "sessoes": 1280
+      "sessoes": 1483
     },
     {
       "hora": "7",
-      "sessoes": 2083
+      "sessoes": 2274
     },
     {
       "hora": "8",
-      "sessoes": 2793
+      "sessoes": 2898
     },
     {
       "hora": "9",
-      "sessoes": 3059
+      "sessoes": 3165
     },
     {
       "hora": "10",
-      "sessoes": 2953
+      "sessoes": 3090
     },
     {
       "hora": "11",
-      "sessoes": 2772
+      "sessoes": 2916
     },
     {
       "hora": "12",
-      "sessoes": 2811
+      "sessoes": 2849
     },
     {
       "hora": "13",
-      "sessoes": 2722
+      "sessoes": 2712
     },
     {
       "hora": "14",
-      "sessoes": 2773
+      "sessoes": 2840
     },
     {
       "hora": "15",
-      "sessoes": 2658
+      "sessoes": 2685
     },
     {
       "hora": "16",
-      "sessoes": 2467
+      "sessoes": 2507
     },
     {
       "hora": "17",
-      "sessoes": 2276
+      "sessoes": 2277
     },
     {
       "hora": "18",
-      "sessoes": 2284
+      "sessoes": 2305
     },
     {
       "hora": "19",
-      "sessoes": 2065
+      "sessoes": 2123
     },
     {
       "hora": "20",
-      "sessoes": 1926
+      "sessoes": 1944
     },
     {
       "hora": "21",
-      "sessoes": 1608
+      "sessoes": 1644
     },
     {
       "hora": "22",
-      "sessoes": 1192
+      "sessoes": 1194
     },
     {
       "hora": "23",
-      "sessoes": 715
+      "sessoes": 744
     }
   ],
   "mes": [
     {
       "hora": "0",
-      "sessoes": 1285
+      "sessoes": 1336
     },
     {
       "hora": "1",
-      "sessoes": 654
+      "sessoes": 681
     },
     {
       "hora": "2",
-      "sessoes": 431
+      "sessoes": 441
     },
     {
       "hora": "3",
-      "sessoes": 398
+      "sessoes": 424
     },
     {
       "hora": "4",
-      "sessoes": 670
+      "sessoes": 695
     },
     {
       "hora": "5",
-      "sessoes": 1695
+      "sessoes": 1811
     },
     {
       "hora": "6",
-      "sessoes": 3990
+      "sessoes": 4240
     },
     {
       "hora": "7",
-      "sessoes": 7068
+      "sessoes": 7126
     },
     {
       "hora": "8",
-      "sessoes": 9531
+      "sessoes": 9576
     },
     {
       "hora": "9",
-      "sessoes": 10112
+      "sessoes": 10221
     },
     {
       "hora": "10",
-      "sessoes": 9988
+      "sessoes": 10083
     },
     {
       "hora": "11",
-      "sessoes": 8973
+      "sessoes": 8966
     },
     {
       "hora": "12",
-      "sessoes": 8770
+      "sessoes": 8755
     },
     {
       "hora": "13",
-      "sessoes": 8602
+      "sessoes": 8565
     },
     {
       "hora": "14",
-      "sessoes": 8668
+      "sessoes": 8607
     },
     {
       "hora": "15",
-      "sessoes": 8352
+      "sessoes": 8386
     },
     {
       "hora": "16",
-      "sessoes": 7620
+      "sessoes": 7566
     },
     {
       "hora": "17",
-      "sessoes": 6690
+      "sessoes": 6658
     },
     {
       "hora": "18",
-      "sessoes": 6571
+      "sessoes": 6563
     },
     {
       "hora": "19",
-      "sessoes": 6167
+      "sessoes": 6203
     },
     {
       "hora": "20",
-      "sessoes": 5634
+      "sessoes": 5755
     },
     {
       "hora": "21",
-      "sessoes": 4919
+      "sessoes": 4950
     },
     {
       "hora": "22",
-      "sessoes": 3554
+      "sessoes": 3586
     },
     {
       "hora": "23",
-      "sessoes": 2224
+      "sessoes": 2252
     }
   ],
   "ano": [
     {
       "hora": "0",
-      "sessoes": 17181
+      "sessoes": 17164
     },
     {
       "hora": "1",
-      "sessoes": 9641
+      "sessoes": 9607
     },
     {
       "hora": "2",
-      "sessoes": 6310
+      "sessoes": 6330
     },
     {
       "hora": "3",
-      "sessoes": 5389
+      "sessoes": 5396
     },
     {
       "hora": "4",
-      "sessoes": 7637
+      "sessoes": 7622
     },
     {
       "hora": "5",
-      "sessoes": 19345
+      "sessoes": 19311
     },
     {
       "hora": "6",
-      "sessoes": 45275
+      "sessoes": 45159
     },
     {
       "hora": "7",
-      "sessoes": 83867
+      "sessoes": 83982
     },
     {
       "hora": "8",
-      "sessoes": 111646
+      "sessoes": 112730
     },
     {
       "hora": "9",
-      "sessoes": 129104
+      "sessoes": 129558
     },
     {
       "hora": "10",
-      "sessoes": 126193
+      "sessoes": 125796
     },
     {
       "hora": "11",
-      "sessoes": 114980
+      "sessoes": 114811
     },
     {
       "hora": "12",
-      "sessoes": 106571
+      "sessoes": 105712
     },
     {
       "hora": "13",
-      "sessoes": 110323
+      "sessoes": 109641
     },
     {
       "hora": "14",
-      "sessoes": 109298
+      "sessoes": 109663
     },
     {
       "hora": "15",
-      "sessoes": 101915
+      "sessoes": 101867
     },
     {
       "hora": "16",
-      "sessoes": 100560
+      "sessoes": 100121
     },
     {
       "hora": "17",
-      "sessoes": 89565
+      "sessoes": 89418
     },
     {
       "hora": "18",
-      "sessoes": 89114
+      "sessoes": 89464
     },
     {
       "hora": "19",
-      "sessoes": 85495
+      "sessoes": 85436
     },
     {
       "hora": "20",
-      "sessoes": 78435
+      "sessoes": 78597
     },
     {
       "hora": "21",
-      "sessoes": 66153
+      "sessoes": 66637
     },
     {
       "hora": "22",
-      "sessoes": 48888
+      "sessoes": 48897
     },
     {
       "hora": "23",
-      "sessoes": 30517
+      "sessoes": 30569
     }
   ]
 }
