@@ -1,44 +1,49 @@
 {
-  "dia": [],
+  "dia": [
+    {
+      "termo": "ipva",
+      "buscas": 2
+    }
+  ],
   "semana": [
     {
       "termo": "ipva",
-      "buscas": 61
+      "buscas": 74
     },
     {
       "termo": "procon",
       "buscas": 10
     },
     {
+      "termo": "inscrição estadual",
+      "buscas": 8
+    },
+    {
       "termo": "servidor",
       "buscas": 8
     },
     {
-      "termo": "inscrição estadual",
-      "buscas": 7
+      "termo": "itcd",
+      "buscas": 6
     },
     {
-      "termo": "itcd",
-      "buscas": 4
+      "termo": "cidadão",
+      "buscas": 3
+    },
+    {
+      "termo": "substituição tributária",
+      "buscas": 3
+    },
+    {
+      "termo": "autoparcelamento",
+      "buscas": 2
     },
     {
       "termo": "fundação estadual jornalista luiz chagas de rádio e televisão",
       "buscas": 2
     },
     {
-      "termo": "substituição tributária",
-      "buscas": 2
-    },
-    {
-      "termo": "autoparcelamento",
-      "buscas": 1
-    },
-    {
       "termo": "carnaval",
-      "buscas": 1
-    },
-    {
-      "termo": "cidadão",
       "buscas": 1
     },
     {
@@ -53,7 +58,7 @@
   "mes": [
     {
       "termo": "ipva",
-      "buscas": 44
+      "buscas": 57
     },
     {
       "termo": "servidor",
@@ -61,6 +66,10 @@
     },
     {
       "termo": "inscrição estadual",
+      "buscas": 6
+    },
+    {
+      "termo": "itcd",
       "buscas": 5
     },
     {
@@ -68,24 +77,20 @@
       "buscas": 5
     },
     {
-      "termo": "itcd",
+      "termo": "cidadão",
       "buscas": 3
+    },
+    {
+      "termo": "autoparcelamento",
+      "buscas": 2
     },
     {
       "termo": "fundação estadual jornalista luiz chagas de rádio e televisão",
       "buscas": 2
     },
     {
-      "termo": "autoparcelamento",
-      "buscas": 1
-    },
-    {
-      "termo": "cidadão",
-      "buscas": 1
-    },
-    {
       "termo": "substituição tributária",
-      "buscas": 1
+      "buscas": 2
     },
     {
       "termo": "web email",
@@ -95,11 +100,11 @@
   "ano": [
     {
       "termo": "ipva",
-      "buscas": 35205
+      "buscas": 35218
     },
     {
       "termo": "inscrição estadual",
-      "buscas": 16103
+      "buscas": 16104
     },
     {
       "termo": "procon",
@@ -107,19 +112,19 @@
     },
     {
       "termo": "substituição tributária",
-      "buscas": 5629
+      "buscas": 5630
     },
     {
       "termo": "itcd",
-      "buscas": 2286
+      "buscas": 2288
     },
     {
       "termo": "cidadão",
-      "buscas": 1777
+      "buscas": 1779
     },
     {
       "termo": "autoparcelamento",
-      "buscas": 1751
+      "buscas": 1752
     },
     {
       "termo": "servidor",

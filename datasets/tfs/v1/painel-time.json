@@ -22,7 +22,7 @@
   {
     "titulo": "TASK",
     "tipo": "numero",
-    "total": 1891
+    "total": 1896
   },
   {
     "titulo": "APLICATIVO",
@@ -42,7 +42,7 @@
   {
     "titulo": "AGUAR... DECISÃO",
     "tipo": "numero",
-    "total": 18
+    "total": 17
   },
   {
     "titulo": "IMPEDIDO",
@@ -117,11 +117,11 @@
       },
       {
         "rotulo": "Área de Negócios",
-        "qtd": 76
+        "qtd": 77
       },
       {
         "rotulo": "Aguardando decisão",
-        "qtd": 18
+        "qtd": 17
       },
       {
         "rotulo": "Em Desenvolvimento",
