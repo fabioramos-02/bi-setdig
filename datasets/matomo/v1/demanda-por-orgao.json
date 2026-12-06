@@ -3,482 +3,494 @@
     {
       "orgaoSigla": "SEFAZ MS",
       "orgao": "Secretaria de Estado de Fazenda de Mato Grosso do Sul",
-      "visitas": 2,
-      "pct": 66.6667
+      "visitas": 3,
+      "pct": 37.5
     },
     {
-      "orgaoSigla": "AGEPEN",
-      "orgao": "Agência Estadual de Administração do Sistema Penitenciário",
+      "orgaoSigla": "FUNSAU",
+      "orgao": "Fundação Serviços de Saúde de MS",
+      "visitas": 2,
+      "pct": 25.0
+    },
+    {
+      "orgaoSigla": "AGEPREV",
+      "orgao": "Agência de Previdência Social de Mato Grosso do Sul",
+      "visitas": 2,
+      "pct": 25.0
+    },
+    {
+      "orgaoSigla": "DETRAN",
+      "orgao": "Departamento Estadual de Trânsito de Mato Grosso do Sul",
       "visitas": 1,
-      "pct": 33.3333
+      "pct": 12.5
     }
   ],
   "semana": [
     {
       "orgaoSigla": "SEFAZ MS",
       "orgao": "Secretaria de Estado de Fazenda de Mato Grosso do Sul",
-      "visitas": 1410,
-      "pct": 60.1023
+      "visitas": 1562,
+      "pct": 62.2311
     },
     {
       "orgaoSigla": "DETRAN",
       "orgao": "Departamento Estadual de Trânsito de Mato Grosso do Sul",
-      "visitas": 191,
-      "pct": 8.1415
+      "visitas": 194,
+      "pct": 7.7291
     },
     {
       "orgaoSigla": "AGEPEN",
       "orgao": "Agência Estadual de Administração do Sistema Penitenciário",
-      "visitas": 86,
-      "pct": 3.6658
+      "visitas": 88,
+      "pct": 3.506
     },
     {
       "orgaoSigla": "IAGRO",
       "orgao": "Agência Estadual de Defesa Sanitária Animal Vegetal  Mato Grosso do Sul",
       "visitas": 65,
-      "pct": 2.7707
+      "pct": 2.5896
     },
     {
       "orgaoSigla": "CGP",
       "orgao": "Coordenadoria Geral de Perícias de Mato Grosso do Sul",
       "visitas": 58,
-      "pct": 2.4723
+      "pct": 2.3108
     },
     {
       "orgaoSigla": "IMASUL",
       "orgao": "Instituto de Meio Ambiente de Mato Grosso do Sul",
       "visitas": 56,
-      "pct": 2.387
+      "pct": 2.2311
     },
     {
       "orgaoSigla": "JUCEMS",
       "orgao": "Junta Comercial do Estado de Mato Grosso do Sul",
       "visitas": 55,
-      "pct": 2.3444
+      "pct": 2.1912
     },
     {
       "orgaoSigla": "AGEPREV",
       "orgao": "Agência de Previdência Social de Mato Grosso do Sul",
-      "visitas": 53,
-      "pct": 2.2592
+      "visitas": 55,
+      "pct": 2.1912
     },
     {
       "orgaoSigla": "ESCOLAGOV",
       "orgao": "Fundação Escola de Governo",
       "visitas": 51,
-      "pct": 2.1739
+      "pct": 2.0319
     },
     {
       "orgaoSigla": "PGE MS",
       "orgao": "Procuradoria Geral do Estado de Mato Grosso do Sul",
       "visitas": 51,
-      "pct": 2.1739
+      "pct": 2.0319
     },
     {
       "orgaoSigla": "PCMS",
       "orgao": "Polícia Civil de Mato Grosso do Sul",
       "visitas": 40,
-      "pct": 1.705
+      "pct": 1.5936
     },
     {
       "orgaoSigla": "CBMMS",
       "orgao": "Corpo de Bombeiros Militar",
       "visitas": 36,
-      "pct": 1.5345
+      "pct": 1.4343
+    },
+    {
+      "orgaoSigla": "PMMS",
+      "orgao": "Polícia Militar de Mato Grosso do Sul",
+      "visitas": 25,
+      "pct": 0.996
     },
     {
       "orgaoSigla": "SAD",
       "orgao": "Secretaria de Estado de Administração de Mato Grosso do Sul",
       "visitas": 24,
-      "pct": 1.023
-    },
-    {
-      "orgaoSigla": "PMMS",
-      "orgao": "Polícia Militar de Mato Grosso do Sul",
-      "visitas": 24,
-      "pct": 1.023
+      "pct": 0.9562
     },
     {
       "orgaoSigla": "SEAD",
       "orgao": "Secretaria de Estado de Assistência Social e Direitos Humanos",
       "visitas": 18,
-      "pct": 0.7673
+      "pct": 0.7171
+    },
+    {
+      "orgaoSigla": "FUNSAU",
+      "orgao": "Fundação Serviços de Saúde de MS",
+      "visitas": 18,
+      "pct": 0.7171
     },
     {
       "orgaoSigla": "AGRAER",
       "orgao": "Agência de Desenvolvimento Agrário e Extensão Rural de Mato Grosso do Sul",
       "visitas": 16,
-      "pct": 0.682
+      "pct": 0.6375
     },
     {
       "orgaoSigla": "SES",
       "orgao": "Secretaria de Estado de Saúde de Mato Grosso do Sul",
       "visitas": 15,
-      "pct": 0.6394
+      "pct": 0.5976
     },
     {
       "orgaoSigla": "CGE MS",
       "orgao": "Controladoria Geral do Estado de Mato Grosso do Sul",
       "visitas": 14,
-      "pct": 0.5968
+      "pct": 0.5578
     },
     {
       "orgaoSigla": "FUNTRAB",
       "orgao": "Fundação de Trabalho de Mato Grosso do Sul",
       "visitas": 14,
-      "pct": 0.5968
-    },
-    {
-      "orgaoSigla": "FUNSAU",
-      "orgao": "Fundação Serviços de Saúde de MS",
-      "visitas": 14,
-      "pct": 0.5968
+      "pct": 0.5578
     },
     {
       "orgaoSigla": "AGEMS",
       "orgao": "Agência Estadual de Regulação de Serviços Públicos de Mato Grosso do Sul",
       "visitas": 11,
-      "pct": 0.4689
+      "pct": 0.4382
     },
     {
       "orgaoSigla": "SED MS",
       "orgao": "Secretaria de Estado de Educação de Mato Grosso do Sul",
       "visitas": 9,
-      "pct": 0.3836
+      "pct": 0.3586
     },
     {
       "orgaoSigla": "FUNDECT",
       "orgao": "Fundação de Apoio ao Desenvolvimento do Ensino, Ciência e Tecnologia de Mato Grosso do Sul",
       "visitas": 6,
-      "pct": 0.2558
+      "pct": 0.239
     },
     {
       "orgaoSigla": "AGEHAB",
       "orgao": "Agência de Habitação Popular de Mato Grosso do Sul",
       "visitas": 6,
-      "pct": 0.2558
+      "pct": 0.239
     },
     {
       "orgaoSigla": "SEGOV MS",
       "orgao": "Secretaria de Estado de Governo e Gestão Estratégica de Mato Grosso do Sul",
       "visitas": 6,
-      "pct": 0.2558
+      "pct": 0.239
     },
     {
       "orgaoSigla": "AGESUL",
       "orgao": "Agência Estadual de Gestão de Empreendimentos de Mato Grosso do Sul",
       "visitas": 4,
-      "pct": 0.1705
+      "pct": 0.1594
     },
     {
       "orgaoSigla": "SEJUSP",
       "orgao": "Secretaria de Estado de Justiça e Segurança Pública de Mato Grosso do Sul",
       "visitas": 4,
-      "pct": 0.1705
+      "pct": 0.1594
     },
     {
       "orgaoSigla": "FCMS",
       "orgao": "Fundação de Cultura de Mato Grosso do Sul",
       "visitas": 3,
-      "pct": 0.1279
+      "pct": 0.1195
     },
     {
       "orgaoSigla": "SEMADESC",
       "orgao": "Secretaria de Estado de Meio Ambiente, Desenvolvimento, Ciência, Tecnologia e Inovação de Mato Grosso do Sul",
       "visitas": 3,
-      "pct": 0.1279
+      "pct": 0.1195
     },
     {
       "orgaoSigla": "SANESUL",
       "orgao": "Empresa de Saneamento de Mato Grosso do Sul",
       "visitas": 2,
-      "pct": 0.0853
+      "pct": 0.0797
     },
     {
       "orgaoSigla": "SEILOG",
       "orgao": "Secretaria de Estado de Infraestrutura e Logística de Mato Grosso do Sul",
       "visitas": 1,
-      "pct": 0.0426
+      "pct": 0.0398
     }
   ],
   "mes": [
     {
       "orgaoSigla": "SEFAZ MS",
       "orgao": "Secretaria de Estado de Fazenda de Mato Grosso do Sul",
-      "visitas": 1223,
-      "pct": 62.9439
+      "visitas": 1375,
+      "pct": 65.2587
     },
     {
       "orgaoSigla": "DETRAN",
       "orgao": "Departamento Estadual de Trânsito de Mato Grosso do Sul",
-      "visitas": 145,
-      "pct": 7.4627
+      "visitas": 148,
+      "pct": 7.0242
     },
     {
       "orgaoSigla": "AGEPEN",
       "orgao": "Agência Estadual de Administração do Sistema Penitenciário",
-      "visitas": 63,
-      "pct": 3.2424
+      "visitas": 65,
+      "pct": 3.085
     },
     {
       "orgaoSigla": "PGE MS",
       "orgao": "Procuradoria Geral do Estado de Mato Grosso do Sul",
       "visitas": 50,
-      "pct": 2.5733
+      "pct": 2.373
     },
     {
       "orgaoSigla": "AGEPREV",
       "orgao": "Agência de Previdência Social de Mato Grosso do Sul",
-      "visitas": 48,
-      "pct": 2.4704
+      "visitas": 50,
+      "pct": 2.373
     },
     {
       "orgaoSigla": "JUCEMS",
       "orgao": "Junta Comercial do Estado de Mato Grosso do Sul",
       "visitas": 43,
-      "pct": 2.2131
+      "pct": 2.0408
     },
     {
       "orgaoSigla": "ESCOLAGOV",
       "orgao": "Fundação Escola de Governo",
       "visitas": 41,
-      "pct": 2.1101
+      "pct": 1.9459
     },
     {
       "orgaoSigla": "CGP",
       "orgao": "Coordenadoria Geral de Perícias de Mato Grosso do Sul",
       "visitas": 41,
-      "pct": 2.1101
+      "pct": 1.9459
     },
     {
       "orgaoSigla": "IAGRO",
       "orgao": "Agência Estadual de Defesa Sanitária Animal Vegetal  Mato Grosso do Sul",
       "visitas": 37,
-      "pct": 1.9043
+      "pct": 1.7561
     },
     {
       "orgaoSigla": "IMASUL",
       "orgao": "Instituto de Meio Ambiente de Mato Grosso do Sul",
       "visitas": 35,
-      "pct": 1.8013
+      "pct": 1.6611
     },
     {
       "orgaoSigla": "PCMS",
       "orgao": "Polícia Civil de Mato Grosso do Sul",
       "visitas": 33,
-      "pct": 1.6984
+      "pct": 1.5662
     },
     {
       "orgaoSigla": "CBMMS",
       "orgao": "Corpo de Bombeiros Militar",
       "visitas": 29,
-      "pct": 1.4925
+      "pct": 1.3764
     },
     {
       "orgaoSigla": "SAD",
       "orgao": "Secretaria de Estado de Administração de Mato Grosso do Sul",
       "visitas": 22,
-      "pct": 1.1323
+      "pct": 1.0441
     },
     {
       "orgaoSigla": "PMMS",
       "orgao": "Polícia Militar de Mato Grosso do Sul",
-      "visitas": 21,
-      "pct": 1.0808
+      "visitas": 22,
+      "pct": 1.0441
+    },
+    {
+      "orgaoSigla": "FUNSAU",
+      "orgao": "Fundação Serviços de Saúde de MS",
+      "visitas": 16,
+      "pct": 0.7594
     },
     {
       "orgaoSigla": "SEAD",
       "orgao": "Secretaria de Estado de Assistência Social e Direitos Humanos",
       "visitas": 15,
-      "pct": 0.772
+      "pct": 0.7119
     },
     {
       "orgaoSigla": "CGE MS",
       "orgao": "Controladoria Geral do Estado de Mato Grosso do Sul",
       "visitas": 13,
-      "pct": 0.6691
-    },
-    {
-      "orgaoSigla": "FUNSAU",
-      "orgao": "Fundação Serviços de Saúde de MS",
-      "visitas": 12,
-      "pct": 0.6176
+      "pct": 0.617
     },
     {
       "orgaoSigla": "AGEMS",
       "orgao": "Agência Estadual de Regulação de Serviços Públicos de Mato Grosso do Sul",
       "visitas": 11,
-      "pct": 0.5661
+      "pct": 0.5221
     },
     {
       "orgaoSigla": "SES",
       "orgao": "Secretaria de Estado de Saúde de Mato Grosso do Sul",
       "visitas": 10,
-      "pct": 0.5147
+      "pct": 0.4746
     },
     {
       "orgaoSigla": "FUNTRAB",
       "orgao": "Fundação de Trabalho de Mato Grosso do Sul",
       "visitas": 9,
-      "pct": 0.4632
+      "pct": 0.4271
     },
     {
       "orgaoSigla": "AGRAER",
       "orgao": "Agência de Desenvolvimento Agrário e Extensão Rural de Mato Grosso do Sul",
       "visitas": 7,
-      "pct": 0.3603
+      "pct": 0.3322
     },
     {
       "orgaoSigla": "FUNDECT",
       "orgao": "Fundação de Apoio ao Desenvolvimento do Ensino, Ciência e Tecnologia de Mato Grosso do Sul",
       "visitas": 6,
-      "pct": 0.3088
+      "pct": 0.2848
     },
     {
       "orgaoSigla": "AGEHAB",
       "orgao": "Agência de Habitação Popular de Mato Grosso do Sul",
       "visitas": 6,
-      "pct": 0.3088
+      "pct": 0.2848
     },
     {
       "orgaoSigla": "SEGOV MS",
       "orgao": "Secretaria de Estado de Governo e Gestão Estratégica de Mato Grosso do Sul",
       "visitas": 5,
-      "pct": 0.2573
+      "pct": 0.2373
     },
     {
       "orgaoSigla": "SED MS",
       "orgao": "Secretaria de Estado de Educação de Mato Grosso do Sul",
       "visitas": 4,
-      "pct": 0.2059
+      "pct": 0.1898
     },
     {
       "orgaoSigla": "SEJUSP",
       "orgao": "Secretaria de Estado de Justiça e Segurança Pública de Mato Grosso do Sul",
       "visitas": 4,
-      "pct": 0.2059
+      "pct": 0.1898
     },
     {
       "orgaoSigla": "FCMS",
       "orgao": "Fundação de Cultura de Mato Grosso do Sul",
       "visitas": 3,
-      "pct": 0.1544
+      "pct": 0.1424
     },
     {
       "orgaoSigla": "SEMADESC",
       "orgao": "Secretaria de Estado de Meio Ambiente, Desenvolvimento, Ciência, Tecnologia e Inovação de Mato Grosso do Sul",
       "visitas": 3,
-      "pct": 0.1544
+      "pct": 0.1424
     },
     {
       "orgaoSigla": "SANESUL",
       "orgao": "Empresa de Saneamento de Mato Grosso do Sul",
       "visitas": 2,
-      "pct": 0.1029
+      "pct": 0.0949
     },
     {
       "orgaoSigla": "AGESUL",
       "orgao": "Agência Estadual de Gestão de Empreendimentos de Mato Grosso do Sul",
       "visitas": 2,
-      "pct": 0.1029
+      "pct": 0.0949
     }
   ],
   "ano": [
     {
       "orgaoSigla": "SEFAZ MS",
       "orgao": "Secretaria de Estado de Fazenda de Mato Grosso do Sul",
-      "visitas": 469001,
-      "pct": 24.2796
+      "visitas": 469100,
+      "pct": 24.2833
     },
     {
       "orgaoSigla": "DETRAN",
       "orgao": "Departamento Estadual de Trânsito de Mato Grosso do Sul",
-      "visitas": 450858,
-      "pct": 23.3403
+      "visitas": 450860,
+      "pct": 23.3391
     },
     {
       "orgaoSigla": "CGP",
       "orgao": "Coordenadoria Geral de Perícias de Mato Grosso do Sul",
       "visitas": 227279,
-      "pct": 11.7659
+      "pct": 11.7653
     },
     {
       "orgaoSigla": "JUCEMS",
       "orgao": "Junta Comercial do Estado de Mato Grosso do Sul",
       "visitas": 119863,
-      "pct": 6.2051
+      "pct": 6.2048
     },
     {
       "orgaoSigla": "SED MS",
       "orgao": "Secretaria de Estado de Educação de Mato Grosso do Sul",
       "visitas": 85915,
-      "pct": 4.4477
+      "pct": 4.4475
     },
     {
       "orgaoSigla": "SEAD",
       "orgao": "Secretaria de Estado de Assistência Social e Direitos Humanos",
       "visitas": 81932,
-      "pct": 4.2415
+      "pct": 4.2413
     },
     {
       "orgaoSigla": "PCMS",
       "orgao": "Polícia Civil de Mato Grosso do Sul",
       "visitas": 74421,
-      "pct": 3.8527
+      "pct": 3.8525
     },
     {
       "orgaoSigla": "AGEPEN",
       "orgao": "Agência Estadual de Administração do Sistema Penitenciário",
-      "visitas": 63944,
-      "pct": 3.3103
+      "visitas": 63946,
+      "pct": 3.3102
     },
     {
       "orgaoSigla": "AGEHAB",
       "orgao": "Agência de Habitação Popular de Mato Grosso do Sul",
       "visitas": 51056,
-      "pct": 2.6431
+      "pct": 2.643
     },
     {
       "orgaoSigla": "PGE MS",
       "orgao": "Procuradoria Geral do Estado de Mato Grosso do Sul",
       "visitas": 40149,
-      "pct": 2.0785
+      "pct": 2.0783
     },
     {
       "orgaoSigla": "FUNTRAB",
       "orgao": "Fundação de Trabalho de Mato Grosso do Sul",
       "visitas": 36760,
-      "pct": 1.903
+      "pct": 1.9029
     },
     {
       "orgaoSigla": "IMASUL",
       "orgao": "Instituto de Meio Ambiente de Mato Grosso do Sul",
       "visitas": 35035,
-      "pct": 1.8137
+      "pct": 1.8136
     },
     {
       "orgaoSigla": "IAGRO",
       "orgao": "Agência Estadual de Defesa Sanitária Animal Vegetal  Mato Grosso do Sul",
       "visitas": 22606,
-      "pct": 1.1703
+      "pct": 1.1702
     },
     {
       "orgaoSigla": "PMMS",
       "orgao": "Polícia Militar de Mato Grosso do Sul",
-      "visitas": 21995,
-      "pct": 1.1387
+      "visitas": 21996,
+      "pct": 1.1386
     },
     {
       "orgaoSigla": "AGRAER",
       "orgao": "Agência de Desenvolvimento Agrário e Extensão Rural de Mato Grosso do Sul",
       "visitas": 19324,
-      "pct": 1.0004
+      "pct": 1.0003
     },
     {
       "orgaoSigla": "UEMS",
       "orgao": "Universidade Estadual de Mato Grosso do Sul",
       "visitas": 18916,
-      "pct": 0.9793
+      "pct": 0.9792
     },
     {
       "orgaoSigla": "SEC",
@@ -489,14 +501,14 @@
     {
       "orgaoSigla": "AGEPREV",
       "orgao": "Agência de Previdência Social de Mato Grosso do Sul",
-      "visitas": 14112,
+      "visitas": 14114,
       "pct": 0.7306
     },
     {
       "orgaoSigla": "SES",
       "orgao": "Secretaria de Estado de Saúde de Mato Grosso do Sul",
       "visitas": 13177,
-      "pct": 0.6822
+      "pct": 0.6821
     },
     {
       "orgaoSigla": "SAD",
@@ -520,13 +532,13 @@
       "orgaoSigla": "SETESC",
       "orgao": "Secretaria de Estado de Turismo, Esporte e Cultura",
       "visitas": 6258,
-      "pct": 0.324
+      "pct": 0.3239
     },
     {
       "orgaoSigla": "SANESUL",
       "orgao": "Empresa de Saneamento de Mato Grosso do Sul",
       "visitas": 5802,
-      "pct": 0.3004
+      "pct": 0.3003
     },
     {
       "orgaoSigla": "SEGOV MS",
@@ -555,8 +567,8 @@
     {
       "orgaoSigla": "FUNSAU",
       "orgao": "Fundação Serviços de Saúde de MS",
-      "visitas": 3300,
-      "pct": 0.1708
+      "visitas": 3304,
+      "pct": 0.171
     },
     {
       "orgaoSigla": "FCMS",

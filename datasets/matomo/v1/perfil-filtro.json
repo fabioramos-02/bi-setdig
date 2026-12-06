@@ -1,7 +1,7 @@
 {
   "dia": {
     "resumo": {
-      "homeVisitors": 7,
+      "homeVisitors": 8,
       "atribuiveis": 0,
       "proxyRatePct": 0.0,
       "usoRealPct": 0.0,
@@ -293,25 +293,25 @@
   },
   "semana": {
     "resumo": {
-      "homeVisitors": 3980,
-      "atribuiveis": 46,
-      "proxyRatePct": 1.1558,
-      "usoRealPct": 0.0173,
-      "umACada": 5768,
+      "homeVisitors": 4014,
+      "atribuiveis": 47,
+      "proxyRatePct": 1.1709,
+      "usoRealPct": 0.0176,
+      "umACada": 5694,
       "limiarPct": 2.0
     },
     "distribuicao": [
       {
         "perfil": "CIDADAO",
         "perfilLabel": "Cidadão",
-        "visitas": 45,
-        "participacaoPct": 97.8261
+        "visitas": 46,
+        "participacaoPct": 97.8723
       },
       {
         "perfil": "SERVIDOR_PUBLICO",
         "perfilLabel": "Servidor Público",
         "visitas": 1,
-        "participacaoPct": 2.1739
+        "participacaoPct": 2.1277
       }
     ],
     "topServicos": [
@@ -332,18 +332,18 @@
         "exclusivo": true
       },
       {
-        "servico": "Emissão da CNH",
-        "perfil": "CIDADAO",
-        "perfilLabel": "Cidadão",
-        "path": "/transito-e-transportes/emissao-da-carteira-nacional-de-habilitacao174",
-        "visitas": 10,
-        "exclusivo": true
-      },
-      {
         "servico": "Boletim on-line de acidente sem vítimas",
         "perfil": "CIDADAO",
         "perfilLabel": "Cidadão",
         "path": "/seguranca/051-boletim-on-line-de-acidente-de-transito-atendimento-sem-vitimas170",
+        "visitas": 11,
+        "exclusivo": true
+      },
+      {
+        "servico": "Emissão da CNH",
+        "perfil": "CIDADAO",
+        "perfilLabel": "Cidadão",
+        "path": "/transito-e-transportes/emissao-da-carteira-nacional-de-habilitacao174",
         "visitas": 10,
         "exclusivo": true
       },
@@ -435,7 +435,7 @@
           "orgao": "Polícia Militar de Mato Grosso do Sul",
           "icone": "security",
           "path": "/seguranca/051-boletim-on-line-de-acidente-de-transito-atendimento-sem-vitimas170",
-          "visitas": 10,
+          "visitas": 11,
           "exclusivo": true
         },
         {
@@ -585,25 +585,25 @@
   },
   "mes": {
     "resumo": {
-      "homeVisitors": 3119,
-      "atribuiveis": 39,
-      "proxyRatePct": 1.2504,
-      "usoRealPct": 0.0188,
-      "umACada": 5332,
+      "homeVisitors": 3153,
+      "atribuiveis": 40,
+      "proxyRatePct": 1.2686,
+      "usoRealPct": 0.019,
+      "umACada": 5255,
       "limiarPct": 2.0
     },
     "distribuicao": [
       {
         "perfil": "CIDADAO",
         "perfilLabel": "Cidadão",
-        "visitas": 38,
-        "participacaoPct": 97.4359
+        "visitas": 39,
+        "participacaoPct": 97.5
       },
       {
         "perfil": "SERVIDOR_PUBLICO",
         "perfilLabel": "Servidor Público",
         "visitas": 1,
-        "participacaoPct": 2.5641
+        "participacaoPct": 2.5
       }
     ],
     "topServicos": [
@@ -628,7 +628,7 @@
         "perfil": "CIDADAO",
         "perfilLabel": "Cidadão",
         "path": "/seguranca/051-boletim-on-line-de-acidente-de-transito-atendimento-sem-vitimas170",
-        "visitas": 10,
+        "visitas": 11,
         "exclusivo": true
       },
       {
@@ -727,7 +727,7 @@
           "orgao": "Polícia Militar de Mato Grosso do Sul",
           "icone": "security",
           "path": "/seguranca/051-boletim-on-line-de-acidente-de-transito-atendimento-sem-vitimas170",
-          "visitas": 10,
+          "visitas": 11,
           "exclusivo": true
         },
         {
@@ -877,9 +877,9 @@
   },
   "ano": {
     "resumo": {
-      "homeVisitors": 1221508,
-      "atribuiveis": 117866,
-      "proxyRatePct": 9.6492,
+      "homeVisitors": 1221542,
+      "atribuiveis": 117867,
+      "proxyRatePct": 9.649,
       "usoRealPct": 0.1447,
       "umACada": 691,
       "limiarPct": 2.0
@@ -888,7 +888,7 @@
       {
         "perfil": "CIDADAO",
         "perfilLabel": "Cidadão",
-        "visitas": 117363,
+        "visitas": 117364,
         "participacaoPct": 99.5732
       },
       {
@@ -952,7 +952,7 @@
         "perfil": "CIDADAO",
         "perfilLabel": "Cidadão",
         "path": "/seguranca/051-boletim-on-line-de-acidente-de-transito-atendimento-sem-vitimas170",
-        "visitas": 5247,
+        "visitas": 5248,
         "exclusivo": true
       },
       {
@@ -1019,7 +1019,7 @@
           "orgao": "Polícia Militar de Mato Grosso do Sul",
           "icone": "security",
           "path": "/seguranca/051-boletim-on-line-de-acidente-de-transito-atendimento-sem-vitimas170",
-          "visitas": 5247,
+          "visitas": 5248,
           "exclusivo": true
         },
         {

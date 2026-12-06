@@ -1,10 +1,5 @@
 {
-  "dia": [
-    {
-      "termo": "ipva",
-      "buscas": 2
-    }
-  ],
+  "dia": [],
   "semana": [
     {
       "termo": "ipva",
@@ -44,6 +39,10 @@
     },
     {
       "termo": "carnaval",
+      "buscas": 1
+    },
+    {
+      "termo": "gestão pública",
       "buscas": 1
     },
     {
@@ -91,6 +90,10 @@
     {
       "termo": "substituição tributária",
       "buscas": 2
+    },
+    {
+      "termo": "gestão pública",
+      "buscas": 1
     },
     {
       "termo": "web email",
@@ -168,7 +171,7 @@
     },
     {
       "termo": "gestão pública",
-      "buscas": 154
+      "buscas": 155
     },
     {
       "termo": "web email",
