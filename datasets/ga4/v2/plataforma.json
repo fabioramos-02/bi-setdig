@@ -1,42 +1,33 @@
 {
-  "dia": [
-    {
-      "operatingSystem": "Android",
-      "activeUsers": 4
-    },
-    {
-      "operatingSystem": "iOS",
-      "activeUsers": 4
-    }
-  ],
+  "dia": [],
   "semana": [
     {
       "operatingSystem": "Android",
-      "activeUsers": 11625
+      "activeUsers": 11762
     },
     {
       "operatingSystem": "iOS",
-      "activeUsers": 5100
+      "activeUsers": 5113
     }
   ],
   "mes": [
     {
       "operatingSystem": "Android",
-      "activeUsers": 25960
+      "activeUsers": 25712
     },
     {
       "operatingSystem": "iOS",
-      "activeUsers": 11437
+      "activeUsers": 11323
     }
   ],
   "ano": [
     {
       "operatingSystem": "Android",
-      "activeUsers": 126233
+      "activeUsers": 126122
     },
     {
       "operatingSystem": "iOS",
-      "activeUsers": 54708
+      "activeUsers": 54587
     }
   ]
 }
