@@ -1,78 +1,51 @@
 {
-  "dia": [],
-  "semana": [
+  "dia": [
     {
       "termo": "ipva",
-      "buscas": 74
+      "buscas": 1
     },
     {
       "termo": "procon",
-      "buscas": 10
-    },
-    {
-      "termo": "inscrição estadual",
-      "buscas": 8
+      "buscas": 1
     },
     {
       "termo": "servidor",
-      "buscas": 8
-    },
+      "buscas": 1
+    }
+  ],
+  "semana": [
     {
-      "termo": "itcd",
-      "buscas": 6
-    },
-    {
-      "termo": "cidadão",
-      "buscas": 3
-    },
-    {
-      "termo": "substituição tributária",
-      "buscas": 3
-    },
-    {
-      "termo": "autoparcelamento",
-      "buscas": 2
-    },
-    {
-      "termo": "fundação estadual jornalista luiz chagas de rádio e televisão",
-      "buscas": 2
-    },
-    {
-      "termo": "carnaval",
+      "termo": "ipva",
       "buscas": 1
     },
     {
-      "termo": "gestão pública",
+      "termo": "procon",
       "buscas": 1
     },
     {
-      "termo": "habilitar ficha",
-      "buscas": 1
-    },
-    {
-      "termo": "web email",
+      "termo": "servidor",
       "buscas": 1
     }
   ],
   "mes": [
     {
       "termo": "ipva",
-      "buscas": 57
+      "buscas": 58
     },
     {
       "termo": "servidor",
-      "buscas": 8
+      "buscas": 9
     },
     {
       "termo": "inscrição estadual",
       "buscas": 6
     },
     {
-      "termo": "itcd",
-      "buscas": 5
+      "termo": "procon",
+      "buscas": 6
     },
     {
-      "termo": "procon",
+      "termo": "itcd",
       "buscas": 5
     },
     {
@@ -103,7 +76,7 @@
   "ano": [
     {
       "termo": "ipva",
-      "buscas": 35218
+      "buscas": 35219
     },
     {
       "termo": "inscrição estadual",
@@ -111,7 +84,7 @@
     },
     {
       "termo": "procon",
-      "buscas": 8066
+      "buscas": 8067
     },
     {
       "termo": "substituição tributária",
@@ -131,7 +104,7 @@
     },
     {
       "termo": "servidor",
-      "buscas": 1378
+      "buscas": 1379
     },
     {
       "termo": "empresa",
