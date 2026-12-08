@@ -1,52 +1,64 @@
 {
   "dia": [
     {
-      "termo": "ipva",
-      "buscas": 1
-    },
-    {
-      "termo": "procon",
-      "buscas": 1
-    },
-    {
       "termo": "servidor",
+      "buscas": 2
+    },
+    {
+      "termo": "ipva",
       "buscas": 1
     }
   ],
   "semana": [
     {
       "termo": "ipva",
-      "buscas": 1
-    },
-    {
-      "termo": "procon",
-      "buscas": 1
+      "buscas": 10
     },
     {
       "termo": "servidor",
+      "buscas": 4
+    },
+    {
+      "termo": "procon",
+      "buscas": 3
+    },
+    {
+      "termo": "substituição tributária",
+      "buscas": 2
+    },
+    {
+      "termo": "inscrição estadual",
+      "buscas": 1
+    },
+    {
+      "termo": "medcloud",
       "buscas": 1
     }
   ],
   "mes": [
     {
       "termo": "ipva",
-      "buscas": 58
+      "buscas": 67
     },
     {
       "termo": "servidor",
-      "buscas": 9
-    },
-    {
-      "termo": "inscrição estadual",
-      "buscas": 6
+      "buscas": 12
     },
     {
       "termo": "procon",
-      "buscas": 6
+      "buscas": 8
+    },
+    {
+      "termo": "inscrição estadual",
+      "buscas": 7
     },
     {
       "termo": "itcd",
       "buscas": 5
+    },
+    {
+      "termo": "substituição tributária",
+      "buscas": 4
     },
     {
       "termo": "cidadão",
@@ -61,11 +73,11 @@
       "buscas": 2
     },
     {
-      "termo": "substituição tributária",
-      "buscas": 2
+      "termo": "gestão pública",
+      "buscas": 1
     },
     {
-      "termo": "gestão pública",
+      "termo": "medcloud",
       "buscas": 1
     },
     {
@@ -76,19 +88,19 @@
   "ano": [
     {
       "termo": "ipva",
-      "buscas": 35219
+      "buscas": 35228
     },
     {
       "termo": "inscrição estadual",
-      "buscas": 16104
+      "buscas": 16105
     },
     {
       "termo": "procon",
-      "buscas": 8067
+      "buscas": 8069
     },
     {
       "termo": "substituição tributária",
-      "buscas": 5630
+      "buscas": 5632
     },
     {
       "termo": "itcd",
@@ -104,7 +116,7 @@
     },
     {
       "termo": "servidor",
-      "buscas": 1379
+      "buscas": 1382
     },
     {
       "termo": "empresa",

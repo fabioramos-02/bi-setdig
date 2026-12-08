@@ -1,27 +1,9 @@
 {
   "dia": [
     {
-      "servico": "IPVA - consulta de débito",
+      "servico": "Documento de arrecadação do estado de Mato Grosso do Sul (DAEMS) - emissão",
       "orgaoSigla": "SEFAZ MS",
-      "path": "/financas-e-impostos/ipva-consulta-de-debito54",
-      "visitas": 8
-    },
-    {
-      "servico": "Emitir guia de licenciamento anual",
-      "orgaoSigla": "DETRAN",
-      "path": "/transito-e-transportes/emitir-guia-de-licenciamento-anual100",
-      "visitas": 7
-    },
-    {
-      "servico": "Participar de audiência e consulta pública promovida pela AGEMS",
-      "orgaoSigla": "AGEMS",
-      "path": "/comunicacao-e-transparencia/participar-de-audiencia-e-consulta-publica-promovida-pela-agems69",
-      "visitas": 3
-    },
-    {
-      "servico": "e-Fazenda - cadastro",
-      "orgaoSigla": "SEFAZ MS",
-      "path": "/financas-e-impostos/portal-e-fazenda-cadastro135",
+      "path": "/financas-e-impostos/documento-de-arrecadacao-do-estado-de-mato-grosso-do-sul-daems-emissao5",
       "visitas": 2
     },
     {
@@ -31,57 +13,75 @@
       "visitas": 2
     },
     {
-      "servico": "Solicitar peticionamento processual",
-      "orgaoSigla": "SEMADESC",
-      "path": "/administracao-publica/solicitar-peticionamento-processual-sistema-e-ms100",
-      "visitas": 1
-    },
-    {
-      "servico": "Habilitar ficha sanitária",
-      "orgaoSigla": "IAGRO",
-      "path": "/agropecuaria-e-vida-rural/habilitacao-de-ficha-sanitaria26/imprimir",
-      "visitas": 1
-    },
-    {
-      "servico": "Consultar Chamadas Públicas da Fundect",
-      "orgaoSigla": "FUNDECT",
-      "path": "/ciencia-e-tecnologia/consultar-chamadas-publicas-da-fundect181",
-      "visitas": 1
-    },
-    {
-      "servico": "Solicitar acesso aos Sistemas Institucionais mantidos pela SETDIG",
-      "orgaoSigla": "SEGOV MS",
-      "path": "/ciencia-e-tecnologia/solicitar-primeiro-acesso-aos-canais-institucionais-oficiais9",
-      "visitas": 1
-    },
-    {
-      "servico": "Falar com a Glória no WhatsApp",
+      "servico": "Emitir guia de licenciamento anual",
       "orgaoSigla": "DETRAN",
-      "path": "/comunicacao-e-transparencia/falar-com-a-gloria167",
+      "path": "/transito-e-transportes/emitir-guia-de-licenciamento-anual100",
+      "visitas": 2
+    },
+    {
+      "servico": "IPVA - redução para pessoa com deficiência (PcD)",
+      "orgaoSigla": "SEFAZ MS",
+      "path": "/financas-e-impostos/ipva-reducao-do-ipva-para-proprietario-ou-possuidor-paraplegico-ou-portador-de-deficiencia-fisica104",
+      "visitas": 2
+    },
+    {
+      "servico": "Solicitar certidão de inteiro teor",
+      "orgaoSigla": "AGRAER",
+      "path": "/agropecuaria-e-vida-rural/solicitar-certidao-de-inteiro-teor165",
       "visitas": 1
     },
     {
-      "servico": "Registrar denúncia",
-      "orgaoSigla": "SEAD",
-      "path": "/comunicacao-e-transparencia/registrar-denuncia77",
+      "servico": "Delegacia virtual",
+      "orgaoSigla": null,
+      "path": "/direitos-e-cidadania/delegacia-virtual188",
       "visitas": 1
     },
     {
-      "servico": "Autenticar livro digital",
+      "servico": "Solicitar carteira de identidade",
+      "orgaoSigla": "CGP",
+      "path": "/direitos-e-cidadania/expedicao-de-carteira-de-identidade127",
+      "visitas": 1
+    },
+    {
+      "servico": "Realizar cursos de aperfeiçoamento (carga horária acima de 120 horas)",
+      "orgaoSigla": "ESCOLAGOV",
+      "path": "/educacao-e-pesquisa/realizar-cursos-de-aperfeicoamento-carga-horaria-acima-de-120-horas150",
+      "visitas": 1
+    },
+    {
+      "servico": "Validar documentos",
       "orgaoSigla": "JUCEMS",
-      "path": "/empresa-industria-e-comercio/autenticar-livro-digital30",
+      "path": "/empresa-industria-e-comercio/validar-documentos144",
       "visitas": 1
     },
     {
-      "servico": "Documento de arrecadação do estado de Mato Grosso do Sul (DAEMS) - emissão",
+      "servico": "Certidão tributária estadual - emissão (certidão circunstanciada de débitos estaduais)",
       "orgaoSigla": "SEFAZ MS",
-      "path": "/financas-e-impostos/documento-de-arrecadacao-do-estado-de-mato-grosso-do-sul-daems-emissao5",
+      "path": "/financas-e-impostos/certidao-tributaria-estadual-emissao-certidao-circunstanciada-de-debitos-estaduais174",
       "visitas": 1
     },
     {
-      "servico": "Taxas - restituição de pagamento indevido",
+      "servico": "Certidão tributária estadual - emissão (certidão negativa de débitos estaduais)",
       "orgaoSigla": "SEFAZ MS",
-      "path": "/financas-e-impostos/taxas-restituicao-de-pagamento-indevido40",
+      "path": "/financas-e-impostos/certidao-tributaria-estadual-emissao152",
+      "visitas": 1
+    },
+    {
+      "servico": "ICMS - autorização para transferência de saldo credor acumulado para estabelecimento",
+      "orgaoSigla": "SEFAZ MS",
+      "path": "/financas-e-impostos/icms-autorizacao-para-transferencia-de-saldo-credor-acumulado-para-estabelecimento147",
+      "visitas": 1
+    },
+    {
+      "servico": "IPVA - impugnação do lançamento",
+      "orgaoSigla": "SEFAZ MS",
+      "path": "/financas-e-impostos/ipva-reclamacaoimpugnacao-do-lancamento-de-ipva-de-veiculos-usados-alteracao-do-valor-venal-base-de-calculo42",
+      "visitas": 1
+    },
+    {
+      "servico": "IPVA - troca de veículo - redução para pessoa com deficiência (PcD)",
+      "orgaoSigla": "SEFAZ MS",
+      "path": "/financas-e-impostos/ipva-troca-de-veiculo-reducao-p-pessoa-com-deficiencia-pcd39",
       "visitas": 1
     },
     {
@@ -93,94 +93,94 @@
   ],
   "semana": [
     {
-      "servico": "IPVA - consulta de débito",
-      "orgaoSigla": "SEFAZ MS",
-      "path": "/financas-e-impostos/ipva-consulta-de-debito54",
-      "visitas": 8
-    },
-    {
       "servico": "Emitir guia de licenciamento anual",
       "orgaoSigla": "DETRAN",
       "path": "/transito-e-transportes/emitir-guia-de-licenciamento-anual100",
-      "visitas": 7
+      "visitas": 33
     },
     {
-      "servico": "Participar de audiência e consulta pública promovida pela AGEMS",
-      "orgaoSigla": "AGEMS",
-      "path": "/comunicacao-e-transparencia/participar-de-audiencia-e-consulta-publica-promovida-pela-agems69",
-      "visitas": 3
-    },
-    {
-      "servico": "e-Fazenda - cadastro",
+      "servico": "Certidão tributária estadual - emissão (certidão negativa de débitos estaduais)",
       "orgaoSigla": "SEFAZ MS",
-      "path": "/financas-e-impostos/portal-e-fazenda-cadastro135",
-      "visitas": 2
-    },
-    {
-      "servico": "Obter certidão de ocorrência",
-      "orgaoSigla": "CBMMS",
-      "path": "/seguranca/solicitar-certidao-de-ocorrencia123",
-      "visitas": 2
-    },
-    {
-      "servico": "Solicitar peticionamento processual",
-      "orgaoSigla": "SEMADESC",
-      "path": "/administracao-publica/solicitar-peticionamento-processual-sistema-e-ms100",
-      "visitas": 1
-    },
-    {
-      "servico": "Habilitar ficha sanitária",
-      "orgaoSigla": "IAGRO",
-      "path": "/agropecuaria-e-vida-rural/habilitacao-de-ficha-sanitaria26/imprimir",
-      "visitas": 1
-    },
-    {
-      "servico": "Consultar Chamadas Públicas da Fundect",
-      "orgaoSigla": "FUNDECT",
-      "path": "/ciencia-e-tecnologia/consultar-chamadas-publicas-da-fundect181",
-      "visitas": 1
-    },
-    {
-      "servico": "Solicitar acesso aos Sistemas Institucionais mantidos pela SETDIG",
-      "orgaoSigla": "SEGOV MS",
-      "path": "/ciencia-e-tecnologia/solicitar-primeiro-acesso-aos-canais-institucionais-oficiais9",
-      "visitas": 1
-    },
-    {
-      "servico": "Falar com a Glória no WhatsApp",
-      "orgaoSigla": "DETRAN",
-      "path": "/comunicacao-e-transparencia/falar-com-a-gloria167",
-      "visitas": 1
-    },
-    {
-      "servico": "Registrar denúncia",
-      "orgaoSigla": "SEAD",
-      "path": "/comunicacao-e-transparencia/registrar-denuncia77",
-      "visitas": 1
-    },
-    {
-      "servico": "Autenticar livro digital",
-      "orgaoSigla": "JUCEMS",
-      "path": "/empresa-industria-e-comercio/autenticar-livro-digital30",
-      "visitas": 1
+      "path": "/financas-e-impostos/certidao-tributaria-estadual-emissao152",
+      "visitas": 22
     },
     {
       "servico": "Documento de arrecadação do estado de Mato Grosso do Sul (DAEMS) - emissão",
       "orgaoSigla": "SEFAZ MS",
       "path": "/financas-e-impostos/documento-de-arrecadacao-do-estado-de-mato-grosso-do-sul-daems-emissao5",
-      "visitas": 1
+      "visitas": 16
     },
     {
-      "servico": "Taxas - restituição de pagamento indevido",
+      "servico": "IPVA - consulta de débito",
       "orgaoSigla": "SEFAZ MS",
-      "path": "/financas-e-impostos/taxas-restituicao-de-pagamento-indevido40",
-      "visitas": 1
+      "path": "/financas-e-impostos/ipva-consulta-de-debito54",
+      "visitas": 14
     },
     {
-      "servico": "Termo de Verificação Fiscal (TVF) ou Termo de Apreensão (TA) - baixa ou alteração",
+      "servico": "Solicitar Carteira de Visitante do Sistema Prisional",
+      "orgaoSigla": "AGEPEN",
+      "path": "/direitos-e-cidadania/patronato138",
+      "visitas": 12
+    },
+    {
+      "servico": "e-Fazenda - cadastro",
       "orgaoSigla": "SEFAZ MS",
-      "path": "/financas-e-impostos/termo-de-verificacao-fiscal-tvf-ou-termo-de-apreensao-ta-baixa-ou-alteracao99",
-      "visitas": 1
+      "path": "/financas-e-impostos/portal-e-fazenda-cadastro135",
+      "visitas": 12
+    },
+    {
+      "servico": "Localizar pessoa privada de liberdade",
+      "orgaoSigla": "AGEPEN",
+      "path": "/seguranca/localizar-pessoa-privada-de-liberdade21",
+      "visitas": 11
+    },
+    {
+      "servico": "Registrar Boletim de Ocorrencia de Sinistro de Trânsito –  Sem Vítimas",
+      "orgaoSigla": "PMMS",
+      "path": "/seguranca/051-boletim-on-line-de-acidente-de-transito-atendimento-sem-vitimas170",
+      "visitas": 11
+    },
+    {
+      "servico": "Nota fiscal eletrônica (NF-e), modelo 55 - credenciamento",
+      "orgaoSigla": "SEFAZ MS",
+      "path": "/financas-e-impostos/nota-fiscal-eletronica-nf-e-credenciamento81",
+      "visitas": 8
+    },
+    {
+      "servico": "Validar documentos",
+      "orgaoSigla": "JUCEMS",
+      "path": "/empresa-industria-e-comercio/validar-documentos144",
+      "visitas": 7
+    },
+    {
+      "servico": "Consulta tributária",
+      "orgaoSigla": "SEFAZ MS",
+      "path": "/financas-e-impostos/consulta-tributaria121",
+      "visitas": 7
+    },
+    {
+      "servico": "Obter certidão de ocorrência",
+      "orgaoSigla": "CBMMS",
+      "path": "/seguranca/solicitar-certidao-de-ocorrencia123",
+      "visitas": 7
+    },
+    {
+      "servico": "IPVA - redução para pessoa com deficiência (PcD)",
+      "orgaoSigla": "SEFAZ MS",
+      "path": "/financas-e-impostos/ipva-reducao-do-ipva-para-proprietario-ou-possuidor-paraplegico-ou-portador-de-deficiencia-fisica104",
+      "visitas": 7
+    },
+    {
+      "servico": "Realizar cursos de aperfeiçoamento (carga horária acima de 120 horas)",
+      "orgaoSigla": "ESCOLAGOV",
+      "path": "/educacao-e-pesquisa/realizar-cursos-de-aperfeicoamento-carga-horaria-acima-de-120-horas150",
+      "visitas": 6
+    },
+    {
+      "servico": "Cadastro do comércio, indústria e serviços (CCIS) - inscrição de contribuinte localizado em outras unidades da federação como responsável pelo recolhimento do ICMS nas operações destinadas a consumidor final - ICMS DIFCON",
+      "orgaoSigla": "SEFAZ MS",
+      "path": "/empresa-industria-e-comercio/cadastro-do-comercio-industria-e-servicos-ccis-inscricao-de-contribuinte-localizado-em-outras-unidades-da-federacao-como-responsavel-pelo-recolhimento-do-icms-nas-operacoes-destinadas-a-consumidor-final-icms-difcon53",
+      "visitas": 6
     }
   ],
   "mes": [
@@ -188,91 +188,91 @@
       "servico": "IPVA - consulta de débito",
       "orgaoSigla": "SEFAZ MS",
       "path": "/financas-e-impostos/ipva-consulta-de-debito54",
-      "visitas": 269
+      "visitas": 273
     },
     {
       "servico": "Emitir guia de licenciamento anual",
       "orgaoSigla": "DETRAN",
       "path": "/transito-e-transportes/emitir-guia-de-licenciamento-anual100",
-      "visitas": 98
+      "visitas": 124
     },
     {
       "servico": "Certidão tributária estadual - emissão (certidão negativa de débitos estaduais)",
       "orgaoSigla": "SEFAZ MS",
       "path": "/financas-e-impostos/certidao-tributaria-estadual-emissao152",
-      "visitas": 68
-    },
-    {
-      "servico": "IPVA - redução para pessoa com deficiência (PcD)",
-      "orgaoSigla": "SEFAZ MS",
-      "path": "/financas-e-impostos/ipva-reducao-do-ipva-para-proprietario-ou-possuidor-paraplegico-ou-portador-de-deficiencia-fisica104",
-      "visitas": 55
-    },
-    {
-      "servico": "e-Fazenda - cadastro",
-      "orgaoSigla": "SEFAZ MS",
-      "path": "/financas-e-impostos/portal-e-fazenda-cadastro135",
-      "visitas": 55
+      "visitas": 90
     },
     {
       "servico": "Documento de arrecadação do estado de Mato Grosso do Sul (DAEMS) - emissão",
       "orgaoSigla": "SEFAZ MS",
       "path": "/financas-e-impostos/documento-de-arrecadacao-do-estado-de-mato-grosso-do-sul-daems-emissao5",
-      "visitas": 54
+      "visitas": 69
+    },
+    {
+      "servico": "e-Fazenda - cadastro",
+      "orgaoSigla": "SEFAZ MS",
+      "path": "/financas-e-impostos/portal-e-fazenda-cadastro135",
+      "visitas": 65
+    },
+    {
+      "servico": "IPVA - redução para pessoa com deficiência (PcD)",
+      "orgaoSigla": "SEFAZ MS",
+      "path": "/financas-e-impostos/ipva-reducao-do-ipva-para-proprietario-ou-possuidor-paraplegico-ou-portador-de-deficiencia-fisica104",
+      "visitas": 64
     },
     {
       "servico": "Solicitar Carteira de Visitante do Sistema Prisional",
       "orgaoSigla": "AGEPEN",
       "path": "/direitos-e-cidadania/patronato138",
-      "visitas": 31
+      "visitas": 43
     },
     {
       "servico": "Cadastro do comércio, indústria e serviços (CCIS) - inscrição de contribuinte localizado em outras unidades da federação como responsável pelo recolhimento do ICMS nas operações destinadas a consumidor final - ICMS DIFCON",
       "orgaoSigla": "SEFAZ MS",
       "path": "/empresa-industria-e-comercio/cadastro-do-comercio-industria-e-servicos-ccis-inscricao-de-contribuinte-localizado-em-outras-unidades-da-federacao-como-responsavel-pelo-recolhimento-do-icms-nas-operacoes-destinadas-a-consumidor-final-icms-difcon53",
-      "visitas": 26
-    },
-    {
-      "servico": "Realizar cursos de aperfeiçoamento (carga horária acima de 120 horas)",
-      "orgaoSigla": "ESCOLAGOV",
-      "path": "/educacao-e-pesquisa/realizar-cursos-de-aperfeicoamento-carga-horaria-acima-de-120-horas150",
-      "visitas": 25
-    },
-    {
-      "servico": "Solicitar carteira de identidade",
-      "orgaoSigla": "CGP",
-      "path": "/direitos-e-cidadania/expedicao-de-carteira-de-identidade127",
-      "visitas": 25
+      "visitas": 32
     },
     {
       "servico": "Registrar Boletim de Ocorrencia de Sinistro de Trânsito –  Sem Vítimas",
       "orgaoSigla": "PMMS",
       "path": "/seguranca/051-boletim-on-line-de-acidente-de-transito-atendimento-sem-vitimas170/imprimir",
-      "visitas": 22
+      "visitas": 32
     },
     {
-      "servico": "Termo de Verificação Fiscal (TVF) ou Termo de Apreensão (TA) - baixa ou alteração",
-      "orgaoSigla": "SEFAZ MS",
-      "path": "/financas-e-impostos/termo-de-verificacao-fiscal-tvf-ou-termo-de-apreensao-ta-baixa-ou-alteracao99",
-      "visitas": 21
+      "servico": "Realizar cursos de aperfeiçoamento (carga horária acima de 120 horas)",
+      "orgaoSigla": "ESCOLAGOV",
+      "path": "/educacao-e-pesquisa/realizar-cursos-de-aperfeicoamento-carga-horaria-acima-de-120-horas150",
+      "visitas": 31
+    },
+    {
+      "servico": "Solicitar carteira de identidade",
+      "orgaoSigla": "CGP",
+      "path": "/direitos-e-cidadania/expedicao-de-carteira-de-identidade127",
+      "visitas": 28
     },
     {
       "servico": "Obter certidão de ocorrência",
       "orgaoSigla": "CBMMS",
       "path": "/seguranca/solicitar-certidao-de-ocorrencia123",
-      "visitas": 21
+      "visitas": 26
     },
     {
-      "servico": "Registrar boletim de ocorrências on-line",
-      "orgaoSigla": "PCMS",
-      "path": "/seguranca/delegacia-virtual-devir105",
-      "visitas": 17
+      "servico": "Localizar pessoa privada de liberdade",
+      "orgaoSigla": "AGEPEN",
+      "path": "/seguranca/localizar-pessoa-privada-de-liberdade21",
+      "visitas": 25
     },
     {
-      "servico": "Autorização específica - aquisição de milho e soja para uso na ração animal, com diferimento do ICMS",
+      "servico": "Termo de Verificação Fiscal (TVF) ou Termo de Apreensão (TA) - baixa ou alteração",
       "orgaoSigla": "SEFAZ MS",
-      "path": "/agropecuaria-e-vida-rural/autorizacao-especifica-aquisicao-de-milho-e-soja-para-uso-na-racao-animal-com-diferimento-do-icms117",
-      "visitas": 16
+      "path": "/financas-e-impostos/termo-de-verificacao-fiscal-tvf-ou-termo-de-apreensao-ta-baixa-ou-alteracao99",
+      "visitas": 24
+    },
+    {
+      "servico": "Consulta tributária",
+      "orgaoSigla": "SEFAZ MS",
+      "path": "/financas-e-impostos/consulta-tributaria121",
+      "visitas": 23
     }
   ],
   "ano": [
@@ -280,49 +280,49 @@
       "servico": "Emitir guia de licenciamento anual",
       "orgaoSigla": "DETRAN",
       "path": "/transito-e-transportes/emitir-guia-de-licenciamento-anual100",
-      "visitas": 197140
+      "visitas": 197166
     },
     {
       "servico": "Solicitar carteira de identidade",
       "orgaoSigla": "CGP",
       "path": "/direitos-e-cidadania/expedicao-de-carteira-de-identidade127",
-      "visitas": 152015
+      "visitas": 152018
     },
     {
       "servico": "IPVA - consulta de débito",
       "orgaoSigla": "SEFAZ MS",
       "path": "/financas-e-impostos/ipva-consulta-de-debito54",
-      "visitas": 92589
+      "visitas": 92593
     },
     {
       "servico": "e-Fazenda - cadastro",
       "orgaoSigla": "SEFAZ MS",
       "path": "/financas-e-impostos/portal-e-fazenda-cadastro135",
-      "visitas": 82542
+      "visitas": 82552
     },
     {
       "servico": "Emitir certidão de antecedentes criminais",
       "orgaoSigla": "CGP",
       "path": "/seguranca/expedicao-de-certidao-de-antecedentes-criminais35",
-      "visitas": 71729
+      "visitas": 71731
     },
     {
       "servico": "Certidão tributária estadual - emissão (certidão negativa de débitos estaduais)",
       "orgaoSigla": "SEFAZ MS",
       "path": "/financas-e-impostos/certidao-tributaria-estadual-emissao152",
-      "visitas": 54243
+      "visitas": 54265
     },
     {
       "servico": "Registrar boletim de ocorrências on-line",
       "orgaoSigla": "PCMS",
       "path": "/seguranca/delegacia-virtual-devir105",
-      "visitas": 54072
+      "visitas": 54078
     },
     {
       "servico": "Emitir certidão simplificada digital",
       "orgaoSigla": "JUCEMS",
       "path": "/empresa-industria-e-comercio/emitir-certidao-simplificada-digital84",
-      "visitas": 43536
+      "visitas": 43538
     },
     {
       "servico": "Solicitar inscrição para participação nos programas habitacionais",
@@ -334,13 +334,13 @@
       "servico": "Solicitar Carteira de Visitante do Sistema Prisional",
       "orgaoSigla": "AGEPEN",
       "path": "/direitos-e-cidadania/patronato138",
-      "visitas": 39132
+      "visitas": 39144
     },
     {
       "servico": "Pedir Renovação da Carteira Nacional de Habilitação - CNH",
       "orgaoSigla": "DETRAN",
       "path": "/transito-e-transportes/emissao-da-carteira-nacional-de-habilitacao174",
-      "visitas": 37445
+      "visitas": 37448
     },
     {
       "servico": "Emitir documento anual do veículo (CRLV-e)",
@@ -352,7 +352,7 @@
       "servico": "Pesquisar viabilidade",
       "orgaoSigla": "JUCEMS",
       "path": "/empresa-industria-e-comercio/pesquisar-viabilidade198",
-      "visitas": 35603
+      "visitas": 35609
     },
     {
       "servico": "Pagamento de ipva inscrito em divida ativa",
@@ -364,7 +364,7 @@
       "servico": "Documento de arrecadação do estado de Mato Grosso do Sul (DAEMS) - emissão",
       "orgaoSigla": "SEFAZ MS",
       "path": "/financas-e-impostos/documento-de-arrecadacao-do-estado-de-mato-grosso-do-sul-daems-emissao5",
-      "visitas": 30538
+      "visitas": 30553
     }
   ]
 }
