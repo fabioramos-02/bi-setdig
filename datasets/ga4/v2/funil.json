@@ -1,57 +1,70 @@
 {
-  "dia": [],
-  "semana": [
-    {
-      "evento": "first_open",
-      "usuarios": 1909
-    },
+  "dia": [
     {
       "evento": "session_start",
-      "usuarios": 19161
+      "usuarios": 2
     },
     {
       "evento": "screen_view",
-      "usuarios": 12804
+      "usuarios": 1
     },
     {
       "evento": "user_engagement",
-      "usuarios": 16245
+      "usuarios": 1
+    }
+  ],
+  "semana": [
+    {
+      "evento": "first_open",
+      "usuarios": 1935
+    },
+    {
+      "evento": "session_start",
+      "usuarios": 19288
+    },
+    {
+      "evento": "screen_view",
+      "usuarios": 12878
+    },
+    {
+      "evento": "user_engagement",
+      "usuarios": 16372
     }
   ],
   "mes": [
     {
       "evento": "first_open",
-      "usuarios": 6640
+      "usuarios": 6760
     },
     {
       "evento": "session_start",
-      "usuarios": 41668
+      "usuarios": 42198
     },
     {
       "evento": "screen_view",
-      "usuarios": 25752
+      "usuarios": 26209
     },
     {
       "evento": "user_engagement",
-      "usuarios": 35781
+      "usuarios": 36327
     }
   ],
   "ano": [
     {
       "evento": "first_open",
-      "usuarios": 95470
+      "usuarios": 95587
     },
     {
       "evento": "session_start",
-      "usuarios": 179999
+      "usuarios": 180062
     },
     {
       "evento": "screen_view",
-      "usuarios": 111729
+      "usuarios": 111781
     },
     {
       "evento": "user_engagement",
-      "usuarios": 169417
+      "usuarios": 169485
     }
   ]
 }
