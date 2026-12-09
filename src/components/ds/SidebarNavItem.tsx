@@ -3,23 +3,29 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
-export function SidebarNavItem({ rota, nome, onClick }: { rota: string; nome: string; onClick?: () => void }) {
+/**
+ * Item do menu lateral no padrão DS-MS (estilo em globals.css, `.sidebar-item`):
+ * ícone + rótulo, azul institucional e faixa à esquerda no item ativo, foco visível.
+ * Fica ativo também nas sub-rotas (ex.: /projeto-xvia/secretario, /sites/298).
+ */
+export function SidebarNavItem({
+  rota,
+  nome,
+  icone,
+  onClick,
+}: {
+  rota: string;
+  nome: string;
+  icone: string;
+  onClick?: () => void;
+}) {
   const pathname = usePathname();
-  const ativo = pathname === rota;
+  const ativo = pathname === rota || pathname.startsWith(`${rota}/`);
 
   return (
-    <Link
-      href={rota}
-      onClick={onClick}
-      aria-current={ativo ? "page" : undefined}
-      style={{
-        color: ativo ? "var(--ds-color-primary-600)" : "var(--ds-color-text-primary)",
-        background: ativo ? "var(--ds-color-background-muted)" : "transparent",
-        borderLeft: ativo ? "3px solid var(--ds-color-primary-600)" : "3px solid transparent",
-      }}
-      className="block px-4 py-3 text-sm font-medium hover:bg-[var(--ds-color-background-muted)] transition-colors"
-    >
-      {nome}
+    <Link href={rota} onClick={onClick} aria-current={ativo ? "page" : undefined} className="sidebar-item">
+      <span aria-hidden className="material-icons sidebar-item__icone">{icone}</span>
+      <span className="sidebar-item__rotulo">{nome}</span>
     </Link>
   );
 }

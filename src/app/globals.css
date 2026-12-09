@@ -190,3 +190,79 @@ body {
 .faixa-rede__seta { transition: transform 150ms; }
 .faixa-rede[open] .faixa-rede__seta { transform: rotate(180deg); }
 @media (prefers-reduced-motion: reduce) { .faixa-rede__seta { transition: none; } }
+
+/* Menu lateral (Sidebar.tsx, SidebarNavItem.tsx, ThemeToggle variante "menu").
+   O DS-MS não publica componente de menu lateral: montado com os tokens dele
+   (cor institucional, Open Sans, espaçamento base 4, raio sm, foco visível). */
+.sidebar {
+  background: var(--ds-color-background);
+  border-right: 1px solid var(--ds-color-border);
+  font-family: var(--ds-font-family-body);
+}
+.sidebar-nav { padding: var(--ds-spacing-16) var(--ds-spacing-12); display: flex; flex-direction: column; gap: var(--ds-spacing-20); }
+.sidebar-grupo { display: flex; flex-direction: column; gap: var(--ds-spacing-2); }
+.sidebar-grupo__titulo {
+  margin: 0 0 var(--ds-spacing-4);
+  padding: 0 var(--ds-spacing-12);
+  font-size: var(--ds-font-size-xsm);
+  line-height: var(--ds-line-height-16);
+  font-weight: var(--ds-font-weight-bold);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ds-color-text-muted);
+}
+.sidebar-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--ds-spacing-12);
+  width: 100%;
+  min-height: 44px;
+  padding: var(--ds-spacing-8) var(--ds-spacing-12);
+  border: 0;
+  border-radius: var(--ds-radius-sm);
+  background: transparent;
+  color: var(--ds-color-text-secondary);
+  font-family: inherit;
+  font-size: var(--ds-font-size-sm);
+  line-height: var(--ds-line-height-20);
+  font-weight: var(--ds-font-weight-medium);
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 150ms, color 150ms;
+}
+.sidebar-item__icone { font-size: 20px; color: var(--ds-color-text-muted); transition: color 150ms; }
+.sidebar-item:hover { background: var(--ds-color-alpha-dark-4); color: var(--ds-color-text-primary); }
+.sidebar-item:hover .sidebar-item__icone { color: var(--ds-color-text-primary); }
+.sidebar-item:focus-visible { outline: 2px solid var(--ds-color-primary-600); outline-offset: -2px; }
+.sidebar-item[aria-current="page"] {
+  background: color-mix(in srgb, var(--ds-color-primary-600) 10%, transparent);
+  color: var(--ds-color-primary-600);
+  font-weight: var(--ds-font-weight-bold);
+}
+.sidebar-item[aria-current="page"] .sidebar-item__icone { color: var(--ds-color-primary-600); }
+.sidebar-item[aria-current="page"]::before {
+  content: "";
+  position: absolute;
+  left: calc(-1 * var(--ds-spacing-12));
+  top: var(--ds-spacing-8);
+  bottom: var(--ds-spacing-8);
+  width: 4px;
+  border-radius: 0 var(--ds-radius-xsm) var(--ds-radius-xsm) 0;
+  background: var(--ds-color-primary-600);
+}
+.sidebar-rodape { padding: var(--ds-spacing-12); border-top: 1px solid var(--ds-color-border); }
+.sidebar-fechar {
+  position: absolute; top: var(--ds-spacing-8); right: var(--ds-spacing-8);
+  width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;
+  border: 0; border-radius: var(--ds-radius-sm); background: transparent; color: var(--ds-color-white); cursor: pointer;
+}
+@media (min-width: 768px) { .sidebar-fechar { display: none; } }
+.sidebar-fechar:focus-visible { outline: 2px solid var(--ds-color-white); outline-offset: -4px; }
+[data-theme="dark"] .sidebar-item:hover { background: rgb(255 255 255 / 0.06); }
+@media (prefers-reduced-motion: reduce) { .sidebar-item, .sidebar-item__icone { transition: none; } }
+/* Logo do menu: menor e à esquerda no celular, para o botão de fechar não encostar.
+   Aqui e não em Tailwind: a regra de img do DS (sem camada) vence max-w-*. */
+.sidebar-logo { width: 100%; max-width: 150px; }
+@media (min-width: 768px) { .sidebar-logo { max-width: 180px; } }
