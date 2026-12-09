@@ -27,6 +27,30 @@ export function Selo({ estado, children }: { estado: EstadoMarco; children?: Rea
   );
 }
 
+const ICONE: Record<EstadoMarco, string> = { feito: "check", andamento: "schedule", falta: "close", sem_info: "remove" };
+
+/** Etiqueta de um marco: ícone + nome curto, cor pelo estado. O estado vai escrito para leitor de tela. */
+export function MarcoChip({ rotulo, estado }: { rotulo: string; estado: EstadoMarco }) {
+  const cor = ESTADO[estado].cor;
+  return (
+    <span
+      title={`${rotulo}: ${ESTADO[estado].rotulo}`}
+      className="inline-flex items-center gap-1 rounded-full pl-1.5 pr-2.5 py-0.5 whitespace-nowrap"
+      style={{
+        fontSize: 13,
+        lineHeight: "20px",
+        color: estado === "sem_info" ? "var(--ds-color-text-muted)" : "var(--ds-color-text-primary)",
+        background: estado === "sem_info" ? "transparent" : `color-mix(in srgb, ${cor} ${estado === "feito" ? 10 : 12}%, transparent)`,
+        border: `1px ${estado === "sem_info" ? "dashed" : "solid"} ${estado === "sem_info" ? "var(--ds-color-border)" : `color-mix(in srgb, ${cor} 45%, transparent)`}`,
+      }}
+    >
+      <span aria-hidden className="material-icons" style={{ fontSize: 15, color: cor }}>{ICONE[estado]}</span>
+      {rotulo}
+      <span className="sr-only">: {ESTADO[estado].rotulo}</span>
+    </span>
+  );
+}
+
 export function LinkOrgao({ sigla, rotulo }: { sigla: string; rotulo?: string }) {
   return (
     <Link href={`/rede/${sigla.toLowerCase()}`} className="font-semibold hover:underline" style={{ color: "var(--ds-color-primary-600)" }}>

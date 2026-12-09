@@ -106,17 +106,17 @@ export function LoginTab({ d, rotulo }: { d: DadosRede; rotulo: Record<string, s
     })),
     ...d.loginEds.map((l) => ({
       id: `eds/${l.orgao}/${l.sistema}`, orgaoSigla: l.orgaoSigla, orgao: l.orgaoSigla ? rotulo[l.orgaoSigla] ?? l.orgao : l.orgao, sistema: l.sistema,
-      plataforma: "EDS" as const, situacao: "No login da EDS", emProducao: true,
+      plataforma: "EDS" as const, situacao: "No Controlador", emProducao: true,
     })),
   ].filter((l) => !plataforma || l.plataforma === plataforma);
   const qtdSp = sp?.sistemas.length ?? 0;
   return (
     <div className="flex flex-col gap-4">
       <p className="bi-body" style={textoSecundario}>
-        Sistemas dos órgãos com entrada pelo gov.br: {d.loginEds.length} pelo login da EDS e {qtdSp} migrando para o SmartPass, a nova plataforma de login.
+        Sistemas dos órgãos com entrada pelo gov.br: {d.loginEds.length} pelo Controlador e {qtdSp} migrando para o SmartPass, a nova plataforma de login.
       </p>
-      <Select label="Plataforma" value={plataforma} onChange={setPlataforma} todosLabel="EDS e SmartPass"
-        opcoes={[{ value: "EDS", label: "Login da EDS" }, { value: "SmartPass", label: "SmartPass" }]} />
+      <Select label="Plataforma" value={plataforma} onChange={setPlataforma} todosLabel="Controlador e SmartPass"
+        opcoes={[{ value: "EDS", label: "Controlador" }, { value: "SmartPass", label: "SmartPass" }]} />
       <DataTable
         label="Sistemas"
         rows={linhas}
@@ -126,12 +126,12 @@ export function LoginTab({ d, rotulo }: { d: DadosRede; rotulo: Record<string, s
         columns={[
           { key: "orgao", label: "Órgão", sortable: true, sortValue: (l) => l.orgao, render: (l) => l.orgaoSigla ? <LinkOrgao sigla={l.orgaoSigla} rotulo={l.orgao} /> : <span className="bi-body-small font-semibold">{l.orgao}</span> },
           { key: "sistema", label: "Sistema", sortable: true, sortValue: (l) => l.sistema, render: (l) => <span className="bi-body-small">{l.sistema}</span> },
-          { key: "plataforma", label: "Plataforma", sortable: true, sortValue: (l) => l.plataforma, render: (l) => <span className="bi-body-small">{l.plataforma === "EDS" ? "Login da EDS" : "SmartPass"}</span> },
+          { key: "plataforma", label: "Plataforma", sortable: true, sortValue: (l) => l.plataforma, render: (l) => <span className="bi-body-small">{l.plataforma === "EDS" ? "Controlador" : "SmartPass"}</span> },
           { key: "situacao", label: "Situação", render: (l) => <Selo estado={l.emProducao ? "feito" : "andamento"}>{l.situacao}</Selo> },
         ]}
       />
       <p className="bi-caption" style={textoSecundario}>
-        Login da EDS: lista do manual do Controlador de 07/2024, pode estar desatualizada. SmartPass: situação de {dataBR(sp?.geradoEm ?? null)}.
+        Controlador: lista do manual de 07/2024, pode estar desatualizada. SmartPass: situação de {dataBR(sp?.geradoEm ?? null)}.
       </p>
     </div>
   );

@@ -6,7 +6,7 @@ import { RelatorioCapa } from "@/components/dashboard/RelatorioCapa";
 import { DashboardSection } from "@/components/dashboard/DashboardSection";
 import { getRede } from "@/lib/data";
 import { MARCOS, marcosPorOrgao, ROTULO_LOGIN, ROTULO_PTD, situacaoSmartPass, type MarcoId, type MarcosOrgao } from "@/lib/rede";
-import { Email, ESTADO, Selo, textoSecundario } from "../comum";
+import { Email, ESTADO, MarcoChip, Selo, textoSecundario } from "../comum";
 
 export function generateStaticParams() {
   return getRede().orgaos.map((o) => ({ sigla: o.sigla.toLowerCase() }));
@@ -26,7 +26,7 @@ function detalhe(m: MarcosOrgao, id: MarcoId): React.ReactNode {
     case "inventario": return <Link href="/inventario-sistemas" className="hover:underline" style={link}>ver inventário</Link>;
     case "censo": return m.censo ? <Link href={`/censo-digital/${m.orgao.sigla.toLowerCase()}`} className="hover:underline" style={link}>ver no censo</Link> : null;
     case "login": return ROTULO_LOGIN[m.login];
-    case "ptd": return <>{ROTULO_PTD[m.ptd?.situacao ?? "sem_info"]}{m.ptd?.link && <> · <a href={m.ptd.link} target="_blank" rel="noopener noreferrer" className="underline">documento</a></>}</>;
+    case "ptd": return m.ptd && <>{ROTULO_PTD[m.ptd.situacao]}{m.ptd.link && <> · <a href={m.ptd.link} target="_blank" rel="noopener noreferrer" className="underline">documento</a></>}</>;
     default: return null;
   }
 }
@@ -69,13 +69,13 @@ export default async function FichaOrgaoRede({ params }: { params: Promise<{ sig
 
           <DashboardSection title="Marcos na Rede">
             <ul className="flex flex-col gap-2">
-              {MARCOS.map((x) => {
+              {MARCOS.filter((x) => x.id !== "encontros" || d.presencas.length > 0).map((x) => {
                 const e = m.estados[x.id];
                 const extra = detalhe(m, x.id);
                 return (
-                  <li key={x.id} className="flex flex-wrap items-baseline gap-x-2 bi-body">
-                    <Selo estado={e}><strong>{x.rotulo}</strong></Selo>
-                    <span className="bi-body-small" style={{ color: ESTADO[e].cor }}>{ESTADO[e].rotulo}</span>
+                  <li key={x.id} className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                    <MarcoChip rotulo={x.rotulo} estado={e} />
+                    <span className="bi-body-small" style={{ color: e === "sem_info" ? "var(--ds-color-text-muted)" : ESTADO[e].cor }}>{ESTADO[e].rotulo}</span>
                     {extra && <span className="bi-body-small" style={textoSecundario}>· {extra}</span>}
                   </li>
                 );
@@ -88,7 +88,7 @@ export default async function FichaOrgaoRede({ params }: { params: Promise<{ sig
           <DashboardSection title="Sistemas com login gov.br">
             <ul className="bi-body flex flex-col gap-1">
               {m.sistemasSmartPass.map((s) => <li key={s.sistema}><strong>{s.nome}</strong> · SmartPass · {situacaoSmartPass(s, d.smartpass?.rotulos ?? {})}</li>)}
-              {m.sistemasEds.map((s) => <li key={s.sistema}><strong>{s.sistema}</strong> · login da EDS</li>)}
+              {m.sistemasEds.map((s) => <li key={s.sistema}><strong>{s.sistema}</strong> · Controlador</li>)}
             </ul>
           </DashboardSection>
         )}

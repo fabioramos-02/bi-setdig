@@ -58,19 +58,20 @@ export type Login = "smartpass_producao" | "smartpass" | "eds" | "nenhum";
 export const ROTULO_LOGIN: Record<Login, string> = {
   smartpass_producao: "No SmartPass, em produção",
   smartpass: "Migrando para o SmartPass",
-  eds: "Pelo login da EDS",
+  eds: "Pelo Controlador",
   nenhum: "Sem login gov.br",
 };
 
 export type MarcoId = "pontoFocal" | "diarioOficial" | "encontros" | "inventario" | "censo" | "login" | "ptd";
-export const MARCOS: { id: MarcoId; rotulo: string }[] = [
-  { id: "pontoFocal", rotulo: "Ponto focal" },
-  { id: "diarioOficial", rotulo: "Nomeação no Diário Oficial" },
-  { id: "encontros", rotulo: "Presença nos encontros" },
-  { id: "inventario", rotulo: "Inventário de sistemas" },
-  { id: "censo", rotulo: "Censo de serviços" },
-  { id: "login", rotulo: "Login gov.br" },
-  { id: "ptd", rotulo: "Plano de Transformação Digital" },
+/** `curto` vai nas etiquetas da visão geral; `rotulo`, por extenso, em filtro e ficha. */
+export const MARCOS: { id: MarcoId; rotulo: string; curto: string }[] = [
+  { id: "pontoFocal", rotulo: "Ponto focal", curto: "Ponto focal" },
+  { id: "diarioOficial", rotulo: "Nomeação no Diário Oficial", curto: "Diário Oficial" },
+  { id: "encontros", rotulo: "Presença nos encontros", curto: "Encontros" },
+  { id: "inventario", rotulo: "Inventário de sistemas", curto: "Inventário" },
+  { id: "censo", rotulo: "Censo de serviços", curto: "Censo" },
+  { id: "login", rotulo: "Login gov.br", curto: "Login gov.br" },
+  { id: "ptd", rotulo: "Plano de Transformação Digital", curto: "PTD" },
 ];
 export type EstadoMarco = "feito" | "andamento" | "falta" | "sem_info";
 export type Faixa = "atencao" | "andamento" | "completo";
