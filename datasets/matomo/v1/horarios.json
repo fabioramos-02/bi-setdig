@@ -2,15 +2,15 @@
   "dia": [
     {
       "hora": "00",
-      "visitas": 1
+      "visitas": 0
     },
     {
       "hora": "01",
-      "visitas": 1
+      "visitas": 0
     },
     {
       "hora": "02",
-      "visitas": 0
+      "visitas": 1
     },
     {
       "hora": "03",
@@ -18,23 +18,23 @@
     },
     {
       "hora": "04",
-      "visitas": 2
+      "visitas": 0
     },
     {
       "hora": "05",
-      "visitas": 2
+      "visitas": 1
     },
     {
       "hora": "06",
-      "visitas": 11
+      "visitas": 10
     },
     {
       "hora": "07",
-      "visitas": 120
+      "visitas": 145
     },
     {
       "hora": "08",
-      "visitas": 106
+      "visitas": 114
     },
     {
       "hora": "09",
@@ -108,7 +108,7 @@
     },
     {
       "hora": "02",
-      "visitas": 0
+      "visitas": 1
     },
     {
       "hora": "03",
@@ -120,79 +120,79 @@
     },
     {
       "hora": "05",
-      "visitas": 5
-    },
-    {
-      "hora": "06",
-      "visitas": 19
-    },
-    {
-      "hora": "07",
-      "visitas": 255
-    },
-    {
-      "hora": "08",
-      "visitas": 344
-    },
-    {
-      "hora": "09",
-      "visitas": 197
-    },
-    {
-      "hora": "10",
-      "visitas": 180
-    },
-    {
-      "hora": "11",
-      "visitas": 104
-    },
-    {
-      "hora": "12",
-      "visitas": 78
-    },
-    {
-      "hora": "13",
-      "visitas": 129
-    },
-    {
-      "hora": "14",
-      "visitas": 157
-    },
-    {
-      "hora": "15",
-      "visitas": 135
-    },
-    {
-      "hora": "16",
-      "visitas": 99
-    },
-    {
-      "hora": "17",
-      "visitas": 39
-    },
-    {
-      "hora": "18",
       "visitas": 6
     },
     {
-      "hora": "19",
+      "hora": "06",
+      "visitas": 29
+    },
+    {
+      "hora": "07",
+      "visitas": 400
+    },
+    {
+      "hora": "08",
+      "visitas": 564
+    },
+    {
+      "hora": "09",
+      "visitas": 367
+    },
+    {
+      "hora": "10",
+      "visitas": 331
+    },
+    {
+      "hora": "11",
+      "visitas": 212
+    },
+    {
+      "hora": "12",
+      "visitas": 139
+    },
+    {
+      "hora": "13",
+      "visitas": 227
+    },
+    {
+      "hora": "14",
+      "visitas": 271
+    },
+    {
+      "hora": "15",
+      "visitas": 246
+    },
+    {
+      "hora": "16",
+      "visitas": 183
+    },
+    {
+      "hora": "17",
+      "visitas": 64
+    },
+    {
+      "hora": "18",
       "visitas": 12
     },
     {
-      "hora": "20",
-      "visitas": 2
+      "hora": "19",
+      "visitas": 15
     },
     {
-      "hora": "21",
+      "hora": "20",
       "visitas": 4
     },
     {
+      "hora": "21",
+      "visitas": 5
+    },
+    {
       "hora": "22",
-      "visitas": 1
+      "visitas": 4
     },
     {
       "hora": "23",
-      "visitas": 221
+      "visitas": 435
     }
   ],
   "mes": [
@@ -206,7 +206,7 @@
     },
     {
       "hora": "02",
-      "visitas": 2
+      "visitas": 3
     },
     {
       "hora": "03",
@@ -218,79 +218,79 @@
     },
     {
       "hora": "05",
-      "visitas": 15
+      "visitas": 16
     },
     {
       "hora": "06",
-      "visitas": 75
+      "visitas": 85
     },
     {
       "hora": "07",
-      "visitas": 833
+      "visitas": 978
     },
     {
       "hora": "08",
-      "visitas": 1304
+      "visitas": 1524
     },
     {
       "hora": "09",
-      "visitas": 958
+      "visitas": 1128
     },
     {
       "hora": "10",
-      "visitas": 894
+      "visitas": 1045
     },
     {
       "hora": "11",
-      "visitas": 556
+      "visitas": 664
     },
     {
       "hora": "12",
-      "visitas": 372
+      "visitas": 433
     },
     {
       "hora": "13",
-      "visitas": 611
+      "visitas": 709
     },
     {
       "hora": "14",
-      "visitas": 819
+      "visitas": 933
     },
     {
       "hora": "15",
-      "visitas": 649
+      "visitas": 760
     },
     {
       "hora": "16",
-      "visitas": 437
+      "visitas": 521
     },
     {
       "hora": "17",
-      "visitas": 198
+      "visitas": 223
     },
     {
       "hora": "18",
-      "visitas": 55
+      "visitas": 61
     },
     {
       "hora": "19",
-      "visitas": 43
+      "visitas": 46
     },
     {
       "hora": "20",
-      "visitas": 17
+      "visitas": 19
     },
     {
       "hora": "21",
-      "visitas": 20
+      "visitas": 21
     },
     {
       "hora": "22",
-      "visitas": 9
+      "visitas": 12
     },
     {
       "hora": "23",
-      "visitas": 1186
+      "visitas": 1400
     }
   ],
   "ano": [
@@ -304,7 +304,7 @@
     },
     {
       "hora": "02",
-      "visitas": 2588
+      "visitas": 2589
     },
     {
       "hora": "03",
@@ -316,79 +316,79 @@
     },
     {
       "hora": "05",
-      "visitas": 23161
+      "visitas": 23162
     },
     {
       "hora": "06",
-      "visitas": 62160
+      "visitas": 62170
     },
     {
       "hora": "07",
-      "visitas": 250981
+      "visitas": 251126
     },
     {
       "hora": "08",
-      "visitas": 378424
+      "visitas": 378644
     },
     {
       "hora": "09",
-      "visitas": 366596
+      "visitas": 366766
     },
     {
       "hora": "10",
-      "visitas": 354747
+      "visitas": 354898
     },
     {
       "hora": "11",
-      "visitas": 269738
+      "visitas": 269846
     },
     {
       "hora": "12",
-      "visitas": 230459
+      "visitas": 230520
     },
     {
       "hora": "13",
-      "visitas": 308740
+      "visitas": 308838
     },
     {
       "hora": "14",
-      "visitas": 335425
+      "visitas": 335539
     },
     {
       "hora": "15",
-      "visitas": 311647
+      "visitas": 311758
     },
     {
       "hora": "16",
-      "visitas": 272603
+      "visitas": 272687
     },
     {
       "hora": "17",
-      "visitas": 180743
+      "visitas": 180768
     },
     {
       "hora": "18",
-      "visitas": 138588
+      "visitas": 138594
     },
     {
       "hora": "19",
-      "visitas": 125010
+      "visitas": 125013
     },
     {
       "hora": "20",
-      "visitas": 130782
+      "visitas": 130784
     },
     {
       "hora": "21",
-      "visitas": 94768
+      "visitas": 94769
     },
     {
       "hora": "22",
-      "visitas": 67352
+      "visitas": 67355
     },
     {
       "hora": "23",
-      "visitas": 53892
+      "visitas": 54106
     }
   ]
 }

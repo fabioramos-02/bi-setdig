@@ -2,11 +2,11 @@
   "dia": [
     {
       "dispositivo": "Desktop",
-      "visitas": 242
+      "visitas": 271
     },
     {
-      "dispositivo": "Smartphone",
-      "visitas": 1
+      "dispositivo": "Camera",
+      "visitas": 0
     },
     {
       "dispositivo": "Outros",
@@ -16,43 +16,43 @@
   "semana": [
     {
       "dispositivo": "Desktop",
-      "visitas": 1977
+      "visitas": 3490
     },
     {
       "dispositivo": "Smartphone",
-      "visitas": 15
-    },
-    {
-      "dispositivo": "Outros",
-      "visitas": 0
-    }
-  ],
-  "mes": [
-    {
-      "dispositivo": "Desktop",
-      "visitas": 8987
-    },
-    {
-      "dispositivo": "Smartphone",
-      "visitas": 97
+      "visitas": 28
     },
     {
       "dispositivo": "Outros",
       "visitas": 2
     }
   ],
-  "ano": [
+  "mes": [
     {
       "dispositivo": "Desktop",
-      "visitas": 2365368
+      "visitas": 10500
     },
     {
       "dispositivo": "Smartphone",
-      "visitas": 1521978
+      "visitas": 110
     },
     {
       "dispositivo": "Outros",
-      "visitas": 142135
+      "visitas": 4
+    }
+  ],
+  "ano": [
+    {
+      "dispositivo": "Desktop",
+      "visitas": 2366881
+    },
+    {
+      "dispositivo": "Smartphone",
+      "visitas": 1521991
+    },
+    {
+      "dispositivo": "Outros",
+      "visitas": 142137
     }
   ]
 }

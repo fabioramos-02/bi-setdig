@@ -1,10 +1,6 @@
 {
   "dia": [
     {
-      "termo": "servidor",
-      "buscas": 2
-    },
-    {
       "termo": "ipva",
       "buscas": 1
     }
@@ -12,22 +8,26 @@
   "semana": [
     {
       "termo": "ipva",
-      "buscas": 10
-    },
-    {
-      "termo": "servidor",
-      "buscas": 4
+      "buscas": 21
     },
     {
       "termo": "procon",
-      "buscas": 3
+      "buscas": 5
+    },
+    {
+      "termo": "servidor",
+      "buscas": 5
+    },
+    {
+      "termo": "inscrição estadual",
+      "buscas": 2
     },
     {
       "termo": "substituição tributária",
       "buscas": 2
     },
     {
-      "termo": "inscrição estadual",
+      "termo": "itcd",
       "buscas": 1
     },
     {
@@ -38,23 +38,23 @@
   "mes": [
     {
       "termo": "ipva",
-      "buscas": 67
+      "buscas": 78
     },
     {
       "termo": "servidor",
-      "buscas": 12
+      "buscas": 13
     },
     {
       "termo": "procon",
-      "buscas": 8
+      "buscas": 10
     },
     {
       "termo": "inscrição estadual",
-      "buscas": 7
+      "buscas": 8
     },
     {
       "termo": "itcd",
-      "buscas": 5
+      "buscas": 6
     },
     {
       "termo": "substituição tributária",
@@ -88,15 +88,15 @@
   "ano": [
     {
       "termo": "ipva",
-      "buscas": 35228
+      "buscas": 35239
     },
     {
       "termo": "inscrição estadual",
-      "buscas": 16105
+      "buscas": 16106
     },
     {
       "termo": "procon",
-      "buscas": 8069
+      "buscas": 8071
     },
     {
       "termo": "substituição tributária",
@@ -104,7 +104,7 @@
     },
     {
       "termo": "itcd",
-      "buscas": 2288
+      "buscas": 2289
     },
     {
       "termo": "cidadão",
@@ -116,7 +116,7 @@
     },
     {
       "termo": "servidor",
-      "buscas": 1382
+      "buscas": 1383
     },
     {
       "termo": "empresa",
