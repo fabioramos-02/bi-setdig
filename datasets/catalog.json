@@ -757,5 +757,60 @@
     "schema": "data-platform/schemas/inventario-sistemas-meta.schema.json",
     "rows": 1,
     "bytes": 1180
+  },
+  {
+    "dataset": "orgaos",
+    "source": "rede",
+    "owner": "SETDIG",
+    "updatedAt": "2026-12-09T16:57:52.368961+00:00",
+    "frequency": "manual",
+    "version": "v1",
+    "schema": "data-platform/schemas/rede-orgaos.schema.json",
+    "rows": 40,
+    "bytes": 7317
+  },
+  {
+    "dataset": "pontos-focais",
+    "source": "rede",
+    "owner": "SETDIG",
+    "updatedAt": "2026-12-09T16:57:52.372226+00:00",
+    "frequency": "manual",
+    "version": "v1",
+    "schema": "data-platform/schemas/rede-pontos-focais.schema.json",
+    "rows": 72,
+    "bytes": 13408
+  },
+  {
+    "dataset": "presencas",
+    "source": "rede",
+    "owner": "SETDIG",
+    "updatedAt": "2026-12-09T16:57:52.375352+00:00",
+    "frequency": "manual",
+    "version": "v1",
+    "schema": "data-platform/schemas/rede-presencas.schema.json",
+    "rows": 0,
+    "bytes": 2
+  },
+  {
+    "dataset": "ptd",
+    "source": "rede",
+    "owner": "SETDIG",
+    "updatedAt": "2026-12-09T16:57:52.377991+00:00",
+    "frequency": "manual",
+    "version": "v1",
+    "schema": "data-platform/schemas/rede-ptd.schema.json",
+    "rows": 0,
+    "bytes": 2
+  },
+  {
+    "dataset": "login-eds",
+    "source": "rede",
+    "owner": "SETDIG",
+    "updatedAt": "2026-12-09T16:57:52.380664+00:00",
+    "frequency": "manual",
+    "version": "v1",
+    "schema": "data-platform/schemas/rede-login-eds.schema.json",
+    "rows": 38,
+    "bytes": 5341
   }
 ]

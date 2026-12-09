@@ -1,0 +1,36 @@
+{
+  "geradoEm": "2026-12-09T16:35:27.702986+00:00",
+  "rotulos": {
+    "aguardando_aprovacao": "Aguardando aprovação",
+    "em_configuracao": "Em configuração",
+    "disponivel": "Disponível para integração",
+    "em_homologacao": "Em homologação",
+    "liberado_producao": "Liberado para produção"
+  },
+  "sistemas": [
+    {
+      "orgao": "setdig",
+      "orgaoNome": "Secretaria-Executiva de Transformação Digital",
+      "sistema": "mad",
+      "nome": "Monitor de Acessibilidade Digital",
+      "ambientes": {
+        "local": {
+          "status": "disponivel",
+          "desde": null
+        },
+        "des": {
+          "status": "nao_solicitado",
+          "desde": null
+        },
+        "hom": {
+          "status": "disponivel",
+          "desde": null
+        },
+        "prod": {
+          "status": "nao_solicitado",
+          "desde": null
+        }
+      }
+    }
+  ]
+}

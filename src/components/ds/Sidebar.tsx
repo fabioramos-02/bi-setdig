@@ -19,6 +19,7 @@ const DOMINIOS = [
   { nome: "Relatório X-VIA", rota: "/projeto-xvia" },
   { nome: "Inventário de Sistemas", rota: "/inventario-sistemas" },
   { nome: "ABEPTIC", rota: "/abeptic" },
+  { nome: "Rede", rota: "/rede" },
 ];
 
 /**

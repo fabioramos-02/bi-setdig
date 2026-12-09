@@ -25,6 +25,7 @@ governança da transformação digital estadual.
 - [Censo](/censo-digital) — indicadores de transformação digital por órgão.
 - [Inventário de Sistemas](/inventario-sistemas) — sistemas do Estado, órgãos responsáveis, uso compartilhado e criticidade.
 - [ABEPTIC](/abeptic) — resultado do IOSPD 2026 (ABEP) e plano de ações para o ciclo 2027.
+- [Rede](/rede) — Rede de Transformação Digital: pontos focais, presença nos encontros, inventário, censo, login e PTD por órgão.
 
 ## Metadados
 

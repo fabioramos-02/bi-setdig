@@ -1,0 +1,376 @@
+[
+  {
+    "sigla": "AEM",
+    "rotulo": "AEM",
+    "nome": "Agência Estadual de Metrologia",
+    "empresaPublica": false,
+    "grafias": [
+      "AEM"
+    ]
+  },
+  {
+    "sigla": "AGEHAB",
+    "rotulo": "AGEHAB",
+    "nome": "Agência de Habitação Popular",
+    "empresaPublica": false,
+    "grafias": [
+      "AGEHAB"
+    ]
+  },
+  {
+    "sigla": "AGEMS",
+    "rotulo": "AGEMS",
+    "nome": "Agência Estadual de Regulação de Serviços Públicos",
+    "empresaPublica": false,
+    "grafias": [
+      "AGEMS"
+    ]
+  },
+  {
+    "sigla": "AGEPEN",
+    "rotulo": "AGEPEN",
+    "nome": "Agência Estadual de Administração do Sistema Penitenciário",
+    "empresaPublica": false,
+    "grafias": [
+      "AGEPEN"
+    ]
+  },
+  {
+    "sigla": "AGEPREV",
+    "rotulo": "AGEPREV",
+    "nome": "Agência de Previdência Social",
+    "empresaPublica": false,
+    "grafias": [
+      "AGEPREV"
+    ]
+  },
+  {
+    "sigla": "AGESUL",
+    "rotulo": "AGESUL",
+    "nome": "Agência Estadual de Gestão de Empreendimentos",
+    "empresaPublica": false,
+    "grafias": [
+      "AGESUL"
+    ]
+  },
+  {
+    "sigla": "AGRAER",
+    "rotulo": "AGRAER",
+    "nome": "Agência de Desenvolvimento Agrário e Extensão Rural",
+    "empresaPublica": false,
+    "grafias": [
+      "AGRAER"
+    ]
+  },
+  {
+    "sigla": "CASACIVIL",
+    "rotulo": "Casa Civil",
+    "nome": "Secretaria de Estado da Casa Civil",
+    "empresaPublica": false,
+    "grafias": [
+      "CASACIVIL"
+    ]
+  },
+  {
+    "sigla": "CBMMS",
+    "rotulo": "CBMMS",
+    "nome": "Corpo de Bombeiros Militar",
+    "empresaPublica": false,
+    "grafias": [
+      "CBMMS",
+      "CBMMSSEJUSP"
+    ]
+  },
+  {
+    "sigla": "CGE",
+    "rotulo": "CGE",
+    "nome": "Controladoria-Geral do Estado",
+    "empresaPublica": false,
+    "grafias": [
+      "CGE",
+      "CGEMS"
+    ]
+  },
+  {
+    "sigla": "DETRAN",
+    "rotulo": "DETRAN",
+    "nome": "Departamento Estadual de Trânsito",
+    "empresaPublica": false,
+    "grafias": [
+      "DETRAN"
+    ]
+  },
+  {
+    "sigla": "ESCOLAGOV",
+    "rotulo": "ESCOLAGOV",
+    "nome": "Fundação Escola de Governo",
+    "empresaPublica": false,
+    "grafias": [
+      "ESCOLAGOV"
+    ]
+  },
+  {
+    "sigla": "FADEB",
+    "rotulo": "FADEB",
+    "nome": "Fundação de Apoio e Desenvolvimento à Educação Básica",
+    "empresaPublica": false,
+    "grafias": [
+      "FADEB"
+    ]
+  },
+  {
+    "sigla": "FCMS",
+    "rotulo": "FCMS",
+    "nome": "Fundação de Cultura",
+    "empresaPublica": false,
+    "grafias": [
+      "FCMS",
+      "FUNDACAODECULTURA"
+    ]
+  },
+  {
+    "sigla": "FERTEL",
+    "rotulo": "FERTEL",
+    "nome": "Fundação Estadual Jornalista Luiz Chagas de Rádio e Televisão",
+    "empresaPublica": false,
+    "grafias": [
+      "FERTEL",
+      "FERTELEDUCATIVAMS"
+    ]
+  },
+  {
+    "sigla": "FUNDECT",
+    "rotulo": "FUNDECT",
+    "nome": "Fundação de Apoio ao Desenvolvimento do Ensino, Ciência e Tecnologia",
+    "empresaPublica": false,
+    "grafias": [
+      "FUNDECT"
+    ]
+  },
+  {
+    "sigla": "FUNDESPORTE",
+    "rotulo": "FUNDESPORTE",
+    "nome": "Fundação de Desporto e Lazer",
+    "empresaPublica": false,
+    "grafias": [
+      "FUNDESPORT",
+      "FUNDESPORTE"
+    ]
+  },
+  {
+    "sigla": "FUNDTUR",
+    "rotulo": "FUNDTUR",
+    "nome": "Fundação de Turismo",
+    "empresaPublica": false,
+    "grafias": [
+      "FUNDTUR"
+    ]
+  },
+  {
+    "sigla": "FUNSAU",
+    "rotulo": "FUNSAU",
+    "nome": "Fundação Serviços de Saúde",
+    "empresaPublica": false,
+    "grafias": [
+      "FUNSAU"
+    ]
+  },
+  {
+    "sigla": "FUNTRAB",
+    "rotulo": "FUNTRAB",
+    "nome": "Fundação do Trabalho",
+    "empresaPublica": false,
+    "grafias": [
+      "FUNTRAB"
+    ]
+  },
+  {
+    "sigla": "IAGRO",
+    "rotulo": "IAGRO",
+    "nome": "Agência Estadual de Defesa Sanitária Animal e Vegetal",
+    "empresaPublica": false,
+    "grafias": [
+      "IAGRO"
+    ]
+  },
+  {
+    "sigla": "IMASUL",
+    "rotulo": "IMASUL",
+    "nome": "Instituto de Meio Ambiente",
+    "empresaPublica": false,
+    "grafias": [
+      "IMASUL"
+    ]
+  },
+  {
+    "sigla": "JUCEMS",
+    "rotulo": "JUCEMS",
+    "nome": "Junta Comercial do Estado",
+    "empresaPublica": false,
+    "grafias": [
+      "JUCEMS"
+    ]
+  },
+  {
+    "sigla": "MSGAS",
+    "rotulo": "MSGÁS",
+    "nome": "Companhia de Gás do Estado",
+    "empresaPublica": true,
+    "grafias": [
+      "MSGAS"
+    ]
+  },
+  {
+    "sigla": "PCMS",
+    "rotulo": "PCMS",
+    "nome": "Polícia Civil",
+    "empresaPublica": false,
+    "grafias": [
+      "PCMS"
+    ]
+  },
+  {
+    "sigla": "PGE",
+    "rotulo": "PGE",
+    "nome": "Procuradoria-Geral do Estado",
+    "empresaPublica": false,
+    "grafias": [
+      "PGE",
+      "PGEMS",
+      "PGEMSPROCURADORIA"
+    ]
+  },
+  {
+    "sigla": "PMMS",
+    "rotulo": "PMMS",
+    "nome": "Polícia Militar",
+    "empresaPublica": false,
+    "grafias": [
+      "PMMS"
+    ]
+  },
+  {
+    "sigla": "SAD",
+    "rotulo": "SAD",
+    "nome": "Secretaria de Estado de Administração",
+    "empresaPublica": false,
+    "grafias": [
+      "SAD"
+    ]
+  },
+  {
+    "sigla": "SANESUL",
+    "rotulo": "SANESUL",
+    "nome": "Empresa de Saneamento",
+    "empresaPublica": true,
+    "grafias": [
+      "SANESUL"
+    ]
+  },
+  {
+    "sigla": "SEAD",
+    "rotulo": "SEAD",
+    "nome": "Secretaria de Estado de Assistência Social e Direitos Humanos",
+    "empresaPublica": false,
+    "grafias": [
+      "SEAD"
+    ]
+  },
+  {
+    "sigla": "SEC",
+    "rotulo": "SEC",
+    "nome": "Secretaria de Estado da Cidadania",
+    "empresaPublica": false,
+    "grafias": [
+      "SEC"
+    ]
+  },
+  {
+    "sigla": "SED",
+    "rotulo": "SED",
+    "nome": "Secretaria de Estado de Educação",
+    "empresaPublica": false,
+    "grafias": [
+      "SED",
+      "SEDMS"
+    ]
+  },
+  {
+    "sigla": "SEFAZ",
+    "rotulo": "SEFAZ",
+    "nome": "Secretaria de Estado de Fazenda",
+    "empresaPublica": false,
+    "grafias": [
+      "SEFAZ",
+      "SEFAZMS"
+    ]
+  },
+  {
+    "sigla": "SEGOV",
+    "rotulo": "SEGOV",
+    "nome": "Secretaria de Estado de Governo e Gestão Estratégica",
+    "empresaPublica": false,
+    "grafias": [
+      "SEGOV",
+      "SEGOVMS",
+      "SETDIG"
+    ]
+  },
+  {
+    "sigla": "SEILOG",
+    "rotulo": "SEILOG",
+    "nome": "Secretaria de Estado de Infraestrutura e Logística",
+    "empresaPublica": false,
+    "grafias": [
+      "SEILOG",
+      "SEINFRA"
+    ]
+  },
+  {
+    "sigla": "SEJUSP",
+    "rotulo": "SEJUSP",
+    "nome": "Secretaria de Estado de Justiça e Segurança Pública",
+    "empresaPublica": false,
+    "grafias": [
+      "SEJUSP",
+      "SEJUSPCBMMS",
+      "SEJUSPCGP"
+    ]
+  },
+  {
+    "sigla": "SEMADESC",
+    "rotulo": "SEMADESC",
+    "nome": "Secretaria de Estado de Meio Ambiente, Desenvolvimento, Ciência, Tecnologia e Inovação",
+    "empresaPublica": false,
+    "grafias": [
+      "SEMADESC"
+    ]
+  },
+  {
+    "sigla": "SES",
+    "rotulo": "SES",
+    "nome": "Secretaria de Estado de Saúde",
+    "empresaPublica": false,
+    "grafias": [
+      "SES"
+    ]
+  },
+  {
+    "sigla": "SETESC",
+    "rotulo": "SETESC",
+    "nome": "Secretaria de Estado de Turismo, Esporte e Cultura",
+    "empresaPublica": false,
+    "grafias": [
+      "SETESC"
+    ]
+  },
+  {
+    "sigla": "UEMS",
+    "rotulo": "UEMS",
+    "nome": "Universidade Estadual",
+    "empresaPublica": false,
+    "grafias": [
+      "UEMS"
+    ]
+  }
+]

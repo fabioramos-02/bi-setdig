@@ -1,0 +1,230 @@
+[
+  {
+    "orgao": "CBMMS",
+    "orgaoSigla": "CBMMS",
+    "sistema": "SIGEP",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "DETRAN",
+    "orgaoSigla": "DETRAN",
+    "sistema": "Meu Detran",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "ESCOLAGOV",
+    "orgaoSigla": "ESCOLAGOV",
+    "sistema": "PSEG",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "FUNDESPORT",
+    "orgaoSigla": "FUNDESPORTE",
+    "sistema": "SISDETE",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "IAGRO",
+    "orgaoSigla": "IAGRO",
+    "sistema": "e-Saniagro",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "IMASUL",
+    "orgaoSigla": "IMASUL",
+    "sistema": "SISGEO",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "IMASUL",
+    "orgaoSigla": "IMASUL",
+    "sistema": "SIRIEMA",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "FUNTRAB",
+    "orgaoSigla": "FUNTRAB",
+    "sistema": "MS Qualifica",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "PGE",
+    "orgaoSigla": "PGE",
+    "sistema": "Sydle One",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "SAD",
+    "orgaoSigla": "SAD",
+    "sistema": "EDOC-Processos",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "SAD",
+    "orgaoSigla": "SAD",
+    "sistema": "SGVT",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "SAD",
+    "orgaoSigla": "SAD",
+    "sistema": "EMS",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "SEAD",
+    "orgaoSigla": "SEAD",
+    "sistema": "Rede SUAS",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "SECOM",
+    "orgaoSigla": null,
+    "sistema": "MSMidiaCad",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "SED",
+    "orgaoSigla": "SED",
+    "sistema": "Nexus",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "SED",
+    "orgaoSigla": "SED",
+    "sistema": "Papel Zero",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "SEFAZ",
+    "orgaoSigla": "SEFAZ",
+    "sistema": "App MS Digital",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "SEFAZ",
+    "orgaoSigla": "SEFAZ",
+    "sistema": "e-Fazenda",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "SEFAZ",
+    "orgaoSigla": "SEFAZ",
+    "sistema": "SIAFIC",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "SEFAZ",
+    "orgaoSigla": "SEFAZ",
+    "sistema": "SISPC",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "SEFAZ",
+    "orgaoSigla": "SEFAZ",
+    "sistema": "Transfere MS",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "SEGOV",
+    "orgaoSigla": "SEGOV",
+    "sistema": "Acessibilidade",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "SEGOV",
+    "orgaoSigla": "SEGOV",
+    "sistema": "EFE-Parcerias",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "SEGOV",
+    "orgaoSigla": "SEGOV",
+    "sistema": "Responde MS",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "SEGOV",
+    "orgaoSigla": "SEGOV",
+    "sistema": "SGC",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "SEGOV",
+    "orgaoSigla": "SEGOV",
+    "sistema": "WifeedSonda",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "SEGOV",
+    "orgaoSigla": "SEGOV",
+    "sistema": "Autoatendimento SETDIG",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "SEJUSP/CBMMS",
+    "orgaoSigla": "SEJUSP",
+    "sistema": "TARS",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "SEJUSP/CBMMS",
+    "orgaoSigla": "SEJUSP",
+    "sistema": "CRAF",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "SEJUSP/CBMMS",
+    "orgaoSigla": "SEJUSP",
+    "sistema": "Diárias SSP",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "SEJUSP/CBMMS",
+    "orgaoSigla": "SEJUSP",
+    "sistema": "Prevenir",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "SEJUSP/CBMMS",
+    "orgaoSigla": "SEJUSP",
+    "sistema": "Prontidão",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "SEJUSP/CBMMS",
+    "orgaoSigla": "SEJUSP",
+    "sistema": "SCI",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "SEJUSP/CBMMS",
+    "orgaoSigla": "SEJUSP",
+    "sistema": "Seleção",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "SEJUSP/CBMMS",
+    "orgaoSigla": "SEJUSP",
+    "sistema": "SIGEP",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "SEJUSP/CBMMS",
+    "orgaoSigla": "SEJUSP",
+    "sistema": "Frotas",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "SEJUSP/CBMMS",
+    "orgaoSigla": "SEJUSP",
+    "sistema": "SIGO",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  },
+  {
+    "orgao": "SES",
+    "orgaoSigla": "SES",
+    "sistema": "Rede Cidadão",
+    "fonte": "Controlador da EDS, manual de 07/2024"
+  }
+]

@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Select } from "@/components/dashboard/Select";
 import {
   FILTROS_VAZIOS,
@@ -14,11 +14,17 @@ import {
   type OperationalAction,
   type OperationalPlan,
 } from "@/lib/plano-iospd";
+import { usePedidoCarteira } from "./Navegacao";
 import { caixa, Chip, Contato, COR_RESULTADO, nomeFocal, textoSecundario } from "./comum";
 
 /** Aba 4: carteira de ações com filtros por resultado, ponto focal, frente e busca. */
 export function CarteiraTab({ plano }: { plano: OperationalPlan }) {
   const [f, setF] = useState<FiltrosPlano>(FILTROS_VAZIOS);
+  const pedido = usePedidoCarteira();
+  // Card da aba Resultado pediu um filtro: começa a carteira por ele.
+  useEffect(() => {
+    if (pedido.vez > 0) setF({ ...FILTROS_VAZIOS, resultado: pedido.resultado }); // eslint-disable-line react-hooks/set-state-in-effect
+  }, [pedido]);
   const muda = (k: keyof FiltrosPlano) => (v: string) => setF((atual) => ({ ...atual, [k]: v }));
   const focal = useMemo(() => new Map(plano.focalPoints.map((p) => [p.id, p])), [plano.focalPoints]);
   const acoes = useMemo(() => filtrarAcoes(plano.actions, f), [plano.actions, f]);

@@ -108,6 +108,14 @@ const DOMINIOS: Dominio[] = [
         cor: "var(--ds-color-primary-600)",
         tags: ["abep", "abeptic", "iospd", "ranking", "plano de ações", "2027", "governança"],
       },
+      {
+        nome: "Rede",
+        rota: "/rede",
+        icone: "hub",
+        descricao: "Rede de Transformação Digital: pontos focais, encontros, PTD e login",
+        cor: "var(--ds-color-primary-600)",
+        tags: ["rede", "pontos focais", "ptd", "encontros", "smartpass", "login", "governança"],
+      },
     ],
   },
 ];

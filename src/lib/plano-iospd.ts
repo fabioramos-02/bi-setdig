@@ -85,3 +85,29 @@ export function filtrarAcoes(acoes: OperationalAction[], f: FiltrosPlano): Opera
 export function acoesDaReuniao(acoes: OperationalAction[]): OperationalAction[] {
   return acoes.filter((a) => REUNIAO_18_11.test(a.source));
 }
+
+// --- Ranking dos Estados no IOSPD 2026 (datasets/plano-iospd/v1/ranking-ufs.json) ---
+export type SeloUf = "ouro" | "prata" | "bronze" | "sem-selo";
+export type UfRanking = { uf: string; nome: string; total: number; posicao: number; selo: SeloUf };
+export type RankingUfs = {
+  fonte: string;
+  mediaNacional: number;
+  medianaNacional: number;
+  naoParticiparam: string[];
+  ms2025: { selo: SeloUf; pontos: number };
+  ufs: UfRanking[];
+};
+
+export const ROTULO_SELO: Record<SeloUf, string> = { ouro: "Ouro", prata: "Prata", bronze: "Bronze", "sem-selo": "Sem selo" };
+const ACIMA: Record<SeloUf, SeloUf | null> = { "sem-selo": "bronze", bronze: "prata", prata: "ouro", ouro: null };
+
+/** Quantos pontos faltaram para o selo de cima: distância até a menor nota que levou aquele selo. */
+export function faltaParaSelo(r: RankingUfs, uf = "MS"): { selo: SeloUf; pontos: number; referencia: UfRanking } | null {
+  const atual = r.ufs.find((u) => u.uf === uf);
+  const alvo = atual ? ACIMA[atual.selo] : null;
+  if (!atual || !alvo) return null;
+  const doSelo = r.ufs.filter((u) => u.selo === alvo);
+  if (doSelo.length === 0) return null;
+  const referencia = doSelo.reduce((a, b) => (b.total < a.total ? b : a));
+  return { selo: alvo, pontos: Math.round((referencia.total - atual.total) * 100) / 100, referencia };
+}

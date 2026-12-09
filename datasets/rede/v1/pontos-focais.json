@@ -1,0 +1,578 @@
+[
+  {
+    "orgaoSigla": "AEM",
+    "papel": "titular",
+    "nome": "Leonardo de Freitas Lamblem",
+    "email": "leonardo@aem.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "AEM",
+    "papel": "suplente",
+    "nome": "Thiago dos Santos Escobar",
+    "email": "tescobar@aem.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "AGEHAB",
+    "papel": "titular",
+    "nome": "Gislene Freire de Almeida",
+    "email": "gfalmeida@agehab.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "AGEHAB",
+    "papel": "suplente",
+    "nome": "Naudilene Barbosa Ferreira Damasceno Macedo",
+    "email": "nmacedo@agehab.ms.gov.br",
+    "noGrupo": null,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "AGEMS",
+    "papel": "titular",
+    "nome": "Manoel Carlos de Souza",
+    "email": "msouza@agems.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "AGEMS",
+    "papel": "suplente",
+    "nome": "Otavio Coelho do Espirito Santo",
+    "email": "osanto@agems.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "AGEPEN",
+    "papel": "titular",
+    "nome": "Pedro Aloísio Viol Policial Penal",
+    "email": "paoliveira@agepen.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "AGEPEN",
+    "papel": "suplente",
+    "nome": "Anderson Pimentel de Oliveira",
+    "email": "poliveira@agepen.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "AGESUL",
+    "papel": "titular",
+    "nome": "Dionizio Augusto Silva Batista [Guto]",
+    "email": "dbatista@seilog.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "AGESUL",
+    "papel": "suplente",
+    "nome": "Aparecido Dionizio Batista",
+    "email": "dionizio@agesul.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "AGRAER",
+    "papel": "titular",
+    "nome": "Cynthia Roberti Lima",
+    "email": "gti@agraer.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "AGRAER",
+    "papel": "suplente",
+    "nome": "Leandro Tortosa Sequeira",
+    "email": "direx@agraer.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "CBMMS",
+    "papel": "titular",
+    "nome": "Flávio Pereira Guimarães",
+    "email": "flavio.guimaraes@cbm.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "CBMMS",
+    "papel": "suplente",
+    "nome": "Dilson Rosa Higa",
+    "email": "dilson.higa@cbm.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "CGE",
+    "papel": "titular",
+    "nome": "Leandro Silveira dos Santos",
+    "email": "lsilveira@cge.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "CGE",
+    "papel": "suplente",
+    "nome": "Kleber da Silva Rodrigues",
+    "email": "krodrigues@cge.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "DETRAN",
+    "papel": "titular",
+    "nome": "Robson Danilo Antunes Lui",
+    "email": "rlui@detran.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "DETRAN",
+    "papel": "suplente",
+    "nome": "Joelma dos Santos Aristimunha Bonifácio",
+    "email": "Jaristimunha@detran.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "ESCOLAGOV",
+    "papel": "titular",
+    "nome": "Carlos Romilson Cáceres Gonçalves",
+    "email": "cgoncalves@escolagov.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": false
+  },
+  {
+    "orgaoSigla": "ESCOLAGOV",
+    "papel": "suplente",
+    "nome": "Seiki Fernandes Miahira",
+    "email": "sfmiahira@escolagov.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": false
+  },
+  {
+    "orgaoSigla": "FADEB",
+    "papel": "titular",
+    "nome": "SARA SANTANA ARMOA DA SILVA",
+    "email": null,
+    "noGrupo": null,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "FADEB",
+    "papel": "suplente",
+    "nome": "RICARDO VINHA MELO",
+    "email": null,
+    "noGrupo": null,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "FCMS",
+    "papel": "titular",
+    "nome": "Agostinho Pereira Dos Santos",
+    "email": "apesantos@fcms.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "FCMS",
+    "papel": "suplente",
+    "nome": "Julio Augusto Miranda",
+    "email": "compras@fcms.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "FERTEL",
+    "papel": "titular",
+    "nome": "Josemir Constantino Bispo",
+    "email": "jbispo@fertel.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "FERTEL",
+    "papel": "suplente",
+    "nome": "Ronaldo Aparecido Ferreira",
+    "email": "rapferreira@fertel.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "FUNDECT",
+    "papel": "titular",
+    "nome": "Lidiane Garcia Pinto da silva",
+    "email": "lsilva@fundect.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "FUNDECT",
+    "papel": "suplente",
+    "nome": "João Guilherme Zornitta Días",
+    "email": "jdias@fundect.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "FUNDESPORTE",
+    "papel": "titular",
+    "nome": "Luis Manoel Moreira",
+    "email": "lmoreira@fundesporte.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "FUNDESPORTE",
+    "papel": "suplente",
+    "nome": "Felipe José Santos de Queiros",
+    "email": "fqueiroz@fundesporte.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "FUNSAU",
+    "papel": "titular",
+    "nome": "Alessandra Beatriz de Oliveira Pedroni",
+    "email": "abeoliveira@saude.ms.gov.br / gti@funsau.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "FUNSAU",
+    "papel": "suplente",
+    "nome": "Anderson Gomes da Cunha",
+    "email": "agcunha@funsau.ms.gov.br / gti@funsau.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "FUNTRAB",
+    "papel": "titular",
+    "nome": "Alex da Silva Valenzuela",
+    "email": "avalenzuela@funtrab.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "FUNTRAB",
+    "papel": "suplente",
+    "nome": "João Augusto de Castro Roque",
+    "email": "jcastro@funtrab.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "IAGRO",
+    "papel": "titular",
+    "nome": "Lissandra Daudt Baron",
+    "email": "lbaron@iagro.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "IAGRO",
+    "papel": "suplente",
+    "nome": "Marcus Vinicius Angelo",
+    "email": "mvangelo@iagro.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "IMASUL",
+    "papel": "suplente",
+    "nome": "Thiago Moser Pereira",
+    "email": "tmoser@imasul.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "IMASUL",
+    "papel": "titular",
+    "nome": "Ellington Miranda Ramos",
+    "email": "eramos@imasul.ms.gov.br",
+    "noGrupo": null,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "JUCEMS",
+    "papel": "titular",
+    "nome": "Valdevino De Oliveira Costa",
+    "email": "webmaster@jucems.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "JUCEMS",
+    "papel": "suplente",
+    "nome": "Karla Rodrigues Gois",
+    "email": "integraçãoeprojetos@jucems.ms.gov.br",
+    "noGrupo": false,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "MSGAS",
+    "papel": "titular",
+    "nome": "sociedade de economia mista",
+    "email": null,
+    "noGrupo": null,
+    "publicadoDO": false
+  },
+  {
+    "orgaoSigla": "MSGAS",
+    "papel": "suplente",
+    "nome": "Não é obrigatório",
+    "email": null,
+    "noGrupo": null,
+    "publicadoDO": false
+  },
+  {
+    "orgaoSigla": "PCMS",
+    "papel": "titular",
+    "nome": "Ariene Nazareth Murad de Souza",
+    "email": "ariene.anms@pc.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "PCMS",
+    "papel": "suplente",
+    "nome": "Raphaella Gonzaga Dias Trindade",
+    "email": "raphaella.rgdt@pc.ms.gov.br",
+    "noGrupo": false,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "PGE",
+    "papel": "suplente",
+    "nome": "Ricardo Antônio Sampaio da Costa",
+    "email": null,
+    "noGrupo": null,
+    "publicadoDO": null
+  },
+  {
+    "orgaoSigla": "PGE",
+    "papel": "titular",
+    "nome": "Kaoye Guazina Oshiro",
+    "email": "kgoshiro@pge.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "PMMS",
+    "papel": "suplente",
+    "nome": "Edson Furtado de Oliveira",
+    "email": null,
+    "noGrupo": false,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "PMMS",
+    "papel": "titular",
+    "nome": "Luana Mota da Costa",
+    "email": null,
+    "noGrupo": false,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "SAD",
+    "papel": "titular",
+    "nome": "Rodolpho Sousa Moraes Oliveira",
+    "email": "rodolpho.rsmo@pc.ms.gov.br",
+    "noGrupo": null,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "SAD",
+    "papel": "suplente",
+    "nome": "Marcos Antônio da Silva Moraes",
+    "email": "mmoraes@sad.ms.gov.br",
+    "noGrupo": null,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "SANESUL",
+    "papel": "titular",
+    "nome": "empresa pública",
+    "email": null,
+    "noGrupo": null,
+    "publicadoDO": false
+  },
+  {
+    "orgaoSigla": "SANESUL",
+    "papel": "suplente",
+    "nome": "Não é obrigatório",
+    "email": null,
+    "noGrupo": null,
+    "publicadoDO": false
+  },
+  {
+    "orgaoSigla": "SEAD",
+    "papel": "titular",
+    "nome": "Leomar Miazato",
+    "email": "não informado",
+    "noGrupo": null,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "SEAD",
+    "papel": "suplente",
+    "nome": "Rodrigo Arcuri",
+    "email": "não informado",
+    "noGrupo": null,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "SEC",
+    "papel": "titular",
+    "nome": "Pedro Barros De Melo",
+    "email": "não informado",
+    "noGrupo": null,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "SEC",
+    "papel": "suplente",
+    "nome": "Lucy Farias De Lima",
+    "email": "llima@sec.ms.gov.br",
+    "noGrupo": null,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "SED",
+    "papel": "titular",
+    "nome": "Paulo Cezar Rodrigues dos Santos",
+    "email": "não informado",
+    "noGrupo": null,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "SED",
+    "papel": "suplente",
+    "nome": "Manuel Dantes Nunes",
+    "email": "mdnunes@sed.ms.gov.br",
+    "noGrupo": null,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "SEFAZ",
+    "papel": "titular",
+    "nome": "Márcio Valério Verbisck",
+    "email": "mverbisck@fazenda.ms.gov.br",
+    "noGrupo": null,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "SEFAZ",
+    "papel": "suplente",
+    "nome": "Gerson Santos",
+    "email": "gsantos@fazenda.ms.gov.br",
+    "noGrupo": null,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "SEGOV",
+    "papel": "titular",
+    "nome": "Maria Eduarda Delgado Silva",
+    "email": "medelgado@segov.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "SEGOV",
+    "papel": "suplente",
+    "nome": "Ariane Crystiann Feitosa Sodré",
+    "email": "asodre@segov.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "SEILOG",
+    "papel": "titular",
+    "nome": "Dionizio Augusto Silva Batista [Guto]",
+    "email": "dbatista@seilog.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "SEILOG",
+    "papel": "suplente",
+    "nome": "Aparecido Dionizio Batista",
+    "email": "dionizio@agesul.ms.gov.br",
+    "noGrupo": true,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "SEJUSP",
+    "papel": "titular",
+    "nome": "Marco Antônio Balsanini",
+    "email": "marcobalsanini@hotmail.com",
+    "noGrupo": null,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "SEJUSP",
+    "papel": "suplente",
+    "nome": "Michel Weiler Neves",
+    "email": "mneves@sejusp.ms.gov.br",
+    "noGrupo": null,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "SEMADESC",
+    "papel": "titular",
+    "nome": "Daniel Melo De Matos",
+    "email": "dmatos@semadesc.ms.gov.br",
+    "noGrupo": null,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "SEMADESC",
+    "papel": "suplente",
+    "nome": "Ryan Padilha Ferro De Souza",
+    "email": "rpsouza@semadesc.ms.gov.br",
+    "noGrupo": null,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "SES",
+    "papel": "titular",
+    "nome": "Marcos Espindola de Freitas",
+    "email": "Marcos.freitas@saude.ms.gov.br",
+    "noGrupo": null,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "SES",
+    "papel": "suplente",
+    "nome": "Tiago Oliveira Vargas",
+    "email": "tvargas@saude.ms.gov.br",
+    "noGrupo": null,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "UEMS",
+    "papel": "titular",
+    "nome": "Vanessa Aparecida de Moraes Weber",
+    "email": "vanessaweber@uems.br",
+    "noGrupo": null,
+    "publicadoDO": true
+  },
+  {
+    "orgaoSigla": "UEMS",
+    "papel": "suplente",
+    "nome": "Fabio Augusto de Souza Seabra",
+    "email": null,
+    "noGrupo": null,
+    "publicadoDO": true
+  }
+]

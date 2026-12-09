@@ -1,0 +1,196 @@
+{
+  "fonte": "Resultado oficial do Índice ABEP 2026 (abep-tic.org.br/indice-abep-2026). Copiado do repo abep (data/nacional.json e data/selos.json) em 09/12/2026.",
+  "mediaNacional": 69.32,
+  "medianaNacional": 78.32,
+  "naoParticiparam": [
+    "PR"
+  ],
+  "ms2025": {
+    "selo": "prata",
+    "pontos": 87.33
+  },
+  "ufs": [
+    {
+      "uf": "PI",
+      "nome": "Piauí",
+      "total": 100.0,
+      "posicao": 1,
+      "selo": "ouro"
+    },
+    {
+      "uf": "GO",
+      "nome": "Goiás",
+      "total": 99.0,
+      "posicao": 2,
+      "selo": "ouro"
+    },
+    {
+      "uf": "RS",
+      "nome": "Rio Grande do Sul",
+      "total": 97.5,
+      "posicao": 3,
+      "selo": "ouro"
+    },
+    {
+      "uf": "PE",
+      "nome": "Pernambuco",
+      "total": 96.28,
+      "posicao": 4,
+      "selo": "ouro"
+    },
+    {
+      "uf": "MG",
+      "nome": "Minas Gerais",
+      "total": 95.42,
+      "posicao": 5,
+      "selo": "ouro"
+    },
+    {
+      "uf": "MT",
+      "nome": "Mato Grosso",
+      "total": 93.8,
+      "posicao": 6,
+      "selo": "ouro"
+    },
+    {
+      "uf": "RJ",
+      "nome": "Rio de Janeiro",
+      "total": 93.78,
+      "posicao": 7,
+      "selo": "ouro"
+    },
+    {
+      "uf": "TO",
+      "nome": "Tocantins",
+      "total": 93.47,
+      "posicao": 8,
+      "selo": "ouro"
+    },
+    {
+      "uf": "ES",
+      "nome": "Espírito Santo",
+      "total": 88.5,
+      "posicao": 9,
+      "selo": "prata"
+    },
+    {
+      "uf": "AC",
+      "nome": "Acre",
+      "total": 87.43,
+      "posicao": 10,
+      "selo": "prata"
+    },
+    {
+      "uf": "CE",
+      "nome": "Ceará",
+      "total": 83.59,
+      "posicao": 11,
+      "selo": "prata"
+    },
+    {
+      "uf": "SP",
+      "nome": "São Paulo",
+      "total": 82.48,
+      "posicao": 12,
+      "selo": "prata"
+    },
+    {
+      "uf": "RO",
+      "nome": "Rondônia",
+      "total": 79.63,
+      "posicao": 13,
+      "selo": "bronze"
+    },
+    {
+      "uf": "BA",
+      "nome": "Bahia",
+      "total": 77.01,
+      "posicao": 14,
+      "selo": "bronze"
+    },
+    {
+      "uf": "MS",
+      "nome": "Mato Grosso do Sul",
+      "total": 74.81,
+      "posicao": 15,
+      "selo": "bronze"
+    },
+    {
+      "uf": "AL",
+      "nome": "Alagoas",
+      "total": 67.84,
+      "posicao": 16,
+      "selo": "sem-selo"
+    },
+    {
+      "uf": "PB",
+      "nome": "Paraíba",
+      "total": 63.71,
+      "posicao": 17,
+      "selo": "sem-selo"
+    },
+    {
+      "uf": "DF",
+      "nome": "Distrito Federal",
+      "total": 50.74,
+      "posicao": 18,
+      "selo": "sem-selo"
+    },
+    {
+      "uf": "MA",
+      "nome": "Maranhão",
+      "total": 42.14,
+      "posicao": 19,
+      "selo": "sem-selo"
+    },
+    {
+      "uf": "SE",
+      "nome": "Sergipe",
+      "total": 41.16,
+      "posicao": 20,
+      "selo": "sem-selo"
+    },
+    {
+      "uf": "AP",
+      "nome": "Amapá",
+      "total": 39.91,
+      "posicao": 21,
+      "selo": "sem-selo"
+    },
+    {
+      "uf": "RN",
+      "nome": "Rio Grande do Norte",
+      "total": 38.36,
+      "posicao": 22,
+      "selo": "sem-selo"
+    },
+    {
+      "uf": "SC",
+      "nome": "Santa Catarina",
+      "total": 38.23,
+      "posicao": 23,
+      "selo": "sem-selo"
+    },
+    {
+      "uf": "AM",
+      "nome": "Amazonas",
+      "total": 31.81,
+      "posicao": 24,
+      "selo": "sem-selo"
+    },
+    {
+      "uf": "PA",
+      "nome": "Pará",
+      "total": 31.48,
+      "posicao": 25,
+      "selo": "sem-selo"
+    },
+    {
+      "uf": "RR",
+      "nome": "Roraima",
+      "total": 14.17,
+      "posicao": 26,
+      "selo": "sem-selo"
+    }
+  ]
+}

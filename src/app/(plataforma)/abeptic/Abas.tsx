@@ -1,5 +1,5 @@
 import { StoryCard } from "@/components/dashboard/StoryCard";
-import { MetricCard } from "@/components/dashboard/MetricCard";
+import { CardLink } from "./Navegacao";
 import { DashboardSection } from "@/components/dashboard/DashboardSection";
 import { acoesDaReuniao, numero, type OperationalPlan } from "@/lib/plano-iospd";
 import { caixa, Chip, Contato, COR_RESULTADO, nomeFocal, textoSecundario } from "./comum";
@@ -12,13 +12,14 @@ export function ResultadoTab({ plano }: { plano: OperationalPlan }) {
     <div className="flex flex-col gap-6">
       <StoryCard
         anchor={<>O ciclo de 2026 fechou com <strong>{numero(o.score)} pontos e Selo {o.seal}</strong>. O foco agora é executar as {plano.actions.length} ações que tratam os itens zerados, os parciais e as novas exigências de 2027.</>}
-        comoLer="O IOSPD é o Índice de Oferta de Serviços Públicos Digitais da ABEP. O resultado de 2026 é oficial e encerrado. O plano reúne só o que ainda precisa de providência: itens que não pontuaram, que pontuaram em parte e o que muda na matriz de 2027."
+        comoLerRecolhido
+          comoLer="O IOSPD é o Índice de Oferta de Serviços Públicos Digitais da ABEP. O resultado de 2026 é oficial e encerrado. O plano reúne só o que ainda precisa de providência: itens que não pontuaram, que pontuaram em parte e o que muda na matriz de 2027."
       />
       <div className="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
-        <MetricCard label="Resultado oficial 2026" value={numero(o.score)} sub={`de ${o.maximum} pontos`} cor="var(--ds-color-primary-600)" />
-        <MetricCard label="Posição e reconhecimento" value={`${o.rank}º`} sub={`entre ${o.participants} UFs · Selo ${o.seal}`} />
-        <MetricCard label="Lacunas de 2026" value={`${o.zero} + ${o.partial}`} sub="não pontuados + parciais" cor="var(--ds-color-danger)" />
-        <MetricCard label="Mudanças para 2027" value={`${p.new} novos`} sub={`${p.adjusted} ajustados ou unificados`} cor="var(--ds-color-warning)" />
+        <CardLink aba="ranking" destino="Comparar com os Estados" label="Resultado oficial 2026" value={numero(o.score)} sub={`de ${o.maximum} pontos`} cor="var(--ds-color-primary-600)" />
+        <CardLink aba="ranking" destino="Ver o ranking dos Estados" label="Posição e reconhecimento" value={`${o.rank}º`} sub={`entre ${o.participants} UFs · Selo ${o.seal}`} />
+        <CardLink aba="carteira" resultado="zerado" destino="Ver ações dos itens não pontuados" label="Lacunas de 2026" value={`${o.zero} + ${o.partial}`} sub="não pontuados + parciais" cor="var(--ds-color-danger)" />
+        <CardLink aba="carteira" resultado="sem_item" destino="Ver ações dos indicadores novos" label="Mudanças para 2027" value={`${p.new} novos`} sub={`${p.adjusted} ajustados ou unificados`} cor="var(--ds-color-warning)" />
       </div>
       <DashboardSection title="O que entra neste plano">
         <ul className="bi-body flex flex-col gap-2" style={{ color: "var(--ds-color-text-primary)" }}>

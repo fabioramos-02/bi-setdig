@@ -5,7 +5,8 @@ import type { EtapasCarta } from "./censo-n4";
 import type { DadosInventario, Indicacao, MetaInventario, OrgaoInventario, Pendencia, Sistema } from "./inventario-sistemas";
 import type { EtpUst, Financeiro, TfsContrato, TfsItem, TfsSprint, TfsStakeholder } from "./tfs";
 import type { WidgetPainel } from "./tfs-painel";
-import type { OperationalPlan } from "./plano-iospd";
+import type { OperationalPlan, RankingUfs } from "./plano-iospd";
+import type { DadosRede, LoginEds, OrgaoRede, PontoFocal, Presenca, Ptd, SmartPass } from "./rede";
 
 /**
  * Único ponto de leitura de datasets/ (ver docs/architecture/data-flow.md).
@@ -650,4 +651,24 @@ export function getTfsPainelTime(): WidgetPainel[] {
 // --- Plano de Ações IOSPD 2027 (antes no site plano-iospd-2027-ms) ---
 export function getPlanoIospd(): OperationalPlan | null {
   return readDataset<OperationalPlan>("plano-iospd", "v1", "operational-plan");
+}
+export function getRankingUfs(): RankingUfs | null {
+  return readDataset<RankingUfs>("plano-iospd", "v1", "ranking-ufs");
+}
+
+// --- Rede de Transformação Digital (data-platform/build_rede.py + smartpass exportar-bi) ---
+export function getRede(): DadosRede {
+  const inv = readDataset<{ sigla: string; enviouInventario: boolean }[]>("inventario-sistemas", "v1", "orgaos") ?? [];
+  const censo = readDataset<{ orgaoSigla: string; cartas: unknown[] }[]>("censo", "v2", "censo") ?? [];
+  return {
+    orgaos: readDataset<OrgaoRede[]>("rede", "v1", "orgaos") ?? [],
+    pontosFocais: readDataset<PontoFocal[]>("rede", "v1", "pontos-focais") ?? [],
+    presencas: readDataset<Presenca[]>("rede", "v1", "presencas") ?? [],
+    ptd: readDataset<Ptd[]>("rede", "v1", "ptd") ?? [],
+    smartpass: readDataset<SmartPass>("smartpass", "v1", "integracoes"),
+    loginEds: readDataset<LoginEds[]>("rede", "v1", "login-eds") ?? [],
+    inventario: inv.filter((o) => o.enviouInventario).map((o) => o.sigla),
+    censo: censo.filter((o) => o.cartas.length > 0).map((o) => o.orgaoSigla),
+    atualizadoEm: getDatasetUpdatedAt("rede", "pontos-focais"),
+  };
 }

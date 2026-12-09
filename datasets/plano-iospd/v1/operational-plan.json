@@ -52,7 +52,6 @@
       "unit": "SGD / SETDIG",
       "role": "Coordenação de Governo Digital",
       "email": "medelgado@segov.ms.gov.br",
-      "phone": "(67) 3318-3547",
       "status": "verificado"
     },
     {
@@ -61,7 +60,6 @@
       "unit": "UGSI / SETDIG",
       "role": "Gestão e Segurança da Informação",
       "email": "ugsi@segov.ms.gov.br",
-      "phone": "(67) 3318-3656",
       "status": "verificado"
     },
     {
@@ -70,7 +68,6 @@
       "unit": "CSIC / SETDIG",
       "role": "Sistemas, informação e integrações",
       "email": "schacha@fazenda.ms.gov.br",
-      "phone": "(67) 3318-3515",
       "status": "verificado"
     },
     {
@@ -79,7 +76,6 @@
       "unit": "DETRAN-MS",
       "role": "Ponto focal de trânsito",
       "email": "rlui@detran.ms.gov.br",
-      "phone": "(67) 99251-4884",
       "status": "verificado"
     },
     {
@@ -95,8 +91,7 @@
       "unit": "SED",
       "role": "Ponto focal da Rede TD (titular) · suplente: Manuel Dantes Nunes",
       "status": "verificado",
-      "email": "mdnunes@sed.ms.gov.br",
-      "phone": "(67) 9297-8276 (suplente)"
+      "email": "mdnunes@sed.ms.gov.br"
     },
     {
       "id": "ses",
@@ -112,8 +107,7 @@
       "unit": "SEJUSP",
       "role": "Ponto focal da Rede TD (titular), Coordenador de TI e Radiocomunicação · suplente: Michel Weiler Neves",
       "status": "verificado",
-      "email": "marcobalsanini@hotmail.com",
-      "phone": "(67) 9987-8958"
+      "email": "marcobalsanini@hotmail.com"
     },
     {
       "id": "funtrab",
@@ -121,8 +115,7 @@
       "unit": "Funtrab",
       "role": "Ponto focal da Rede TD (titular), Unidade de Informática · suplente: João Augusto de Castro Roque",
       "status": "verificado",
-      "email": "avalenzuela@funtrab.ms.gov.br",
-      "phone": "(67) 3320-1324"
+      "email": "avalenzuela@funtrab.ms.gov.br"
     },
     {
       "id": "semadesc",
@@ -130,8 +123,7 @@
       "unit": "SEMADESC / IMASUL",
       "role": "Ponto focal da Rede TD (titular) · suplente: Ryan Padilha Ferro De Souza · IMASUL: Ellington Miranda Ramos",
       "status": "verificado",
-      "email": "dmatos@semadesc.ms.gov.br",
-      "phone": "(67) 3318-5027"
+      "email": "dmatos@semadesc.ms.gov.br"
     }
   ],
   "actions": [

@@ -40,7 +40,6 @@ export function Contato({ f }: { f: FocalPoint }) {
           {f.email}
         </a>
       )}
-      {f.phone && <span className="block bi-body-small" style={textoSecundario}>{f.phone}</span>}
       {f.status === "a_confirmar" && <span className="block bi-caption" style={{ color: "var(--ds-color-warning)" }}>Contato a confirmar</span>}
     </>
   );

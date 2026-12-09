@@ -170,3 +170,17 @@ body {
     display: none !important;
   }
 }
+
+/* Card clicável (MetricCard dentro de botão): borda e sombra no hover/foco, seta anda. */
+.card-link > div { height: 100%; transition: border-color 150ms, box-shadow 150ms, transform 150ms; }
+.card-link:hover > div, .card-link:focus-visible > div {
+  border-color: var(--ds-color-primary-600);
+  box-shadow: 0 4px 14px rgb(0 0 0 / 0.08);
+  transform: translateY(-2px);
+}
+.card-link__seta { transition: transform 150ms; }
+.card-link:hover .card-link__seta { transform: translateX(3px); }
+@media (prefers-reduced-motion: reduce) {
+  .card-link > div, .card-link__seta { transition: none; }
+  .card-link:hover > div { transform: none; }
+}

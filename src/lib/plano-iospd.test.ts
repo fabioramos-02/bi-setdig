@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { acoesDaReuniao, FILTROS_VAZIOS, filtrarAcoes, passaFiltros, textoPontuacao, type OperationalAction } from "./plano-iospd.ts";
+import { acoesDaReuniao, faltaParaSelo, FILTROS_VAZIOS, filtrarAcoes, passaFiltros, textoPontuacao, type OperationalAction } from "./plano-iospd.ts";
 
 function acao(p: Partial<OperationalAction>): OperationalAction {
   return {
@@ -43,4 +43,19 @@ test("reunião de 18/11 sai da fonte", () => {
 test("pontuação de item novo", () => {
   assert.equal(textoPontuacao({ status: "sem_item" }), "não existia em 2026");
   assert.equal(textoPontuacao({ status: "parcial", points: 1, maximum: 2 }), "1,00 de 2,00");
+});
+
+test("faltaParaSelo mede até a menor nota do selo de cima", () => {
+  const r = {
+    fonte: "", mediaNacional: 0, medianaNacional: 0, naoParticiparam: [], ms2025: { selo: "prata" as const, pontos: 87.33 },
+    ufs: [
+      { uf: "SP", nome: "", total: 82.48, posicao: 1, selo: "prata" as const },
+      { uf: "CE", nome: "", total: 83.59, posicao: 2, selo: "prata" as const },
+      { uf: "MS", nome: "", total: 74.81, posicao: 3, selo: "bronze" as const },
+    ],
+  };
+  const f = faltaParaSelo(r);
+  assert.equal(f?.selo, "prata");
+  assert.equal(f?.pontos, 7.67);
+  assert.equal(f?.referencia.uf, "SP");
 });
