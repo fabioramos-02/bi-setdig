@@ -143,11 +143,11 @@ export function ProjetoXviaClient({
 
   return (
     <div className={`${styles.root} flex flex-col flex-1 min-w-0`} data-export={modoExport ?? undefined}>
-      <ContentTopBar title="Projeto X-VIA">
+      <ContentTopBar title="Relatório X-VIA">
         <ExportarProjeto secoes={abas.map((a) => ({ id: a.id, label: a.label }))} ativaId={abaAtiva} filtro={filtroRelatorio} onModo={setModoExport} />
       </ContentTopBar>
       <main className="flex-1 p-4 md:p-6 min-w-0">
-        <RelatorioCapa titulo="Projeto X-VIA" filtro={filtroRelatorio} />
+        <RelatorioCapa titulo="Relatório X-VIA" filtro={filtroRelatorio} />
         <div className={styles.conteudo}>
           <nav aria-label="Nível de leitura" className={`${styles.niveis} print:hidden`}>
             {niveis.map((n, index) => <button key={n.id} type="button" onClick={() => trocarNivel(n.id)} aria-label={n.label} aria-pressed={n.id === nivelAtual.id}>

@@ -1118,32 +1118,6 @@
     ]
   },
   {
-    "sistemaId": "sis-075",
-    "orgao": "CGE-MS",
-    "tipo": "outro",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário de Sistemas que Tratam Dados Pessoais COMPLETO 15 out 24.xlsx.pdf",
-        "linha": 2,
-        "nomeComoVeio": "Sistema Pesquisa MS"
-      }
-    ]
-  },
-  {
-    "sistemaId": "sis-075",
-    "orgao": "SEC",
-    "tipo": "outro",
-    "vezes": 1,
-    "origens": [
-      {
-        "arquivo": "Inventário de Sistemas - SEC.xlsx",
-        "linha": 15,
-        "nomeComoVeio": "PESQUISAMS"
-      }
-    ]
-  },
-  {
     "sistemaId": "sis-076",
     "orgao": "IAGRO",
     "tipo": "proprio",

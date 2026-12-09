@@ -385,61 +385,6 @@
     "bytes": 1777
   },
   {
-    "dataset": "sistemas",
-    "source": "inventario-sistemas",
-    "owner": "SETDIG",
-    "updatedAt": "2026-12-02T16:53:23.951308+00:00",
-    "frequency": "manual",
-    "version": "v1",
-    "schema": "data-platform/schemas/inventario-sistemas-sistemas.schema.json",
-    "rows": 196,
-    "bytes": 180607
-  },
-  {
-    "dataset": "orgaos",
-    "source": "inventario-sistemas",
-    "owner": "SETDIG",
-    "updatedAt": "2026-12-02T16:53:23.955449+00:00",
-    "frequency": "manual",
-    "version": "v1",
-    "schema": "data-platform/schemas/inventario-sistemas-orgaos.schema.json",
-    "rows": 35,
-    "bytes": 5359
-  },
-  {
-    "dataset": "indicacoes",
-    "source": "inventario-sistemas",
-    "owner": "SETDIG",
-    "updatedAt": "2026-12-02T16:53:23.957399+00:00",
-    "frequency": "manual",
-    "version": "v1",
-    "schema": "data-platform/schemas/inventario-sistemas-indicacoes.schema.json",
-    "rows": 457,
-    "bytes": 137889
-  },
-  {
-    "dataset": "pendencias",
-    "source": "inventario-sistemas",
-    "owner": "SETDIG",
-    "updatedAt": "2026-12-02T16:53:23.960477+00:00",
-    "frequency": "manual",
-    "version": "v1",
-    "schema": "data-platform/schemas/inventario-sistemas-pendencias.schema.json",
-    "rows": 6,
-    "bytes": 2290
-  },
-  {
-    "dataset": "meta",
-    "source": "inventario-sistemas",
-    "owner": "SETDIG",
-    "updatedAt": "2026-12-02T16:53:23.962250+00:00",
-    "frequency": "manual",
-    "version": "v1",
-    "schema": "data-platform/schemas/inventario-sistemas-meta.schema.json",
-    "rows": 1,
-    "bytes": 1180
-  },
-  {
     "dataset": "acessos-cartas-ate-2026-10-21",
     "source": "matomo",
     "owner": "SETDIG",
@@ -757,5 +702,60 @@
     "schema": "data-platform/schemas/censo-censo.schema.json",
     "rows": 34,
     "bytes": 569315
+  },
+  {
+    "dataset": "sistemas",
+    "source": "inventario-sistemas",
+    "owner": "SETDIG",
+    "updatedAt": "2026-12-09T15:09:01.843511+00:00",
+    "frequency": "manual",
+    "version": "v1",
+    "schema": "data-platform/schemas/inventario-sistemas-sistemas.schema.json",
+    "rows": 196,
+    "bytes": 182082
+  },
+  {
+    "dataset": "orgaos",
+    "source": "inventario-sistemas",
+    "owner": "SETDIG",
+    "updatedAt": "2026-12-09T15:09:01.847588+00:00",
+    "frequency": "manual",
+    "version": "v1",
+    "schema": "data-platform/schemas/inventario-sistemas-orgaos.schema.json",
+    "rows": 35,
+    "bytes": 5363
+  },
+  {
+    "dataset": "indicacoes",
+    "source": "inventario-sistemas",
+    "owner": "SETDIG",
+    "updatedAt": "2026-12-09T15:09:01.849591+00:00",
+    "frequency": "manual",
+    "version": "v1",
+    "schema": "data-platform/schemas/inventario-sistemas-indicacoes.schema.json",
+    "rows": 455,
+    "bytes": 137339
+  },
+  {
+    "dataset": "pendencias",
+    "source": "inventario-sistemas",
+    "owner": "SETDIG",
+    "updatedAt": "2026-12-09T15:09:01.852765+00:00",
+    "frequency": "manual",
+    "version": "v1",
+    "schema": "data-platform/schemas/inventario-sistemas-pendencias.schema.json",
+    "rows": 6,
+    "bytes": 2290
+  },
+  {
+    "dataset": "meta",
+    "source": "inventario-sistemas",
+    "owner": "SETDIG",
+    "updatedAt": "2026-12-09T15:09:01.854789+00:00",
+    "frequency": "manual",
+    "version": "v1",
+    "schema": "data-platform/schemas/inventario-sistemas-meta.schema.json",
+    "rows": 1,
+    "bytes": 1180
   }
 ]

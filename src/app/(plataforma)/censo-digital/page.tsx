@@ -10,7 +10,7 @@ import { VisaoGeralTab } from "./VisaoGeralTab";
 import { Nivel4Tab } from "./Nivel4Tab";
 
 export const metadata: Metadata = {
-  title: "Levantamento de Serviços Digitais | SETDIG",
+  title: "Censo | SETDIG",
 };
 
 export default function CensoDigitalPage() {
@@ -19,7 +19,7 @@ export default function CensoDigitalPage() {
   if (orgaos.length === 0) {
     return (
       <div className="flex flex-col flex-1">
-        <ContentTopBar title="Levantamento de Serviços Digitais" />
+        <ContentTopBar title="Censo" />
         <main className="flex-1 p-6">
           <EmptyCard message="Ainda não há órgãos avaliados aqui." />
         </main>
@@ -37,11 +37,11 @@ export default function CensoDigitalPage() {
 
   return (
     <div className="flex flex-col flex-1">
-      <ContentTopBar title="Levantamento de Serviços Digitais">
+      <ContentTopBar title="Censo">
         <ExportarRelatorioButton filtro="Retrato atual dos serviços digitais" />
       </ContentTopBar>
       <main className="flex-1 p-4 sm:p-6">
-        <RelatorioCapa titulo="Levantamento de Serviços Digitais" filtro="Retrato atual dos serviços digitais" />
+        <RelatorioCapa titulo="Censo" filtro="Retrato atual dos serviços digitais" />
         <Tabs items={abas} />
       </main>
     </div>

@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import type { StatusIntervalo } from "@/components/dashboard/AvisoSnapshotAproximado";
 import { ContentTopBar } from "@/components/ds/ContentTopBar";
 import { EmptyCard } from "@/components/ds/EmptyCard";
+import { AvisoVisitasIncompletas } from "@/components/dashboard/AvisoVisitasIncompletas";
 import { ExportarRelatorioButton } from "@/components/dashboard/ExportarRelatorioButton";
 import { RelatorioCapa } from "@/components/dashboard/RelatorioCapa";
 import { Tabs, type TabItem } from "@/components/dashboard/Tabs";
@@ -139,6 +140,7 @@ export function SiteDetailClient({ site }: { site: Site }) {
       </ContentTopBar>
       <main className="flex-1 p-4 sm:p-6 flex flex-col gap-6">
         <RelatorioCapa titulo={`Site — ${site.nome}`} filtro={rotuloPeriodoResolvido(estado) || "período atual"} />
+        <AvisoVisitasIncompletas alvo="a este site" className="" />
         <a
           href={site.url}
           target="_blank"

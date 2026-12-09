@@ -10,7 +10,7 @@ export function ExportarProjeto({ secoes, ativaId, filtro, onModo }: { secoes: S
   const imprimir = (modo: Exclude<ModoExportacao, null>) => {
     const titulo = document.title;
     flushSync(() => { setAberto(false); onModo(modo); });
-    document.title = `Projeto X-VIA — ${modo === "resumo" ? "Resumo executivo" : "Relatório mensal completo"}`;
+    document.title = `Relatório X-VIA — ${modo === "resumo" ? "Resumo executivo" : "Relatório mensal completo"}`;
     try { window.print(); } finally { document.title = titulo; onModo(null); }
   };
   return <>

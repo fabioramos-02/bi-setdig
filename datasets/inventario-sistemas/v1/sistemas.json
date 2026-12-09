@@ -582,19 +582,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "S",
+      "C2": "N",
+      "C3": "N",
+      "C4": "N",
+      "C5": "N",
+      "C6": "N",
+      "C7": "N",
+      "C8": "S"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 2,
+    "pct": 25,
+    "criticidade": {
+      "nivel": 2,
+      "rotulo": "Baixa"
+    },
     "orgaosQueUsam": [],
     "nOrgaosQueUsam": 0,
     "nIndicacoes": 0,
@@ -929,19 +932,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "S",
+      "C2": "N",
+      "C3": "S",
+      "C4": "N",
+      "C5": "N",
+      "C6": "S",
+      "C7": "S",
+      "C8": "N"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 4,
+    "pct": 50,
+    "criticidade": {
+      "nivel": 3,
+      "rotulo": "Média"
+    },
     "orgaosQueUsam": [],
     "nOrgaosQueUsam": 0,
     "nIndicacoes": 0,
@@ -1222,9 +1228,11 @@
     "pontos": null,
     "pct": null,
     "criticidade": null,
-    "orgaosQueUsam": [],
-    "nOrgaosQueUsam": 0,
-    "nIndicacoes": 0,
+    "orgaosQueUsam": [
+      "CBMMS/SEJUSP"
+    ],
+    "nOrgaosQueUsam": 1,
+    "nIndicacoes": 1,
     "arquivosOrigem": [
       "Inventário de Sistemas que Tratam Dados Pessoais (9).xlsx"
     ]
@@ -1260,9 +1268,11 @@
       "nivel": 2,
       "rotulo": "Baixa"
     },
-    "orgaosQueUsam": [],
-    "nOrgaosQueUsam": 0,
-    "nIndicacoes": 0,
+    "orgaosQueUsam": [
+      "CBMMS/SEJUSP"
+    ],
+    "nOrgaosQueUsam": 1,
+    "nIndicacoes": 1,
     "arquivosOrigem": [
       "Inventário de Sistemas que Tratam Dados Pessoais (9).xlsx"
     ]
@@ -1282,19 +1292,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "S",
+      "C2": "N",
+      "C3": "S",
+      "C4": "S",
+      "C5": "N",
+      "C6": "S",
+      "C7": "S",
+      "C8": "S"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 6,
+    "pct": 75,
+    "criticidade": {
+      "nivel": 4,
+      "rotulo": "Alta"
+    },
     "orgaosQueUsam": [],
     "nOrgaosQueUsam": 0,
     "nIndicacoes": 0,
@@ -1352,19 +1365,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "S",
+      "C2": "N",
+      "C3": "S",
+      "C4": "S",
+      "C5": "N",
+      "C6": "N",
+      "C7": "S",
+      "C8": "N"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 4,
+    "pct": 50,
+    "criticidade": {
+      "nivel": 3,
+      "rotulo": "Média"
+    },
     "orgaosQueUsam": [],
     "nOrgaosQueUsam": 0,
     "nIndicacoes": 0,
@@ -1442,9 +1458,11 @@
     "pontos": null,
     "pct": null,
     "criticidade": null,
-    "orgaosQueUsam": [],
-    "nOrgaosQueUsam": 0,
-    "nIndicacoes": 0,
+    "orgaosQueUsam": [
+      "SES"
+    ],
+    "nOrgaosQueUsam": 1,
+    "nIndicacoes": 1,
     "arquivosOrigem": [
       "Inventário_de_Sistemas_que_Tratam_Dados_Pessoais_Atualizado.xlsx"
     ]
@@ -1480,9 +1498,11 @@
       "nivel": 4,
       "rotulo": "Alta"
     },
-    "orgaosQueUsam": [],
-    "nOrgaosQueUsam": 0,
-    "nIndicacoes": 0,
+    "orgaosQueUsam": [
+      "SES"
+    ],
+    "nOrgaosQueUsam": 1,
+    "nIndicacoes": 1,
     "arquivosOrigem": [
       "Inventário_de_Sistemas_que_Tratam_Dados_Pessoais_Atualizado.xlsx"
     ]
@@ -1515,9 +1535,11 @@
     "pontos": null,
     "pct": null,
     "criticidade": null,
-    "orgaosQueUsam": [],
-    "nOrgaosQueUsam": 0,
-    "nIndicacoes": 0,
+    "orgaosQueUsam": [
+      "SES"
+    ],
+    "nOrgaosQueUsam": 1,
+    "nIndicacoes": 1,
     "arquivosOrigem": [
       "Inventário_de_Sistemas_que_Tratam_Dados_Pessoais_Atualizado.xlsx"
     ]
@@ -1550,9 +1572,11 @@
     "pontos": null,
     "pct": null,
     "criticidade": null,
-    "orgaosQueUsam": [],
-    "nOrgaosQueUsam": 0,
-    "nIndicacoes": 0,
+    "orgaosQueUsam": [
+      "SES"
+    ],
+    "nOrgaosQueUsam": 1,
+    "nIndicacoes": 1,
     "arquivosOrigem": [
       "Inventário_de_Sistemas_que_Tratam_Dados_Pessoais_Atualizado.xlsx"
     ]
@@ -1585,9 +1609,11 @@
     "pontos": null,
     "pct": null,
     "criticidade": null,
-    "orgaosQueUsam": [],
-    "nOrgaosQueUsam": 0,
-    "nIndicacoes": 0,
+    "orgaosQueUsam": [
+      "SES"
+    ],
+    "nOrgaosQueUsam": 1,
+    "nIndicacoes": 1,
     "arquivosOrigem": [
       "Inventário_de_Sistemas_que_Tratam_Dados_Pessoais_Atualizado.xlsx"
     ]
@@ -1620,9 +1646,11 @@
     "pontos": null,
     "pct": null,
     "criticidade": null,
-    "orgaosQueUsam": [],
-    "nOrgaosQueUsam": 0,
-    "nIndicacoes": 0,
+    "orgaosQueUsam": [
+      "SES"
+    ],
+    "nOrgaosQueUsam": 1,
+    "nIndicacoes": 1,
     "arquivosOrigem": [
       "Inventário_de_Sistemas_que_Tratam_Dados_Pessoais_Atualizado.xlsx"
     ]
@@ -1655,9 +1683,11 @@
     "pontos": null,
     "pct": null,
     "criticidade": null,
-    "orgaosQueUsam": [],
-    "nOrgaosQueUsam": 0,
-    "nIndicacoes": 0,
+    "orgaosQueUsam": [
+      "SES"
+    ],
+    "nOrgaosQueUsam": 1,
+    "nIndicacoes": 1,
     "arquivosOrigem": [
       "Inventário_de_Sistemas_que_Tratam_Dados_Pessoais_Atualizado.xlsx"
     ]
@@ -1690,9 +1720,11 @@
     "pontos": null,
     "pct": null,
     "criticidade": null,
-    "orgaosQueUsam": [],
-    "nOrgaosQueUsam": 0,
-    "nIndicacoes": 0,
+    "orgaosQueUsam": [
+      "SES"
+    ],
+    "nOrgaosQueUsam": 1,
+    "nIndicacoes": 1,
     "arquivosOrigem": [
       "Inventário_de_Sistemas_que_Tratam_Dados_Pessoais_Atualizado.xlsx"
     ]
@@ -1725,9 +1757,11 @@
     "pontos": null,
     "pct": null,
     "criticidade": null,
-    "orgaosQueUsam": [],
-    "nOrgaosQueUsam": 0,
-    "nIndicacoes": 0,
+    "orgaosQueUsam": [
+      "SES"
+    ],
+    "nOrgaosQueUsam": 1,
+    "nIndicacoes": 1,
     "arquivosOrigem": [
       "Inventário_de_Sistemas_que_Tratam_Dados_Pessoais_Atualizado.xlsx"
     ]
@@ -1957,19 +1991,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "S",
+      "C2": "N",
+      "C3": "N",
+      "C4": "S",
+      "C5": "N",
+      "C6": "N",
+      "C7": "S",
+      "C8": "S"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 4,
+    "pct": 50,
+    "criticidade": {
+      "nivel": 3,
+      "rotulo": "Média"
+    },
     "orgaosQueUsam": [],
     "nOrgaosQueUsam": 0,
     "nIndicacoes": 0,
@@ -2457,19 +2494,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "N",
+      "C2": "N",
+      "C3": "N",
+      "C4": "N",
+      "C5": "N",
+      "C6": "N",
+      "C7": "N",
+      "C8": "N"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 0,
+    "pct": 0,
+    "criticidade": {
+      "nivel": 1,
+      "rotulo": "Muito baixa"
+    },
     "orgaosQueUsam": [],
     "nOrgaosQueUsam": 0,
     "nIndicacoes": 0,
@@ -2639,19 +2679,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "S",
+      "C2": "N",
+      "C3": "S",
+      "C4": "S",
+      "C5": "S",
+      "C6": "N",
+      "C7": "S",
+      "C8": "S"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 6,
+    "pct": 75,
+    "criticidade": {
+      "nivel": 4,
+      "rotulo": "Alta"
+    },
     "orgaosQueUsam": [],
     "nOrgaosQueUsam": 0,
     "nIndicacoes": 0,
@@ -2709,19 +2752,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "S",
+      "C2": "N",
+      "C3": "S",
+      "C4": "S",
+      "C5": "S",
+      "C6": "N",
+      "C7": "S",
+      "C8": "S"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 6,
+    "pct": 75,
+    "criticidade": {
+      "nivel": 4,
+      "rotulo": "Alta"
+    },
     "orgaosQueUsam": [],
     "nOrgaosQueUsam": 0,
     "nIndicacoes": 0,
@@ -2919,19 +2965,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "S",
+      "C2": "N",
+      "C3": "N",
+      "C4": "S",
+      "C5": "N",
+      "C6": "N",
+      "C7": "N",
+      "C8": "S"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 3,
+    "pct": 38,
+    "criticidade": {
+      "nivel": 2,
+      "rotulo": "Baixa"
+    },
     "orgaosQueUsam": [],
     "nOrgaosQueUsam": 0,
     "nIndicacoes": 0,
@@ -2954,19 +3003,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "S",
+      "C2": "N",
+      "C3": "N",
+      "C4": "S",
+      "C5": "N",
+      "C6": "N",
+      "C7": "N",
+      "C8": "S"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 3,
+    "pct": 38,
+    "criticidade": {
+      "nivel": 2,
+      "rotulo": "Baixa"
+    },
     "orgaosQueUsam": [],
     "nOrgaosQueUsam": 0,
     "nIndicacoes": 0,
@@ -3059,19 +3111,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "S",
+      "C2": "N",
+      "C3": "S",
+      "C4": "S",
+      "C5": "N",
+      "C6": "N",
+      "C7": "S",
+      "C8": "S"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 5,
+    "pct": 62,
+    "criticidade": {
+      "nivel": 4,
+      "rotulo": "Alta"
+    },
     "orgaosQueUsam": [],
     "nOrgaosQueUsam": 0,
     "nIndicacoes": 0,
@@ -3094,19 +3149,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "S",
+      "C2": "N",
+      "C3": "S",
+      "C4": "S",
+      "C5": "N",
+      "C6": "N",
+      "C7": "N",
+      "C8": "N"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 3,
+    "pct": 38,
+    "criticidade": {
+      "nivel": 2,
+      "rotulo": "Baixa"
+    },
     "orgaosQueUsam": [],
     "nOrgaosQueUsam": 0,
     "nIndicacoes": 0,
@@ -3164,19 +3222,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "S",
+      "C2": "N",
+      "C3": "N",
+      "C4": "S",
+      "C5": "S",
+      "C6": "N",
+      "C7": "S",
+      "C8": "S"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 5,
+    "pct": 62,
+    "criticidade": {
+      "nivel": 4,
+      "rotulo": "Alta"
+    },
     "orgaosQueUsam": [],
     "nOrgaosQueUsam": 0,
     "nIndicacoes": 0,
@@ -3199,19 +3260,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "S",
+      "C2": "N",
+      "C3": "S",
+      "C4": "S",
+      "C5": "N",
+      "C6": "N",
+      "C7": "S",
+      "C8": "S"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 5,
+    "pct": 62,
+    "criticidade": {
+      "nivel": 4,
+      "rotulo": "Alta"
+    },
     "orgaosQueUsam": [],
     "nOrgaosQueUsam": 0,
     "nIndicacoes": 0,
@@ -3374,19 +3438,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "N",
+      "C2": "N",
+      "C3": "N",
+      "C4": "N",
+      "C5": "N",
+      "C6": "S",
+      "C7": "S",
+      "C8": "N"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 2,
+    "pct": 25,
+    "criticidade": {
+      "nivel": 2,
+      "rotulo": "Baixa"
+    },
     "orgaosQueUsam": [],
     "nOrgaosQueUsam": 0,
     "nIndicacoes": 0,
@@ -3502,9 +3569,11 @@
       "nivel": 3,
       "rotulo": "Média"
     },
-    "orgaosQueUsam": [],
-    "nOrgaosQueUsam": 0,
-    "nIndicacoes": 0,
+    "orgaosQueUsam": [
+      "SEAD"
+    ],
+    "nOrgaosQueUsam": 1,
+    "nIndicacoes": 1,
     "arquivosOrigem": [
       "GERAL Inventário de Sistemas SEAD.xlsx"
     ]
@@ -3772,7 +3841,7 @@
       "SETESC"
     ],
     "nOrgaosQueUsam": 13,
-    "nIndicacoes": 15,
+    "nIndicacoes": 20,
     "arquivosOrigem": [
       "Ageprev - Inventário de Sistemas que Tratam Dados Pessoais - Versão 04.10.24.xlsx",
       "Detran - Inventário de Sistemas que Tratam Dados Pessoais LGPD.xlsx",
@@ -3810,9 +3879,11 @@
     "pontos": null,
     "pct": null,
     "criticidade": null,
-    "orgaosQueUsam": [],
-    "nOrgaosQueUsam": 0,
-    "nIndicacoes": 0,
+    "orgaosQueUsam": [
+      "SES"
+    ],
+    "nOrgaosQueUsam": 1,
+    "nIndicacoes": 1,
     "arquivosOrigem": [
       "Inventário_de_Sistemas_que_Tratam_Dados_Pessoais_Atualizado.xlsx"
     ]
@@ -3950,7 +4021,7 @@
       "SETESC"
     ],
     "nOrgaosQueUsam": 15,
-    "nIndicacoes": 19,
+    "nIndicacoes": 21,
     "arquivosOrigem": [
       "Ageprev - Inventário de Sistemas que Tratam Dados Pessoais - Versão 04.10.24.xlsx",
       "GERAL Inventário de Sistemas SEAD.xlsx",
@@ -4181,10 +4252,11 @@
       "AGEMS",
       "AGESUL",
       "FUNDECT",
-      "IAGRO"
+      "IAGRO",
+      "SES"
     ],
-    "nOrgaosQueUsam": 5,
-    "nIndicacoes": 5,
+    "nOrgaosQueUsam": 6,
+    "nIndicacoes": 6,
     "arquivosOrigem": [
       "INVENTARIO SISTEMAS FUNDECT 01.07 (1).xlsx",
       "Inventário GERAL AGESUL.xlsx",
@@ -4327,7 +4399,7 @@
       "SETESC"
     ],
     "nOrgaosQueUsam": 14,
-    "nIndicacoes": 14,
+    "nIndicacoes": 15,
     "arquivosOrigem": [
       "Ageprev - Inventário de Sistemas que Tratam Dados Pessoais - Versão 04.10.24.xlsx",
       "GERAL Inventário de Sistemas SEAD.xlsx",
@@ -4662,10 +4734,11 @@
       "AGEPREV",
       "FUNDECT",
       "SEC",
+      "SES",
       "SETESC"
     ],
-    "nOrgaosQueUsam": 6,
-    "nIndicacoes": 6,
+    "nOrgaosQueUsam": 7,
+    "nIndicacoes": 7,
     "arquivosOrigem": [
       "Ageprev - Inventário de Sistemas que Tratam Dados Pessoais - Versão 04.10.24.xlsx",
       "INVENTARIO SISTEMAS FUNDECT 01.07 (1).xlsx",
@@ -4723,7 +4796,7 @@
       "SETESC"
     ],
     "nOrgaosQueUsam": 14,
-    "nIndicacoes": 15,
+    "nIndicacoes": 17,
     "arquivosOrigem": [
       "Ageprev - Inventário de Sistemas que Tratam Dados Pessoais - Versão 04.10.24.xlsx",
       "GERAL Inventário de Sistemas SEAD.xlsx",
@@ -4779,10 +4852,11 @@
       "JUCEMS",
       "SEAD",
       "SEC",
+      "SES",
       "SETESC"
     ],
-    "nOrgaosQueUsam": 14,
-    "nIndicacoes": 15,
+    "nOrgaosQueUsam": 15,
+    "nIndicacoes": 16,
     "arquivosOrigem": [
       "Ageprev - Inventário de Sistemas que Tratam Dados Pessoais - Versão 04.10.24.xlsx",
       "GERAL Inventário de Sistemas SEAD.xlsx",
@@ -4916,19 +4990,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "S",
+      "C2": "N",
+      "C3": "N",
+      "C4": "S",
+      "C5": "N",
+      "C6": "N",
+      "C7": "S",
+      "C8": "N"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 3,
+    "pct": 38,
+    "criticidade": {
+      "nivel": 2,
+      "rotulo": "Baixa"
+    },
     "orgaosQueUsam": [],
     "nOrgaosQueUsam": 0,
     "nIndicacoes": 0,
@@ -4951,19 +5028,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "S",
+      "C2": "N",
+      "C3": "S",
+      "C4": "S",
+      "C5": "N",
+      "C6": "N",
+      "C7": "N",
+      "C8": "S"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 4,
+    "pct": 50,
+    "criticidade": {
+      "nivel": 3,
+      "rotulo": "Média"
+    },
     "orgaosQueUsam": [],
     "nOrgaosQueUsam": 0,
     "nIndicacoes": 0,
@@ -5021,19 +5101,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "S",
+      "C2": "N",
+      "C3": "S",
+      "C4": "S",
+      "C5": "N",
+      "C6": "N",
+      "C7": "N",
+      "C8": "S"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 4,
+    "pct": 50,
+    "criticidade": {
+      "nivel": 3,
+      "rotulo": "Média"
+    },
     "orgaosQueUsam": [],
     "nOrgaosQueUsam": 0,
     "nIndicacoes": 0,
@@ -5056,19 +5139,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "S",
+      "C2": "N",
+      "C3": "S",
+      "C4": "S",
+      "C5": "N",
+      "C6": "N",
+      "C7": "N",
+      "C8": "S"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 4,
+    "pct": 50,
+    "criticidade": {
+      "nivel": 3,
+      "rotulo": "Média"
+    },
     "orgaosQueUsam": [],
     "nOrgaosQueUsam": 0,
     "nIndicacoes": 0,
@@ -5091,19 +5177,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "S",
+      "C2": "N",
+      "C3": "S",
+      "C4": "S",
+      "C5": "N",
+      "C6": "N",
+      "C7": "N",
+      "C8": "S"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 4,
+    "pct": 50,
+    "criticidade": {
+      "nivel": 3,
+      "rotulo": "Média"
+    },
     "orgaosQueUsam": [],
     "nOrgaosQueUsam": 0,
     "nIndicacoes": 0,
@@ -5126,19 +5215,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "S",
+      "C2": "N",
+      "C3": "S",
+      "C4": "S",
+      "C5": "N",
+      "C6": "N",
+      "C7": "N",
+      "C8": "S"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 4,
+    "pct": 50,
+    "criticidade": {
+      "nivel": 3,
+      "rotulo": "Média"
+    },
     "orgaosQueUsam": [],
     "nOrgaosQueUsam": 0,
     "nIndicacoes": 0,
@@ -5161,19 +5253,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "S",
+      "C2": "N",
+      "C3": "S",
+      "C4": "S",
+      "C5": "N",
+      "C6": "N",
+      "C7": "N",
+      "C8": "S"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 4,
+    "pct": 50,
+    "criticidade": {
+      "nivel": 3,
+      "rotulo": "Média"
+    },
     "orgaosQueUsam": [],
     "nOrgaosQueUsam": 0,
     "nIndicacoes": 0,
@@ -5341,19 +5436,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "S",
+      "C2": "S",
+      "C3": "N",
+      "C4": "S",
+      "C5": "S",
+      "C6": "N",
+      "C7": "S",
+      "C8": "S"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 6,
+    "pct": 75,
+    "criticidade": {
+      "nivel": 4,
+      "rotulo": "Alta"
+    },
     "orgaosQueUsam": [
       "SETESC"
     ],
@@ -5378,19 +5476,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "S",
+      "C2": "S",
+      "C3": "N",
+      "C4": "S",
+      "C5": "S",
+      "C6": "S",
+      "C7": "S",
+      "C8": "S"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 7,
+    "pct": 88,
+    "criticidade": {
+      "nivel": 5,
+      "rotulo": "Crítica"
+    },
     "orgaosQueUsam": [
       "PGE"
     ],
@@ -5518,13 +5619,14 @@
       "AGESUL",
       "FUNDTUR",
       "IAGRO",
+      "PGE",
       "SAD",
       "SEAD",
       "SEC",
       "SETESC"
     ],
-    "nOrgaosQueUsam": 7,
-    "nIndicacoes": 7,
+    "nOrgaosQueUsam": 8,
+    "nIndicacoes": 8,
     "arquivosOrigem": [
       "GERAL Inventário de Sistemas SEAD.xlsx",
       "Inventário GERAL AGESUL.xlsx",
@@ -5602,19 +5704,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "N",
+      "C2": "N",
+      "C3": "N",
+      "C4": "N",
+      "C5": "S",
+      "C6": "S",
+      "C7": "N",
+      "C8": "N"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 2,
+    "pct": 25,
+    "criticidade": {
+      "nivel": 2,
+      "rotulo": "Baixa"
+    },
     "orgaosQueUsam": [
       "AGEPREV"
     ],
@@ -5669,10 +5774,11 @@
       "SAD",
       "SEAD",
       "SEC",
+      "SES",
       "SETESC"
     ],
-    "nOrgaosQueUsam": 14,
-    "nIndicacoes": 15,
+    "nOrgaosQueUsam": 15,
+    "nIndicacoes": 16,
     "arquivosOrigem": [
       "Ageprev - Inventário de Sistemas que Tratam Dados Pessoais - Versão 04.10.24.xlsx",
       "GERAL Inventário de Sistemas SEAD.xlsx",
@@ -5787,19 +5893,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "N",
+      "C2": "N",
+      "C3": "N",
+      "C4": "S",
+      "C5": "N",
+      "C6": "N",
+      "C7": "N",
+      "C8": "N"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 1,
+    "pct": 12,
+    "criticidade": {
+      "nivel": 1,
+      "rotulo": "Muito baixa"
+    },
     "orgaosQueUsam": [
       "SEC"
     ],
@@ -5861,22 +5970,27 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "S",
+      "C2": "S",
+      "C3": "N",
+      "C4": "N",
+      "C5": "N",
+      "C6": "S",
+      "C7": "N",
+      "C8": "N"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
-    "orgaosQueUsam": [],
-    "nOrgaosQueUsam": 0,
-    "nIndicacoes": 0,
+    "criteriosRespondidos": 8,
+    "pontos": 3,
+    "pct": 38,
+    "criticidade": {
+      "nivel": 2,
+      "rotulo": "Baixa"
+    },
+    "orgaosQueUsam": [
+      "CBMMS/SEJUSP"
+    ],
+    "nOrgaosQueUsam": 1,
+    "nIndicacoes": 1,
     "arquivosOrigem": [
       "Inventário de Sistemas que Tratam Dados Pessoais (9).xlsx"
     ]
@@ -5896,22 +6010,27 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "S",
+      "C2": "S",
+      "C3": "N",
+      "C4": "S",
+      "C5": "S",
+      "C6": "S",
+      "C7": "S",
+      "C8": "S"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
-    "orgaosQueUsam": [],
-    "nOrgaosQueUsam": 0,
-    "nIndicacoes": 0,
+    "criteriosRespondidos": 8,
+    "pontos": 7,
+    "pct": 88,
+    "criticidade": {
+      "nivel": 5,
+      "rotulo": "Crítica"
+    },
+    "orgaosQueUsam": [
+      "CBMMS/SEJUSP"
+    ],
+    "nOrgaosQueUsam": 1,
+    "nIndicacoes": 1,
     "arquivosOrigem": [
       "Inventário de Sistemas que Tratam Dados Pessoais (9).xlsx"
     ]
@@ -6991,19 +7110,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "S",
+      "C2": "N",
+      "C3": "N",
+      "C4": "N",
+      "C5": "N",
+      "C6": "S",
+      "C7": "S",
+      "C8": "N"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 3,
+    "pct": 38,
+    "criticidade": {
+      "nivel": 2,
+      "rotulo": "Baixa"
+    },
     "orgaosQueUsam": [
       "AGEMS"
     ],
@@ -7028,19 +7150,22 @@
     "responsavelInformado": "SETDIG",
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "S",
+      "C2": "N",
+      "C3": "N",
+      "C4": "S",
+      "C5": "S",
+      "C6": "S",
+      "C7": "S",
+      "C8": "N"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 5,
+    "pct": 62,
+    "criticidade": {
+      "nivel": 4,
+      "rotulo": "Alta"
+    },
     "orgaosQueUsam": [
       "IAGRO",
       "IMASUL"
@@ -7152,19 +7277,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "N",
+      "C2": "N",
+      "C3": "N",
+      "C4": "N",
+      "C5": "N",
+      "C6": "N",
+      "C7": "S",
+      "C8": "N"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 1,
+    "pct": 12,
+    "criticidade": {
+      "nivel": 1,
+      "rotulo": "Muito baixa"
+    },
     "orgaosQueUsam": [
       "CGE-MS"
     ],
@@ -7253,7 +7381,7 @@
       "SETESC"
     ],
     "nOrgaosQueUsam": 8,
-    "nIndicacoes": 8,
+    "nIndicacoes": 9,
     "arquivosOrigem": [
       "Ageprev - Inventário de Sistemas que Tratam Dados Pessoais - Versão 04.10.24.xlsx",
       "GERAL Inventário de Sistemas SEAD.xlsx",
@@ -7279,19 +7407,22 @@
     "responsavelInformado": "SETDIG",
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "S",
+      "C2": "N",
+      "C3": "N",
+      "C4": "S",
+      "C5": "N",
+      "C6": "S",
+      "C7": "N",
+      "C8": "S"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 4,
+    "pct": 50,
+    "criticidade": {
+      "nivel": 3,
+      "rotulo": "Média"
+    },
     "orgaosQueUsam": [
       "AGEPREV",
       "IMASUL"
@@ -7318,19 +7449,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "N",
+      "C2": "N",
+      "C3": "N",
+      "C4": "N",
+      "C5": "N",
+      "C6": "N",
+      "C7": "N",
+      "C8": "S"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 1,
+    "pct": 12,
+    "criticidade": {
+      "nivel": 1,
+      "rotulo": "Muito baixa"
+    },
     "orgaosQueUsam": [
       "SAD"
     ],
@@ -7355,19 +7489,22 @@
     "responsavelInformado": null,
     "dataAvaliacao": null,
     "criterios": {
-      "C1": null,
-      "C2": null,
-      "C3": null,
-      "C4": null,
-      "C5": null,
-      "C6": null,
-      "C7": null,
-      "C8": null
+      "C1": "S",
+      "C2": "N",
+      "C3": "S",
+      "C4": "S",
+      "C5": "N",
+      "C6": "S",
+      "C7": "S",
+      "C8": "S"
     },
-    "criteriosRespondidos": 0,
-    "pontos": null,
-    "pct": null,
-    "criticidade": null,
+    "criteriosRespondidos": 8,
+    "pontos": 6,
+    "pct": 75,
+    "criticidade": {
+      "nivel": 4,
+      "rotulo": "Alta"
+    },
     "orgaosQueUsam": [
       "CGE-MS"
     ],

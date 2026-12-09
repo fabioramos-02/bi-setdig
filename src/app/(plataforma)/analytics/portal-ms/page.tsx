@@ -27,7 +27,7 @@ import {
 } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "Portal Único | SETDIG",
+  title: "Portal Único EDS | SETDIG",
 };
 
 export default function AnalyticsPortalMsPage() {
@@ -55,7 +55,7 @@ export default function AnalyticsPortalMsPage() {
   if (diarias.length === 0) {
     return (
       <div className="flex flex-col flex-1">
-        <ContentTopBar title="Portal Único" />
+        <ContentTopBar title="Portal Único EDS" />
         <main className="flex-1 p-6">
           <EmptyCard message="Ainda não há dados disponíveis aqui." />
         </main>

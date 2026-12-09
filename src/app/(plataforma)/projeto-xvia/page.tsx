@@ -16,7 +16,7 @@ import { diasDesde } from "@/lib/tfs-painel";
 import { ProjetoXviaClient } from "./ProjetoXviaClient";
 
 export const metadata: Metadata = {
-  title: "Projeto X-VIA | SETDIG",
+  title: "Relatório X-VIA | SETDIG",
   // Gestão interna do contrato (pendências, UST, valores): fora de buscadores,
   // do sitemap e do índice em markdown do proxy.
   robots: { index: false, follow: false },
@@ -29,7 +29,7 @@ export default function ProjetoXviaPage() {
   if (itens.length === 0 || !atualizadoEm) {
     return (
       <div className="flex flex-col flex-1">
-        <ContentTopBar title="Projeto X-VIA" />
+        <ContentTopBar title="Relatório X-VIA" />
         <main className="flex-1 p-6">
           <EmptyCard message="Ainda não há dados do TFS disponíveis aqui." />
         </main>
