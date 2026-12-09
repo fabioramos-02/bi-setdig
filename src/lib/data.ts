@@ -5,6 +5,7 @@ import type { EtapasCarta } from "./censo-n4";
 import type { DadosInventario, Indicacao, MetaInventario, OrgaoInventario, Pendencia, Sistema } from "./inventario-sistemas";
 import type { EtpUst, Financeiro, TfsContrato, TfsItem, TfsSprint, TfsStakeholder } from "./tfs";
 import type { WidgetPainel } from "./tfs-painel";
+import type { OperationalPlan } from "./plano-iospd";
 
 /**
  * Único ponto de leitura de datasets/ (ver docs/architecture/data-flow.md).
@@ -644,4 +645,9 @@ export function getTfsFinanceiro(): Financeiro | null {
  * cada um. Vazio = ainda não extraído. Leitura em lib/tfs-painel.ts. */
 export function getTfsPainelTime(): WidgetPainel[] {
   return readDataset<WidgetPainel[]>("tfs", "v1", "painel-time") ?? [];
+}
+
+// --- Plano de Ações IOSPD 2027 (antes no site plano-iospd-2027-ms) ---
+export function getPlanoIospd(): OperationalPlan | null {
+  return readDataset<OperationalPlan>("plano-iospd", "v1", "operational-plan");
 }

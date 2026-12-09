@@ -11,7 +11,7 @@ governança da transformação digital estadual.
 
 ### Canais Digitais
 
-- [Portal Único](/analytics/portal-ms) — acessos e uso do ms.gov.br.
+- [Portal Único EDS](/analytics/portal-ms) — acessos e uso do ms.gov.br.
 - [MS Digital](/analytics/ms-digital) — uso do aplicativo MS Digital.
 - [Sites](/sites) — visitas aos sites de secretarias, fundações e autarquias.
 
@@ -22,8 +22,9 @@ governança da transformação digital estadual.
 
 ### Governança Estratégica
 
-- [Levantamento de Serviços Digitais](/censo-digital) — indicadores de transformação digital por órgão.
+- [Censo](/censo-digital) — indicadores de transformação digital por órgão.
 - [Inventário de Sistemas](/inventario-sistemas) — sistemas do Estado, órgãos responsáveis, uso compartilhado e criticidade.
+- [ABEPTIC](/abeptic) — resultado do IOSPD 2026 (ABEP) e plano de ações para o ciclo 2027.
 
 ## Metadados
 

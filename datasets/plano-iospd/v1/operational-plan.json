@@ -1,0 +1,1374 @@
+{
+  "updatedAt": "2026-12-08",
+  "generatedAt": "2026-11-19T12:00:00-04:00",
+  "official2026": {
+    "score": 74.81,
+    "maximum": 100,
+    "rank": 15,
+    "participants": 26,
+    "seal": "Bronze",
+    "full": 22,
+    "partial": 15,
+    "zero": 7
+  },
+  "proposal2027": {
+    "indicators": 39,
+    "maintained": 14,
+    "adjusted": 23,
+    "excluded": 7,
+    "new": 9
+  },
+  "fronts": [
+    {
+      "id": "governanca",
+      "name": "Governança e normas",
+      "description": "Estruturas, estratégias, padrões e atos necessários para sustentar a transformação digital."
+    },
+    {
+      "id": "portal",
+      "name": "Portal e experiência do cidadão",
+      "description": "Busca, jornada, acessibilidade, participação, satisfação e adoção dos serviços digitais."
+    },
+    {
+      "id": "servicos",
+      "name": "Serviços digitais setoriais",
+      "description": "Oferta digital nas áreas de educação, saúde, trânsito, segurança, assistência, meio ambiente e economia."
+    },
+    {
+      "id": "inclusao",
+      "name": "Conectividade e inclusão",
+      "description": "Infraestrutura, acesso, competências e redução das brechas digitais da população."
+    },
+    {
+      "id": "inovacao",
+      "name": "Inovação, IA e nuvem",
+      "description": "Política de IA, compras para inovação, capacidades técnicas, nuvem e uso responsável."
+    }
+  ],
+  "focalPoints": [
+    {
+      "id": "duda",
+      "name": "Maria Eduarda Delgado Silva (Duda)",
+      "unit": "SGD / SETDIG",
+      "role": "Coordenação de Governo Digital",
+      "email": "medelgado@segov.ms.gov.br",
+      "phone": "(67) 3318-3547",
+      "status": "verificado"
+    },
+    {
+      "id": "galev",
+      "name": "Willian Galev",
+      "unit": "UGSI / SETDIG",
+      "role": "Gestão e Segurança da Informação",
+      "email": "ugsi@segov.ms.gov.br",
+      "phone": "(67) 3318-3656",
+      "status": "verificado"
+    },
+    {
+      "id": "sandro",
+      "name": "Sandro Freire Chacha",
+      "unit": "CSIC / SETDIG",
+      "role": "Sistemas, informação e integrações",
+      "email": "schacha@fazenda.ms.gov.br",
+      "phone": "(67) 3318-3515",
+      "status": "verificado"
+    },
+    {
+      "id": "lui",
+      "name": "Robson Danilo Antunes Lui",
+      "unit": "DETRAN-MS",
+      "role": "Ponto focal de trânsito",
+      "email": "rlui@detran.ms.gov.br",
+      "phone": "(67) 99251-4884",
+      "status": "verificado"
+    },
+    {
+      "id": "gustavo",
+      "name": "Gustavo Nantes Gualberto",
+      "unit": "STI / SETDIG",
+      "role": "Tecnologia da Informação",
+      "status": "verificado"
+    },
+    {
+      "id": "sed",
+      "name": "Paulo Cezar Rodrigues dos Santos",
+      "unit": "SED",
+      "role": "Ponto focal da Rede TD (titular) · suplente: Manuel Dantes Nunes",
+      "status": "verificado",
+      "email": "mdnunes@sed.ms.gov.br",
+      "phone": "(67) 9297-8276 (suplente)"
+    },
+    {
+      "id": "ses",
+      "name": "Marcos de Freitas",
+      "unit": "SES",
+      "role": "Ponto focal de Saúde",
+      "email": "marcos.freitas@saude.ms.gov.br",
+      "status": "verificado"
+    },
+    {
+      "id": "sejusp",
+      "name": "Marco Antônio Balsanini",
+      "unit": "SEJUSP",
+      "role": "Ponto focal da Rede TD (titular), Coordenador de TI e Radiocomunicação · suplente: Michel Weiler Neves",
+      "status": "verificado",
+      "email": "marcobalsanini@hotmail.com",
+      "phone": "(67) 9987-8958"
+    },
+    {
+      "id": "funtrab",
+      "name": "Alex da Silva Valenzuela",
+      "unit": "Funtrab",
+      "role": "Ponto focal da Rede TD (titular), Unidade de Informática · suplente: João Augusto de Castro Roque",
+      "status": "verificado",
+      "email": "avalenzuela@funtrab.ms.gov.br",
+      "phone": "(67) 3320-1324"
+    },
+    {
+      "id": "semadesc",
+      "name": "Daniel Melo De Matos",
+      "unit": "SEMADESC / IMASUL",
+      "role": "Ponto focal da Rede TD (titular) · suplente: Ryan Padilha Ferro De Souza · IMASUL: Ellington Miranda Ramos",
+      "status": "verificado",
+      "email": "dmatos@semadesc.ms.gov.br",
+      "phone": "(67) 3318-5027"
+    }
+  ],
+  "actions": [
+    {
+      "id": "A01",
+      "indicator2027": "1.4",
+      "previous2026": "1.4",
+      "title": "Instituir a governança estadual de dados",
+      "front": "governanca",
+      "origin": "zerado_2026",
+      "weight2027": 2.5,
+      "owner": "SETDIG",
+      "focalPointId": "duda",
+      "action": "Formalizar e colocar em funcionamento uma estrutura colegiada de governança de dados.",
+      "deliverable": "Ato de instituição, composição, competências, agenda e evidência de reunião do colegiado.",
+      "dependencies": [
+        "SEGOV",
+        "órgãos produtores de dados"
+      ],
+      "source": "Resultado final 2026",
+      "result2026": {
+        "status": "zerado",
+        "points": 0,
+        "maximum": 2.5
+      },
+      "evidence2027": {
+        "question": "Existe estrutura colegiada de governança de dados instituída formalmente?",
+        "qualifiers": [],
+        "change": "mantido"
+      }
+    },
+    {
+      "id": "A02",
+      "indicator2027": "1.6",
+      "previous2026": "1.6",
+      "title": "Implantar o framework estadual de interoperabilidade",
+      "front": "governanca",
+      "origin": "zerado_2026",
+      "weight2027": 2.5,
+      "owner": "SETDIG",
+      "focalPointId": "sandro",
+      "action": "Definir padrões de integração e comprovar uma plataforma ou barramento estadual de serviços.",
+      "deliverable": "Norma técnica, catálogo de APIs e demonstração de integrações em produção.",
+      "dependencies": [
+        "STI",
+        "órgãos integrados"
+      ],
+      "source": "Resultado final 2026",
+      "result2026": {
+        "status": "zerado",
+        "points": 0,
+        "maximum": 2.5
+      },
+      "evidence2027": {
+        "question": "O Estado adota framework ou conjunto formal de padrões, diretrizes e componentes tecnológicos de interoperabilidade?",
+        "qualifiers": [
+          "a) Adota padrões técnicos e normas para o compartilhamento de dados?",
+          "b) Possui uma plataforma de interoperabilidade ou barramento de serviços para integração entre órgãos?"
+        ],
+        "change": "mantido"
+      }
+    },
+    {
+      "id": "A03",
+      "indicator2027": "1.7",
+      "previous2026": "1.7",
+      "title": "Validar busca e consistência do Portal Único",
+      "front": "portal",
+      "origin": "parcial_2026",
+      "weight2027": 2.5,
+      "owner": "SGD / SETDIG",
+      "focalPointId": "duda",
+      "action": "Sortear três serviços, testar a localização pela busca e avaliar a jornada completa conforme o Design System.",
+      "deliverable": "Roteiro de teste, termos pesquisados, resultados, capturas e lista de correções.",
+      "dependencies": [
+        "equipe do portal",
+        "órgãos donos dos serviços"
+      ],
+      "source": "Reunião de 18/11/2026",
+      "result2026": {
+        "status": "parcial",
+        "points": 2.34,
+        "maximum": 2.5
+      },
+      "evidence2027": {
+        "question": "Possui um Portal Único ou um Portal Digital de Serviços disponível ao cidadão?",
+        "qualifiers": [
+          "a) Possui autenticação integrada ao GOV.BR?",
+          "b) Possui barra de busca eficaz para localizar serviços? (teste com busca de 3 serviços aleatórios)",
+          "c) É responsivo em dispositivos móveis ou possui App compatível?",
+          "d) Apresenta experiência de uso consistente na jornada dos serviços? (teste com busca de 3 serviços aleatórios)",
+          "e) Possui área para acompanhar o status dos serviços solicitados (por etapas)?",
+          "f) As informações sobre privacidade e tratamento de dados pessoais estão claramente disponíveis (conforme LGPD)?",
+          "g) O portal tem uma abordagem proativa para os serviços (ex. personalização de conteúdo ou serviços com base em momentos de vida)?",
+          "h) O cidadão pode gerenciar seu cadastro e perfil diretamente no portal?"
+        ],
+        "change": "mantido"
+      }
+    },
+    {
+      "id": "A04",
+      "indicator2027": "1.7",
+      "previous2026": "1.7",
+      "title": "Disponibilizar acompanhamento por CPF",
+      "front": "portal",
+      "origin": "regra_ajustada_2027",
+      "weight2027": 2.5,
+      "owner": "SGD / órgãos",
+      "focalPointId": "duda",
+      "action": "Levantar serviços em andamento que podem expor API de acompanhamento por CPF.",
+      "deliverable": "Inventário de APIs, serviços cobertos, etapas disponíveis, responsáveis e lacunas técnicas.",
+      "dependencies": [
+        "órgãos prestadores",
+        "CSIC",
+        "autenticação gov.br"
+      ],
+      "source": "Reunião de 18/11/2026",
+      "result2026": {
+        "status": "parcial",
+        "points": 2.34,
+        "maximum": 2.5
+      },
+      "evidence2027": {
+        "question": "Possui um Portal Único ou um Portal Digital de Serviços disponível ao cidadão?",
+        "qualifiers": [
+          "a) Possui autenticação integrada ao GOV.BR?",
+          "b) Possui barra de busca eficaz para localizar serviços? (teste com busca de 3 serviços aleatórios)",
+          "c) É responsivo em dispositivos móveis ou possui App compatível?",
+          "d) Apresenta experiência de uso consistente na jornada dos serviços? (teste com busca de 3 serviços aleatórios)",
+          "e) Possui área para acompanhar o status dos serviços solicitados (por etapas)?",
+          "f) As informações sobre privacidade e tratamento de dados pessoais estão claramente disponíveis (conforme LGPD)?",
+          "g) O portal tem uma abordagem proativa para os serviços (ex. personalização de conteúdo ou serviços com base em momentos de vida)?",
+          "h) O cidadão pode gerenciar seu cadastro e perfil diretamente no portal?"
+        ],
+        "change": "mantido"
+      }
+    },
+    {
+      "id": "A05",
+      "indicator2027": "1.7",
+      "previous2026": "1.7",
+      "title": "Preparar oferta proativa de serviços",
+      "front": "portal",
+      "origin": "regra_ajustada_2027",
+      "weight2027": 2.5,
+      "owner": "DETRAN / SGD",
+      "focalPointId": "lui",
+      "action": "Identificar serviços do DETRAN que podem ser oferecidos proativamente e seus eventos disparadores.",
+      "deliverable": "Lista de casos de uso, critérios de elegibilidade, dados necessários e proposta de piloto.",
+      "dependencies": [
+        "DETRAN",
+        "gov.br",
+        "bases estaduais"
+      ],
+      "source": "Reunião de 18/11/2026",
+      "result2026": {
+        "status": "parcial",
+        "points": 2.34,
+        "maximum": 2.5
+      },
+      "evidence2027": {
+        "question": "Possui um Portal Único ou um Portal Digital de Serviços disponível ao cidadão?",
+        "qualifiers": [
+          "a) Possui autenticação integrada ao GOV.BR?",
+          "b) Possui barra de busca eficaz para localizar serviços? (teste com busca de 3 serviços aleatórios)",
+          "c) É responsivo em dispositivos móveis ou possui App compatível?",
+          "d) Apresenta experiência de uso consistente na jornada dos serviços? (teste com busca de 3 serviços aleatórios)",
+          "e) Possui área para acompanhar o status dos serviços solicitados (por etapas)?",
+          "f) As informações sobre privacidade e tratamento de dados pessoais estão claramente disponíveis (conforme LGPD)?",
+          "g) O portal tem uma abordagem proativa para os serviços (ex. personalização de conteúdo ou serviços com base em momentos de vida)?",
+          "h) O cidadão pode gerenciar seu cadastro e perfil diretamente no portal?"
+        ],
+        "change": "mantido"
+      }
+    },
+    {
+      "id": "A06",
+      "indicator2027": "1.12",
+      "previous2026": "1.12",
+      "title": "Ampliar conectividade e acesso para baixa renda",
+      "front": "inclusao",
+      "origin": "parcial_2026",
+      "weight2027": 2.5,
+      "owner": "SETDIG",
+      "focalPointId": "gustavo",
+      "action": "Planejar evolução para fibra de 100 Mbps e consolidar programa de acesso à internet para população de baixa renda.",
+      "deliverable": "Diagnóstico de unidades, plano de expansão e documentação do programa de inclusão conectada.",
+      "dependencies": [
+        "orçamento",
+        "operadoras",
+        "órgãos com unidades"
+      ],
+      "source": "Resultado final 2026",
+      "result2026": {
+        "status": "parcial",
+        "points": 1.88,
+        "maximum": 2.5
+      },
+      "evidence2027": {
+        "question": "Com relação à conectividade, o Estado:",
+        "qualifiers": [
+          "a) Possui alguma política, programa, estrutura ou marco voltado para reduzir as lacunas de conectividade do Estado?",
+          "b) Possui banda larga fixa de fibra óptica de no mínimo 100 Mbps em suas unidades públicas?",
+          "c) Possui um programa de acesso à internet para população de baixa renda?",
+          "d) Percentual de escolas estaduais com \"conectividade adequada\" no Indicador das Escolas Conectadas (Inec), da Estratégia Nacional de Escolas Conectadas (Enec)."
+        ],
+        "change": "mantido"
+      }
+    },
+    {
+      "id": "A07",
+      "indicator2027": "1.1",
+      "previous2026": "1.1",
+      "title": "Comprovar a implementação da Estratégia de Governo Digital",
+      "front": "governanca",
+      "origin": "regra_ajustada_2027",
+      "weight2027": 2.5,
+      "owner": "SGD / SETDIG",
+      "focalPointId": "duda",
+      "action": "Demonstrar execução, monitoramento, governança e orçamento da Estratégia de Governo Digital vigente em 2027, comparando com evidências aceitas de outros estados.",
+      "deliverable": "Matriz comparativa, painel ou relatório de metas, atas de acompanhamento e previsão orçamentária com monitoramento da execução.",
+      "dependencies": [
+        "órgãos responsáveis pelas metas"
+      ],
+      "source": "Reunião de 18/11/2026",
+      "result2026": {
+        "status": "cheio",
+        "points": 2.5,
+        "maximum": 2.5
+      },
+      "evidence2027": {
+        "question": "Possui estratégia de Governo Digital vigente em 2027 com evidências de implementação?",
+        "qualifiers": [
+          "a) Define metas quantificáveis com evidência de ações para alcance dessas metas?",
+          "b) Possui mecanismos de monitoramento da estratégia e suas ações em efetivo funcionamento?",
+          "c) Inclui mecanismo de governança aplicável à estratégia, com evidências de reuniões de acompanhamento, prestação de contas ou revisões realizadas?",
+          "d) Inclui um período para revisão da estratégia?",
+          "e) Define responsabilidades para implementação da estratégia?",
+          "f) Prevê recursos orçamentários ou mecanismos de financiamento para a implementação da estratégia, com monitoramento da execução orçamentária?"
+        ],
+        "change": "ajustado"
+      }
+    },
+    {
+      "id": "A08",
+      "indicator2027": "1.3",
+      "previous2026": "1.3",
+      "title": "Comprovar natureza deliberativa do colegiado digital",
+      "front": "governanca",
+      "origin": "regra_ajustada_2027",
+      "weight2027": 2.5,
+      "owner": "SETDIG",
+      "focalPointId": "duda",
+      "action": "Revisar o ato do colegiado para confirmar poder deliberativo e decisões transversais.",
+      "deliverable": "Ato vigente, atas e decisões que comprovem a atuação deliberativa.",
+      "dependencies": [
+        "SEGOV",
+        "membros do colegiado"
+      ],
+      "source": "Proposta IOSPD 2027",
+      "result2026": {
+        "status": "cheio",
+        "points": 2.5,
+        "maximum": 2.5
+      },
+      "evidence2027": {
+        "question": "Existe um órgão/estrutura formal colegiado, de natureza deliberativa, responsável por direcionar transversalmente as políticas e iniciativas de Governo Digital?",
+        "qualifiers": [],
+        "change": "ajustado"
+      }
+    },
+    {
+      "id": "A09",
+      "indicator2027": "1.5",
+      "previous2026": "1.5",
+      "title": "Estruturar competências digitais dos servidores",
+      "front": "governanca",
+      "origin": "parcial_2026",
+      "weight2027": 2.5,
+      "owner": "SETDIG / SAD",
+      "focalPointId": "duda",
+      "action": "Definir marco de competências digitais e realizar diagnóstico periódico dos servidores.",
+      "deliverable": "Marco formal, instrumento de diagnóstico, resultado consolidado e plano de capacitação.",
+      "dependencies": [
+        "SAD",
+        "Escola de Governo"
+      ],
+      "source": "Resultado final 2026",
+      "result2026": {
+        "status": "parcial",
+        "points": 0.83,
+        "maximum": 2.5
+      },
+      "evidence2027": {
+        "question": "O Estado contribui com o desenvolvimento de competências digitais para os servidores públicos estaduais?",
+        "qualifiers": [
+          "Marque as formas como se aplica:",
+          "a) Possui um marco de competências digitais que os servidores devem ter?",
+          "b) Promove a realização periódica de diagnóstico das competências digitais do seu quadro de servidores?",
+          "c) Promove ações de capacitação nas competências digitais para o seu quadro de servidores?",
+          "d) Promove capacitação em segurança da informação e riscos cibernéticos para o seu quadro de servidores?",
+          "e) Promove capacitação de servidores em Inteligência Artificial (IA)?",
+          "f) Promove capacitação em ética de IA, riscos e uso responsável para os servidores envolvidos no desenvolvimento e na implantação de soluções de IA?"
+        ],
+        "change": "ajustado"
+      }
+    },
+    {
+      "id": "A10",
+      "indicator2027": "1.8",
+      "previous2026": "1.8",
+      "title": "Comprovar assinatura eletrônica em serviços externos",
+      "front": "governanca",
+      "origin": "regra_ajustada_2027",
+      "weight2027": 2.5,
+      "owner": "SETDIG / órgãos",
+      "focalPointId": "sandro",
+      "action": "Mapear serviços ao cidadão que utilizam assinatura eletrônica e documentar a jornada externa.",
+      "deliverable": "Relação de serviços, links e capturas do uso da assinatura no fluxo do cidadão.",
+      "dependencies": [
+        "órgãos com serviços assinados"
+      ],
+      "source": "Proposta IOSPD 2027",
+      "result2026": {
+        "status": "cheio",
+        "points": 2.5,
+        "maximum": 2.5
+      },
+      "evidence2027": {
+        "question": "Utiliza solução de assinatura eletrônica corporativa própria ou do GOV.BR que permita ao cidadão assinar eletronicamente em serviços voltados ao público externo?",
+        "qualifiers": [],
+        "change": "ajustado"
+      }
+    },
+    {
+      "id": "A11",
+      "indicator2027": "1.9",
+      "previous2026": "1.9",
+      "title": "Comprovar pagamentos em serviços estaduais",
+      "front": "servicos",
+      "origin": "regra_ajustada_2027",
+      "weight2027": 2.5,
+      "owner": "DETRAN / SEFAZ / JUCEMS",
+      "focalPointId": "lui",
+      "action": "Selecionar serviços de responsabilidade direta do Estado com PIX ou cartão e registrar o fluxo completo.",
+      "deliverable": "Links, vídeos ou capturas do pagamento integrado à solicitação do serviço.",
+      "dependencies": [
+        "SEFAZ",
+        "JUCEMS"
+      ],
+      "source": "Proposta IOSPD 2027",
+      "result2026": {
+        "status": "cheio",
+        "points": 2.5,
+        "maximum": 2.5
+      },
+      "evidence2027": {
+        "question": "Possui opções de pagamentos de serviços disponíveis aos cidadãos através de pix ou cartão de crédito?",
+        "qualifiers": [],
+        "change": "ajustado"
+      }
+    },
+    {
+      "id": "A12",
+      "indicator2027": "1.10",
+      "previous2026": "1.10",
+      "title": "Formalizar a governança de cibersegurança",
+      "front": "governanca",
+      "origin": "regra_ajustada_2027",
+      "weight2027": 2.5,
+      "owner": "UGSI / SETDIG",
+      "focalPointId": "galev",
+      "action": "Confrontar os novos critérios com o modelo estadual e identificar evidências ou atos faltantes.",
+      "deliverable": "Política ou plano, autoridade designada, competências, atas e mecanismos de acompanhamento.",
+      "dependencies": [
+        "STI",
+        "órgãos de segurança"
+      ],
+      "source": "Reunião de 18/11/2026",
+      "result2026": {
+        "status": "cheio",
+        "points": 2.5,
+        "maximum": 2.5
+      },
+      "evidence2027": {
+        "question": "O Estado possui um modelo formal de governança de cibersegurança?",
+        "qualifiers": [
+          "a) Possui política, estratégia ou plano estadual de cibersegurança aprovado.",
+          "b) Possui autoridade estadual de cibersegurança formalmente designada.",
+          "c) A autoridade possui competência de coordenação sobre múltiplos órgãos estaduais.",
+          "d) Adota formalmente marcos ou padrões reconhecidos de cibersegurança.",
+          "e) Possui papéis e responsabilidades documentados.",
+          "f) Realiza avaliações periódicas de conformidade.",
+          "g) Divulga ou reporta periodicamente o estado de conformidade aos tomadores de decisão."
+        ],
+        "change": "ajustado"
+      }
+    },
+    {
+      "id": "A13",
+      "indicator2027": "1.11",
+      "previous2026": "1.11",
+      "title": "Consolidar maturidade da resposta a incidentes",
+      "front": "governanca",
+      "origin": "regra_ajustada_2027",
+      "weight2027": 2.5,
+      "owner": "UGSI / SETDIG",
+      "focalPointId": "galev",
+      "action": "Organizar evidências separadas para procedimentos de resposta, registro dos incidentes e integração ao ecossistema nacional (ReGIC, CTIR Gov).",
+      "deliverable": "Procedimentos formais de resposta, registro estruturado dos incidentes e comprovante de integração à ReGIC ou ao CTIR Gov.",
+      "dependencies": [
+        "STI",
+        "equipes setoriais"
+      ],
+      "source": "Reunião de 18/11/2026",
+      "result2026": {
+        "status": "cheio",
+        "points": 2.5,
+        "maximum": 2.5
+      },
+      "evidence2027": {
+        "question": "O Estado possui uma equipe de resposta a incidentes (CERT) formalizada ou equivalente?",
+        "qualifiers": [
+          "a) Possui procedimentos documentados formais de resposta a incidentes.",
+          "b) Mantém registro estruturado dos incidentes atendidos.",
+          "c) Está integrada ao ecossistema nacional de resposta a incidentes (ex. registro formal na ReGIC, CTIR Gov)."
+        ],
+        "change": "ajustado"
+      }
+    },
+    {
+      "id": "A14",
+      "indicator2027": "2.2",
+      "previous2026": "2.8",
+      "title": "Digitalizar o certificado escolar e o canal com os pais",
+      "front": "servicos",
+      "origin": "zerado_2026",
+      "weight2027": 3,
+      "owner": "SED",
+      "focalPointId": "sed",
+      "action": "Eliminar a etapa presencial do certificado de conclusão e verificar se há canal oficial e autenticado de comunicados da escola aos pais ou responsáveis.",
+      "deliverable": "Certificado 100% digital em produção, evidência da jornada do estudante e situação do canal oficial de comunicados aos responsáveis.",
+      "dependencies": [
+        "sistema escolar",
+        "assinatura eletrônica"
+      ],
+      "source": "Resultado final 2026",
+      "result2026": {
+        "status": "zerado",
+        "points": 0,
+        "maximum": 2.5
+      },
+      "evidence2027": {
+        "question": "O Estado disponibiliza serviços públicos digitais na área de Educação?",
+        "qualifiers": [
+          "Pontuação definida por faixas, conforme a quantidade de serviços digitais disponibilizados:",
+          "a) Rematrícula online nas escolas estaduais.",
+          "b) Canal digital oficial e autenticado para envio de notificações e comunicados individualizados da escola aos pais ou responsáveis.",
+          "c) Solicitação e emissão online de certificado de conclusão do Ensino Médio."
+        ],
+        "change": "ajustado"
+      }
+    },
+    {
+      "id": "A15",
+      "indicator2027": "2.3",
+      "previous2026": "2.3 e 2.12",
+      "title": "Completar serviços digitais de saúde",
+      "front": "servicos",
+      "origin": "parcial_2026",
+      "weight2027": 3,
+      "owner": "SES",
+      "focalPointId": "ses",
+      "action": "Formalizar a teleconsulta e comprovar a solicitação online de medicamento do CEAF e o agendamento online de consultas e exames.",
+      "deliverable": "Normativa, telas, links e demonstração dos três serviços ao cidadão.",
+      "dependencies": [
+        "SES",
+        "fornecedores de saúde digital"
+      ],
+      "source": "Resultado final 2026",
+      "result2026": {
+        "status": "parcial",
+        "points": 4.06,
+        "maximum": 5
+      },
+      "evidence2027": {
+        "question": "O Estado disponibiliza serviços públicos digitais na área da Saúde?",
+        "qualifiers": [
+          "Pontuação definida por faixas, conforme a quantidade de serviços digitais disponibilizados:",
+          "a) Solicitação online de medicamentos do Componente Especializado da Assistência Farmacêutica (CEAF).",
+          "b) Serviços estruturados de telessaúde (teleconsulta, teleorientação ou telemonitoramento).",
+          "c) Agendamento online de consultas e exames na rede estadual."
+        ],
+        "change": "ajustado"
+      }
+    },
+    {
+      "id": "A16",
+      "indicator2027": "2.8",
+      "title": "Completar a oferta digital de trânsito",
+      "front": "servicos",
+      "origin": "regra_ajustada_2027",
+      "weight2027": 3,
+      "owner": "DETRAN",
+      "focalPointId": "lui",
+      "action": "Confirmar agendamento online da prova prática e revisar os demais qualificadores do bloco de trânsito.",
+      "deliverable": "Link do agendamento e matriz de evidências dos serviços digitais de trânsito.",
+      "dependencies": [
+        "DETRAN",
+        "portal estadual"
+      ],
+      "source": "Reunião de 18/11/2026",
+      "result2026": {
+        "status": "sem_item"
+      },
+      "evidence2027": {
+        "question": "O Estado disponibiliza serviços públicos digitais na área de Trânsito?",
+        "qualifiers": [
+          "Pontuação definida por faixas, conforme a quantidade de serviços digitais disponibilizados:",
+          "a) Apresentação de recurso e defesa online para infrações de trânsito em âmbito estadual.",
+          "b) Transferência digital de veículos.",
+          "c) Agendamento online de prova prática para emissão da Carteira de Motorista."
+        ],
+        "change": "ajustado"
+      }
+    },
+    {
+      "id": "A17",
+      "indicator2027": "2.4",
+      "title": "Mapear serviços digitais de segurança",
+      "front": "servicos",
+      "origin": "novo_2027",
+      "weight2027": 3,
+      "owner": "SEJUSP",
+      "focalPointId": "sejusp",
+      "action": "Verificar certidão de antecedentes, acionamento online do 190 com envio da localização e mensagem à central, e agendamento da CIN; documentar os fluxos disponíveis.",
+      "deliverable": "Inventário de serviços, links, responsáveis e evidências de jornada completa.",
+      "dependencies": [
+        "Polícia Civil",
+        "institutos da SEJUSP"
+      ],
+      "source": "Proposta IOSPD 2027",
+      "result2026": {
+        "status": "sem_item"
+      },
+      "evidence2027": {
+        "question": "O Estado disponibiliza serviços públicos digitais na área de Segurança?",
+        "qualifiers": [
+          "Pontuação definida por faixas, conforme a quantidade de serviços digitais disponibilizados:",
+          "a) Emissão online de Certidão de Antecedentes Criminais.",
+          "b) Acionamento online da Polícia Militar (190), por aplicativo ou portal oficial do Estado, com envio automático da localização do cidadão e possibilidade de envio de mensagem à central de atendimento.",
+          "c) Agendamento online para emissão de documentos de identificação (CIN/RG) pelo órgão estadual competente."
+        ],
+        "change": "novo indicador"
+      }
+    },
+    {
+      "id": "A18",
+      "indicator2027": "2.5",
+      "title": "Preparar serviços digitais de assistência social",
+      "front": "servicos",
+      "origin": "novo_2027",
+      "weight2027": 3,
+      "owner": "SEAD / SETDIG",
+      "focalPointId": "sandro",
+      "action": "Retomar a API do CadÚnico e mapear o cadastro e a consulta de programa ou benefício estadual e a emissão online da CIPTEA.",
+      "deliverable": "Resposta da integração, desenho técnico, inventário de serviços e evidências disponíveis.",
+      "dependencies": [
+        "MDS",
+        "SEAD",
+        "CSIC"
+      ],
+      "source": "Reunião de 18/11/2026",
+      "result2026": {
+        "status": "sem_item"
+      },
+      "evidence2027": {
+        "question": "O Estado disponibiliza serviços públicos digitais na área de Assistência Social?",
+        "qualifiers": [
+          "Pontuação definida por faixas, conforme a quantidade de serviços digitais disponibilizados:",
+          "a) Cadastro e consulta de informações para pelo menos um programa ou benefício socioassistencial estadual de atendimento direto ao cidadão.",
+          "b) Emissão online da Carteira de Identificação da Pessoa com Transtorno do Espectro Autista (CIPTEA).",
+          "c) O estado consome as APIs do Cadúnico disponibilizadas pelo governo federal para integrar os dados aos seus serviços?"
+        ],
+        "change": "novo indicador"
+      }
+    },
+    {
+      "id": "A19",
+      "indicator2027": "2.6",
+      "title": "Mapear serviços digitais de meio ambiente",
+      "front": "servicos",
+      "origin": "novo_2027",
+      "weight2027": 3,
+      "owner": "SEMADESC / IMASUL",
+      "focalPointId": "semadesc",
+      "action": "Validar licenciamento, denúncias ambientais e consumo das APIs do SICAR.",
+      "deliverable": "Matriz dos qualificadores, links dos serviços e evidências das integrações.",
+      "dependencies": [
+        "IMASUL",
+        "serviço federal SICAR"
+      ],
+      "source": "Proposta IOSPD 2027",
+      "result2026": {
+        "status": "sem_item"
+      },
+      "evidence2027": {
+        "question": "O Estado disponibiliza serviços públicos digitais na área de Meio Ambiente?",
+        "qualifiers": [
+          "Pontuação definida por faixas, conforme a quantidade de serviços digitais disponibilizados:",
+          "a) Licenciamento ambiental.",
+          "b) Registro de denúncia ambiental.",
+          "c) O estado consome as APIs do SICAR (Sistema Nacional de Cadastro Ambiental Rural) disponibilizadas pelo governo federal para integrar os dados aos seus serviços?"
+        ],
+        "change": "novo indicador"
+      }
+    },
+    {
+      "id": "A20",
+      "indicator2027": "2.7",
+      "title": "Mapear serviços digitais de desenvolvimento econômico",
+      "front": "servicos",
+      "origin": "novo_2027",
+      "weight2027": 3,
+      "owner": "SEMADESC / JUCEMS",
+      "focalPointId": "semadesc",
+      "action": "Levantar os serviços estaduais de fomento, empresas e desenvolvimento econômico exigidos em 2027.",
+      "deliverable": "Inventário de serviços, responsáveis, links e lacunas de digitalização.",
+      "dependencies": [
+        "JUCEMS",
+        "agências de fomento"
+      ],
+      "source": "Proposta IOSPD 2027",
+      "result2026": {
+        "status": "sem_item"
+      },
+      "evidence2027": {
+        "question": "O Estado disponibiliza serviços públicos digitais na área de Desenvolvimento Econômico?",
+        "qualifiers": [
+          "Pontuação definida por faixas, conforme a quantidade de serviços digitais disponibilizados:",
+          "a) Acesso online a linhas de crédito ou programas estaduais de fomento.",
+          "b) Inscrição em cursos de qualificação profissional.",
+          "c) Serviço digital de intermediação de mão-de-obra."
+        ],
+        "change": "novo indicador"
+      }
+    },
+    {
+      "id": "A21",
+      "indicator2027": "2.1",
+      "title": "Avaliar chatbot transversal com IA generativa",
+      "front": "servicos",
+      "origin": "novo_2027",
+      "weight2027": 3,
+      "owner": "SGD / STI",
+      "focalPointId": "duda",
+      "action": "Avaliar solução transversal com IA generativa e linguagem natural que esclareça dúvidas e execute serviços na própria interface.",
+      "deliverable": "Diagnóstico de aderência, arquitetura proposta e decisão sobre piloto ou contratação.",
+      "dependencies": [
+        "STI",
+        "órgãos com serviços prioritários"
+      ],
+      "source": "Proposta IOSPD 2027",
+      "result2026": {
+        "status": "sem_item"
+      },
+      "evidence2027": {
+        "question": "Disponibiliza solução de chatbot transversal que permita consultar informações e acessar serviços de diversas áreas?",
+        "qualifiers": [
+          "a) A solução utiliza IA generativa e processamento de linguagem natural para esclarecer dúvidas e responder perguntas de forma clara?",
+          "b) A solução oferece serviços transacionais dentro da sua própria interface?"
+        ],
+        "change": "novo indicador"
+      }
+    },
+    {
+      "id": "A22",
+      "indicator2027": "2.9",
+      "title": "Ampliar as APIs do Conecta gov.br em uso",
+      "front": "servicos",
+      "origin": "novo_2027",
+      "weight2027": 3,
+      "owner": "SGD / SETDIG",
+      "focalPointId": "duda",
+      "action": "Levantar as APIs do Conecta já consumidas pelo Estado, cobrar as solicitações pendentes e priorizar novas adesões ligadas a serviços.",
+      "deliverable": "Lista de APIs consumidas com o serviço que usa cada uma, histórico de solicitações, respostas do MGI e plano de novas adesões.",
+      "dependencies": [
+        "MGI / Conecta gov.br",
+        "órgãos estaduais"
+      ],
+      "source": "Comentário SETDIG/MS na proposta",
+      "result2026": {
+        "status": "sem_item"
+      },
+      "evidence2027": {
+        "question": "Qual a quantidade de APIs do Programa Conecta gov.br consumidas pelo Estado para integrar dados federais aos seus serviços públicos?",
+        "qualifiers": [
+          "Pontuação definida por faixas, conforme a quantidade de APIs consumidas."
+        ],
+        "change": "novo indicador"
+      }
+    },
+    {
+      "id": "A23",
+      "indicator2027": "2.10",
+      "previous2026": "2.11",
+      "title": "Aumentar e comprovar a cobertura da CIN",
+      "front": "servicos",
+      "origin": "parcial_2026",
+      "weight2027": 3,
+      "owner": "SEJUSP",
+      "focalPointId": "sejusp",
+      "action": "Acompanhar a emissão da CIN e padronizar a evidência do percentual de cobertura.",
+      "deliverable": "Série de cobertura, fonte oficial, memória de cálculo e evidência visual corrigida.",
+      "dependencies": [
+        "Instituto de Identificação",
+        "cartórios"
+      ],
+      "source": "Resultado final 2026",
+      "result2026": {
+        "status": "parcial",
+        "points": 1.5,
+        "maximum": 2.5
+      },
+      "evidence2027": {
+        "question": "Qual a porcentagem da população do estado com a Carteira de Identidade Nacional (CIN)?",
+        "qualifiers": [],
+        "change": "mantido"
+      }
+    },
+    {
+      "id": "A24",
+      "indicator2027": "3.1",
+      "previous2026": "3.1",
+      "title": "Completar a regulamentação do Portal Único",
+      "front": "governanca",
+      "origin": "parcial_2026",
+      "weight2027": 2,
+      "owner": "SETDIG",
+      "focalPointId": "duda",
+      "action": "Incluir prazos ou etapas de implementação, migração e padronização dos canais digitais.",
+      "deliverable": "Norma revisada ou ato complementar com cronograma e responsabilidades.",
+      "dependencies": [
+        "SEGOV",
+        "órgãos com portais próprios"
+      ],
+      "source": "Resultado final 2026",
+      "result2026": {
+        "status": "parcial",
+        "points": 1.46,
+        "maximum": 1.67
+      },
+      "evidence2027": {
+        "question": "O funcionamento do Portal Único/Portal de Serviços foi regulamentado pelo governo estadual/distrital?",
+        "qualifiers": [
+          "a) A norma institui formalmente o Portal?",
+          "b) A norma outorga a responsabilidade ao órgão central de TIC ou governo digital para autorizar a criação e gestão de outros canais digitais (portais/apps etc.)?",
+          "c) A norma estabelece estratégia para unificação, migração ou padronização/harmonização dos canais existentes?",
+          "d) A norma define prazos ou etapas de implementação?"
+        ],
+        "change": "mantido"
+      }
+    },
+    {
+      "id": "A25",
+      "indicator2027": "3.2",
+      "previous2026": "3.4",
+      "title": "Normatizar acessibilidade de serviços digitais",
+      "front": "governanca",
+      "origin": "parcial_2026",
+      "weight2027": 2,
+      "owner": "SETDIG",
+      "focalPointId": "duda",
+      "action": "Transformar os padrões técnicos existentes em obrigação transversal para sites e serviços estaduais.",
+      "deliverable": "Decreto, resolução ou portaria que torne obrigatórios os padrões de acessibilidade.",
+      "dependencies": [
+        "PGE",
+        "órgãos responsáveis por canais digitais"
+      ],
+      "source": "Resultado final 2026",
+      "result2026": {
+        "status": "parcial",
+        "points": 1.25,
+        "maximum": 1.67
+      },
+      "evidence2027": {
+        "question": "Existem atos normativos publicados e vigentes que abordam os seguintes tópicos?",
+        "qualifiers": [
+          "a) Acessibilidade de serviços digitais",
+          "b) Simplificação e/ou racionalização administrativa de serviços públicos digitais",
+          "c) Segurança da Informação",
+          "d) Privacidade em serviços digitais"
+        ],
+        "change": "mantido"
+      }
+    },
+    {
+      "id": "A26",
+      "indicator2027": "3.3",
+      "previous2026": "3.6",
+      "title": "Completar as diretrizes estaduais de gestão de dados",
+      "front": "governanca",
+      "origin": "parcial_2026",
+      "weight2027": 2,
+      "owner": "SETDIG",
+      "focalPointId": "duda",
+      "action": "Definir qualidade de dados, metodologia de inventários, anonimização, papéis de curadoria e classificação de dados quanto ao sigilo.",
+      "deliverable": "Norma técnica e modelos para inventário, qualidade, anonimização, curadoria e classificação por sigilo e sensibilidade.",
+      "dependencies": [
+        "colegiado de dados",
+        "encarregados LGPD"
+      ],
+      "source": "Resultado final 2026",
+      "result2026": {
+        "status": "parcial",
+        "points": 1.39,
+        "maximum": 1.67
+      },
+      "evidence2027": {
+        "question": "Quais padrões ou diretrizes de gestão de dados existem no nível estadual?",
+        "qualifiers": [
+          "a) Gestão de metadados",
+          "b) Avaliação da qualidade dos dados",
+          "c) Inventários de dados",
+          "d) Anonimização de dados pessoais",
+          "e) Dados abertos",
+          "f) Papéis formalmente definidos para curadoria de dados",
+          "g) Classificação de dados quanto ao sigilo e à sensibilidade"
+        ],
+        "change": "mantido"
+      }
+    },
+    {
+      "id": "A27",
+      "indicator2027": "3.5",
+      "title": "Formalizar a estratégia de hospedagem de dados e soluções",
+      "front": "inovacao",
+      "origin": "novo_2027",
+      "weight2027": 2,
+      "owner": "STI / SETDIG",
+      "focalPointId": "gustavo",
+      "action": "Fechar o diagnóstico dos cinco qualificadores: critérios técnicos, SLA, hospedagem por sensibilidade, decisões compartilhadas e gestão de custos e capacidade.",
+      "deliverable": "Norma ou modelo de hospedagem, documentos de contratação, regimento e plano para as lacunas de SLA (b), sensibilidade (c) e custos e capacidade (e).",
+      "dependencies": [
+        "contrato Prosa",
+        "PGE",
+        "área de infraestrutura"
+      ],
+      "source": "Reunião de 18/11/2026",
+      "result2026": {
+        "status": "sem_item"
+      },
+      "evidence2027": {
+        "question": "O Estado possui norma, diretriz ou modelo formal que regule o armazenamento e a hospedagem de dados e soluções digitais?",
+        "qualifiers": [
+          "a) Define critérios técnicos mínimos para os ambientes de hospedagem, próprios ou contratados (ex. certificações de segurança, redundância, localização geográfica dos dados)?",
+          "b) Estabelece exigências de nível de serviço (SLA) para disponibilidade e continuidade dos ambientes hospedados?",
+          "c) Define onde cada categoria de dado pode ser hospedada, de acordo com sua sensibilidade (ex. dados sigilosos restritos a ambientes com maior nível de controle)?",
+          "d) Prevê decisões compartilhadas para a aprovação da estratégia de hospedagem e para casos de excepcionalidade à norma?",
+          "e) Realiza gestão de custos e de capacidade, incluindo alertas de consumo de recursos computacionais?"
+        ],
+        "change": "novo indicador"
+      }
+    },
+    {
+      "id": "A28",
+      "indicator2027": "4.1",
+      "previous2026": "4.1",
+      "title": "Revisar linguagem simples das cartas de serviço",
+      "front": "portal",
+      "origin": "parcial_2026",
+      "weight2027": 2.86,
+      "owner": "SGD / órgãos",
+      "focalPointId": "duda",
+      "action": "Revisar as cartas dos serviços avaliados e ampliar a cobertura do padrão de linguagem simples.",
+      "deliverable": "Amostra revisada, checklist aplicado e evidências antes/depois.",
+      "dependencies": [
+        "órgãos donos das cartas"
+      ],
+      "source": "Resultado final 2026",
+      "result2026": {
+        "status": "parcial",
+        "points": 2,
+        "maximum": 2.5
+      },
+      "evidence2027": {
+        "question": "Os serviços públicos estão descritos com linguagem simples?",
+        "qualifiers": [],
+        "change": "mantido"
+      }
+    },
+    {
+      "id": "A29",
+      "indicator2027": "4.2",
+      "previous2026": "4.2",
+      "title": "Criar kit de participação e testes com usuários",
+      "front": "portal",
+      "origin": "zerado_2026",
+      "weight2027": 2.86,
+      "owner": "SGD / SETDIG",
+      "focalPointId": "duda",
+      "action": "Formalizar métodos de desenho participativo, usabilidade e compreensão com usuários reais.",
+      "deliverable": "Kit publicado com roteiros, termos, modelos, critérios e relatório de ao menos um teste real.",
+      "dependencies": [
+        "Design System MS",
+        "órgão piloto"
+      ],
+      "source": "Resultado final 2026",
+      "result2026": {
+        "status": "zerado",
+        "points": 0,
+        "maximum": 2.5
+      },
+      "evidence2027": {
+        "question": "O Estado possui um kit de ferramentas para formalizar o processo de participação dos cidadãos e empresas no desenho, teste ou melhoria dos serviços digitais, realizando testes de usabilidade e compreensão com usuários reais?",
+        "qualifiers": [],
+        "change": "mantido"
+      }
+    },
+    {
+      "id": "A30",
+      "indicator2027": "4.3",
+      "previous2026": "4.4",
+      "title": "Elevar a acessibilidade do portal",
+      "front": "portal",
+      "origin": "parcial_2026",
+      "weight2027": 2.86,
+      "owner": "SGD / SETDIG",
+      "focalPointId": "duda",
+      "action": "Executar auditoria EMAG/WCAG, corrigir barreiras e documentar testes com tecnologias assistivas.",
+      "deliverable": "Relatório de auditoria, backlog de correções e evidências de conformidade após os ajustes.",
+      "dependencies": [
+        "equipe do portal",
+        "fornecedor de acessibilidade"
+      ],
+      "source": "Resultado final 2026",
+      "result2026": {
+        "status": "parcial",
+        "points": 1.5,
+        "maximum": 2.5
+      },
+      "evidence2027": {
+        "question": "Qual o grau de adaptação do Portal Único ou de Serviços para garantir acessibilidade a pessoas com deficiência auditiva e visual, em conformidade com as legislações vigentes, Lei nº 13.146/2015 e com os padrões de acessibilidade (EMAG, W3C)?",
+        "qualifiers": [],
+        "change": "mantido"
+      }
+    },
+    {
+      "id": "A31",
+      "indicator2027": "4.4",
+      "previous2026": "4.6",
+      "title": "Estruturar a estratégia de alfabetização digital",
+      "front": "inclusao",
+      "origin": "parcial_2026",
+      "weight2027": 2.86,
+      "owner": "Funtrab / SETDIG",
+      "focalPointId": "funtrab",
+      "action": "Medir brechas digitais e alinhar programas, espaços e dispositivos às necessidades da população.",
+      "deliverable": "Diagnóstico de brechas, público-alvo, plano de formação, infraestrutura e indicadores de resultado.",
+      "dependencies": [
+        "Funtrab",
+        "municípios",
+        "programas sociais"
+      ],
+      "source": "Resultado final 2026",
+      "result2026": {
+        "status": "parcial",
+        "points": 1.25,
+        "maximum": 2.5
+      },
+      "evidence2027": {
+        "question": "O Estado possui uma estratégia de alfabetização digital e fechamento de brechas digitais?",
+        "qualifiers": [
+          "a) Mede as brechas de habilidades digitais da população?",
+          "b) Possui programas para o desenvolvimento de habilidades digitais para cidadãos alinhados com as brechas?",
+          "c) Existe infraestrutura dedicada (como laboratórios, estações digitais ou centros de treinamento)?",
+          "d) Possui algum programa para facilitar acesso a dispositivos digitais (como celulares e computadores)?"
+        ],
+        "change": "mantido"
+      }
+    },
+    {
+      "id": "A32",
+      "indicator2027": "4.5",
+      "previous2026": "4.3",
+      "title": "Comprovar continuidade entre canais",
+      "front": "portal",
+      "origin": "parcial_2026",
+      "weight2027": 2.86,
+      "owner": "DETRAN / SES / SGD",
+      "focalPointId": "lui",
+      "action": "Demonstrar que o cidadão inicia em um canal e conclui em outro sem perder informações, incluindo transição para atendente.",
+      "deliverable": "Vídeo da jornada, documentação técnica e evidência da Glória transferindo o atendimento.",
+      "dependencies": [
+        "DETRAN",
+        "SES",
+        "sistemas de atendimento"
+      ],
+      "source": "Resultado final 2026 e reunião de 18/11/2026",
+      "result2026": {
+        "status": "parcial",
+        "points": 1.88,
+        "maximum": 2.5
+      },
+      "evidence2027": {
+        "question": "Possui atendimento omnicanal em operação, com integração entre os diferentes canais de atendimento?",
+        "qualifiers": [
+          "a) O usuário pode iniciar o serviço em um canal e concluir em outro sem perda de informações?",
+          "b) Em caso de necessidade em um canal digital, o cidadão consegue pedir ajuda remota para um atendente humano?",
+          "c) O Estado disponibiliza atendimento presencial ao cidadão para apoiar o acesso aos serviços públicos digitais?"
+        ],
+        "change": "ajustado"
+      }
+    },
+    {
+      "id": "A33",
+      "indicator2027": "4.6",
+      "previous2026": "4.5",
+      "title": "Medir corretamente a adoção do portal",
+      "front": "portal",
+      "origin": "zerado_2026",
+      "weight2027": 2.86,
+      "owner": "SGD / SETDIG",
+      "focalPointId": "duda",
+      "action": "Contar os CPFs distintos com acesso logado ao portal no ano anterior, dividir pela população do estado e tratar a migração de plataforma.",
+      "deliverable": "Consulta auditável, memória de cálculo com a população de referência, regra de transição e série de acessos logados.",
+      "dependencies": [
+        "autenticação gov.br",
+        "plataforma anterior e atual"
+      ],
+      "source": "Resultado final 2026 e comentário SETDIG/MS",
+      "result2026": {
+        "status": "zerado",
+        "points": 0,
+        "maximum": 2.5
+      },
+      "evidence2027": {
+        "question": "Qual o Índice Relativo de Adoção do portal de serviços digitais pelos cidadãos, calculado com base na proporção entre o número de usuários únicos (CPFs distintos) que realizaram acesso logado ao portal no ano anterior e a população do estado?",
+        "qualifiers": [],
+        "change": "ajustado"
+      }
+    },
+    {
+      "id": "A34",
+      "indicator2027": "4.7",
+      "previous2026": "4.7",
+      "title": "Fechar o ciclo de satisfação e melhoria",
+      "front": "portal",
+      "origin": "parcial_2026",
+      "weight2027": 2.86,
+      "owner": "SGD / órgãos",
+      "focalPointId": "duda",
+      "action": "Publicar resultados agregados, medir facilidade de encontrar informação e comprovar melhorias derivadas das pesquisas.",
+      "deliverable": "Painel de satisfação, métricas, decisões tomadas e evidências das melhorias implementadas.",
+      "dependencies": [
+        "órgãos prestadores",
+        "equipe de dados"
+      ],
+      "source": "Resultado final 2026",
+      "result2026": {
+        "status": "parcial",
+        "points": 2.08,
+        "maximum": 2.5
+      },
+      "evidence2027": {
+        "question": "Avalia a satisfação dos usuários e implementa melhorias com base em pesquisa de qualidade dos serviços digitais?",
+        "qualifiers": [
+          "a) Possui metodologia e ferramenta de avaliação da satisfação dos usuários em relação aos serviços públicos digitais prestados?",
+          "b) Há evidência de melhorias implementadas a partir dos resultados da pesquisa ou painel de satisfação (ciclo de retroalimentação)?"
+        ],
+        "change": "ajustado"
+      }
+    },
+    {
+      "id": "A35",
+      "indicator2027": "5.1",
+      "previous2026": "5.1",
+      "title": "Instituir política estadual de inteligência artificial",
+      "front": "inovacao",
+      "origin": "zerado_2026",
+      "weight2027": 2,
+      "owner": "SETDIG",
+      "focalPointId": "duda",
+      "action": "Criar política transversal com metas, ações, governança, monitoramento e prazo de revisão.",
+      "deliverable": "Política ou estratégia estadual aprovada e plano de implementação monitorável.",
+      "dependencies": [
+        "STI",
+        "PGE",
+        "órgãos que usam IA"
+      ],
+      "source": "Resultado final 2026",
+      "result2026": {
+        "status": "zerado",
+        "points": 0,
+        "maximum": 1.67
+      },
+      "evidence2027": {
+        "question": "O Estado possui uma estratégia ou política estadual que oriente o uso de Inteligência Artificial (IA) no setor público?",
+        "qualifiers": [
+          "a) Define metas quantificáveis?",
+          "b) Identifica ações para alcançar as metas?",
+          "c) Especifica mecanismos para monitorar o progresso?",
+          "d) Inclui mecanismo de governança da própria estratégia?",
+          "e) Inclui um período para revisão da estratégia?",
+          "f) Define responsabilidades para implementação da estratégia?"
+        ],
+        "change": "mantido"
+      }
+    },
+    {
+      "id": "A36",
+      "indicator2027": "5.4",
+      "previous2026": "5.2",
+      "title": "Inventariar usos de IA em serviços e processos internos",
+      "front": "inovacao",
+      "origin": "parcial_2026",
+      "weight2027": 2,
+      "owner": "SETDIG / órgãos",
+      "focalPointId": "duda",
+      "action": "Reclassificar os casos estaduais de IA nos oito usos de 2027, incluindo gestão e processos internos, e completar evidências técnicas.",
+      "deliverable": "Inventário de soluções, finalidade, órgão, técnica utilizada e evidências de funcionamento.",
+      "dependencies": [
+        "DETRAN",
+        "SES",
+        "SED",
+        "JUCEMS"
+      ],
+      "source": "Resultado final 2026 e proposta IOSPD 2027",
+      "result2026": {
+        "status": "parcial",
+        "points": 1.39,
+        "maximum": 1.67
+      },
+      "evidence2027": {
+        "question": "O Estado utiliza soluções baseadas em Inteligência Artificial para apoiar a oferta, a gestão, a prestação ou a melhoria de serviços públicos e de processos internos?",
+        "qualifiers": [
+          "a) Automatização e aprimoramento de processos administrativos internos, incluindo o processamento de documentos e dados.",
+          "b) Atendimento e interação com os cidadãos, por exemplo, por meio de assistentes virtuais, interfaces conversacionais (chatbots) ou ferramentas de acessibilidade.",
+          "c) Personalização ou recomendação de serviços, informações ou benefícios públicos.",
+          "d) Análise, previsão e apoio à tomada de decisões.",
+          "e) Detecção de fraudes, anomalias, inadimplências ou riscos.",
+          "f) Apoio à concepção, avaliação ou implementação de políticas públicas.",
+          "g) Processamento ou geração de conteúdo, incluindo texto, imagens, áudio ou vídeo, quando não estiver incluído nas categorias anteriores.",
+          "h) Agentes de IA capazes de executar, de forma autônoma ou semiautônoma, tarefas ou fluxos de trabalho."
+        ],
+        "change": "ajustado"
+      }
+    },
+    {
+      "id": "A37",
+      "indicator2027": "5.5",
+      "previous2026": "5.3",
+      "title": "Realizar compra pública para inovação digital",
+      "front": "inovacao",
+      "origin": "zerado_2026",
+      "weight2027": 2,
+      "owner": "SETDIG",
+      "focalPointId": "duda",
+      "action": "Identificar um problema público e contratar solução digital pelos instrumentos de inovação; a edição 2027 avalia contratações feitas em 2026.",
+      "deliverable": "Processo administrativo, estudo técnico, instrumento de contratação e evidência de contratação realizada em 2026.",
+      "dependencies": [
+        "compras",
+        "PGE",
+        "órgão demandante"
+      ],
+      "source": "Resultado final 2026",
+      "result2026": {
+        "status": "zerado",
+        "points": 0,
+        "maximum": 1.67
+      },
+      "evidence2027": {
+        "question": "O Estado realizou compras públicas para inovação (CPIN) cujo objeto seja uma solução digital, no último ano (2026), conforme os instrumentos previstos na Lei nº 14.133/2021, Lei nº 10.973/2004 e no Marco Legal das Startups?",
+        "qualifiers": [],
+        "change": "ajustado"
+      }
+    },
+    {
+      "id": "A38",
+      "indicator2027": "5.2",
+      "title": "Criar capacidades facilitadoras para IA",
+      "front": "inovacao",
+      "origin": "novo_2027",
+      "weight2027": 2,
+      "owner": "STI / SGD",
+      "focalPointId": "gustavo",
+      "action": "Comprovar dados catalogados usados por solução de IA em produção e acesso a computação ou modelos compartilhados.",
+      "deliverable": "Catálogo com o conjunto de dados usado pela IA em produção e contrato, convênio ou infraestrutura de computação ou modelos compartilhados.",
+      "dependencies": [
+        "governança de dados",
+        "infraestrutura",
+        "UGSI"
+      ],
+      "source": "Proposta IOSPD 2027",
+      "result2026": {
+        "status": "sem_item"
+      },
+      "evidence2027": {
+        "question": "O Estado dispõe das capacidades facilitadoras para implementar IA nos serviços públicos de forma sustentável?",
+        "qualifiers": [
+          "a) Dados catalogados e disponíveis, utilizados por solução de IA em produção.",
+          "b) Acesso a capacidade de computação ou modelos compartilhados."
+        ],
+        "change": "novo indicador"
+      }
+    },
+    {
+      "id": "A39",
+      "indicator2027": "5.3",
+      "title": "Instituir uso ético e responsável de IA",
+      "front": "inovacao",
+      "origin": "novo_2027",
+      "weight2027": 2,
+      "owner": "SETDIG",
+      "focalPointId": "duda",
+      "action": "Definir inventário público, avaliação de riscos prévia, avaliação posterior, medidas de mitigação e revisão humana das decisões de IA.",
+      "deliverable": "Diretriz de IA responsável, modelos de avaliação e registro piloto aplicado a uma solução real.",
+      "dependencies": [
+        "UGSI",
+        "PGE",
+        "órgãos que usam IA"
+      ],
+      "source": "Proposta IOSPD 2027",
+      "result2026": {
+        "status": "sem_item"
+      },
+      "evidence2027": {
+        "question": "Quais das seguintes medidas o Estado adotou para promover o uso ético e responsável de soluções de Inteligência Artificial?",
+        "qualifiers": [
+          "a) Divulgou inventário ou registro oficial das soluções de IA utilizadas",
+          "b) Realizou uma avaliação de riscos ou de impacto da solução de IA prévia à implementação",
+          "c) Realizou uma auditoria ou uma avaliação posterior à implementação",
+          "d) Adotou medidas técnicas e organizacionais para mitigar os riscos associados ao uso da IA",
+          "e) Instituiu processo de revisão humana ou de recurso para decisões tomadas ou apoiadas por sistemas de IA que afetam o cidadão"
+        ],
+        "change": "novo indicador"
+      }
+    }
+  ]
+}

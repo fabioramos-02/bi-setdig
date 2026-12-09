@@ -25,7 +25,7 @@ const DOMINIOS: Dominio[] = [
     nome: "Canais Digitais",
     paineis: [
       {
-        nome: "Portal Único",
+        nome: "Portal Único EDS",
         rota: "/analytics/portal-ms",
         icone: "language",
         descricao: "Acessos e uso do ms.gov.br",
@@ -77,7 +77,7 @@ const DOMINIOS: Dominio[] = [
     nome: "Governança Estratégica",
     paineis: [
       {
-        nome: "Levantamento de Serviços Digitais",
+        nome: "Censo",
         rota: "/censo-digital",
         icone: "account_balance",
         descricao: "Indicadores de transformação digital",
@@ -85,7 +85,7 @@ const DOMINIOS: Dominio[] = [
         tags: ["censo", "governança", "maturidade", "estratégico"],
       },
       {
-        nome: "Projeto X-VIA",
+        nome: "Relatório X-VIA",
         rota: "/projeto-xvia",
         icone: "assignment",
         descricao: "Prazo, entregas, pendências e UST do contrato",
@@ -99,6 +99,14 @@ const DOMINIOS: Dominio[] = [
         descricao: "Sistemas do Estado, responsáveis e uso",
         cor: "var(--ds-color-primary-600)",
         tags: ["inventário", "sistemas", "criticidade", "governança", "órgãos", "compartilhamento", "catálogo"],
+      },
+      {
+        nome: "ABEPTIC",
+        rota: "/abeptic",
+        icone: "military_tech",
+        descricao: "Resultado IOSPD 2026 e plano de ações para 2027",
+        cor: "var(--ds-color-primary-600)",
+        tags: ["abep", "abeptic", "iospd", "ranking", "plano de ações", "2027", "governança"],
       },
     ],
   },

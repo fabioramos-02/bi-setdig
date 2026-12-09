@@ -10,14 +10,15 @@ import { ThemeToggle } from "@/components/ds/ThemeToggle";
 import type { Site, ErroOrgao } from "@/lib/data";
 
 const DOMINIOS = [
-  { nome: "Portal Único", rota: "/analytics/portal-ms" },
+  { nome: "Portal Único EDS", rota: "/analytics/portal-ms" },
   { nome: "MS Digital", rota: "/analytics/ms-digital" },
   { nome: "Sites", rota: "/sites" },
   { nome: "Carta de Serviços", rota: "/servicos" },
   { nome: "Avaliação da Carta", rota: "/avaliacao-carta" },
-  { nome: "Levantamento de Serviços Digitais", rota: "/censo-digital" },
-  { nome: "Projeto X-VIA", rota: "/projeto-xvia" },
+  { nome: "Censo", rota: "/censo-digital" },
+  { nome: "Relatório X-VIA", rota: "/projeto-xvia" },
   { nome: "Inventário de Sistemas", rota: "/inventario-sistemas" },
+  { nome: "ABEPTIC", rota: "/abeptic" },
 ];
 
 /**
