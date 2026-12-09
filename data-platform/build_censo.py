@@ -1,7 +1,8 @@
 """Censo de serviços digitais (SGD) a partir da planilha unificada.
 
 Fonte manual (não é API): questionário autodeclarado pelos órgãos, uma aba por
-órgão. Rode quando chegar uma rodada nova do censo:
+órgão. Planilha atual na rede: pasta SGD > 01-Projetos > Censo_servicos_digitais >
+3-Coleta e censo dos serviços > PGD_MS_Censo_Servicos_CONSOLIDADO_com_acesso.xlsx. Rode quando chegar uma rodada nova do censo:
 
     python data-platform/build_censo.py [caminho_do_xlsx]
 
@@ -27,14 +28,17 @@ from validate.rules import validate_rows  # noqa: E402
 
 DEFAULT_XLSX = Path.home() / "Downloads" / "planilha unificada.xlsx"
 INVENTARIO = DATASETS_DIR / "cartas" / "v1" / "inventario-relacao.json"
+ABAS_DE_APOIO = {"Conferir ligação", "Leia-me", "SEGOV internos (fora)", "Listas"}
 
 
 def build(xlsx_path: Path) -> list[dict]:
     wb = openpyxl.load_workbook(xlsx_path, data_only=True, read_only=True)
     cartas_idx, nomes = indice_inventario(json.loads(INVENTARIO.read_text(encoding="utf-8")))
     orgaos = []
+    # Planilha antiga: abas "Serviços <sigla>". Consolidado de 12/2026: aba = sigla, mais abas de apoio.
+    antiga = any(ws.title.startswith("Serviços") for ws in wb.worksheets)
     for ws in wb.worksheets:
-        if not ws.title.startswith("Serviços"):
+        if (not ws.title.startswith("Serviços")) if antiga else ws.title in ABAS_DE_APOIO:
             continue
         rows = list(ws.iter_rows(values_only=True))
         orgaos.append(montar_orgao(sigla_da_aba(ws.title), rows, cartas_idx, nomes))

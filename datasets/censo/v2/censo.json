@@ -9,8 +9,8 @@
         "setor": "UPAC - Unidade de Apoio aos Postos Autorizados de Cronotacógrafos",
         "nivel": 4,
         "etapaPresencial": null,
-        "demandaMensal": null,
-        "demandaTexto": "2,000 analises de discos e fitas diagramas, 550 solicitações na central de atendimento",
+        "demandaMensal": 2000.0,
+        "demandaTexto": null,
         "slug": "analise-e-ensaio-de-cronotacografos160",
         "urlServico": "https://www.ms.gov.br/administracao-publica/analise-e-ensaio-de-cronotacografos160"
       },
@@ -93,6 +93,17 @@
       },
       {
         "id": "aem-9",
+        "titulo": "Registrar manifestação de ouvidoria",
+        "setor": "OUVIDORIA",
+        "nivel": 5,
+        "etapaPresencial": "Quando o atendimento é presencial, a demanda é reduzida à termo e inserida no Sistema FalaBR",
+        "demandaMensal": 15.8,
+        "demandaTexto": null,
+        "slug": "ouvidoria-da-aemms-inmetro143",
+        "urlServico": "https://www.ms.gov.br/administracao-publica/ouvidoria-da-aemms-inmetro143"
+      },
+      {
+        "id": "aem-10",
         "titulo": "Requerer autorização de empresas permissionárias para fins de reparo e manutenção de instrumentos de medição regulamentados",
         "setor": "GIP - Gerência de Instrumentos e Permissionárias",
         "nivel": 4,
@@ -103,7 +114,7 @@
         "urlServico": "https://www.ms.gov.br/administracao-publica/autorizacao-de-empresas-permissionarias-para-fins-de-reparo-e-manutencao-de-instrumentos-de-medicao-regulamentados31"
       },
       {
-        "id": "aem-10",
+        "id": "aem-11",
         "titulo": "Requerer regularização de débitos / parcelamentos",
         "setor": "UAGPC - Unidade de Apoio à Gerência de Processos e Cobrança",
         "nivel": 4,
@@ -114,13 +125,13 @@
         "urlServico": "https://www.ms.gov.br/administracao-publica/requerer-regularizacao-de-debitos-parcelamentos90"
       },
       {
-        "id": "aem-11",
+        "id": "aem-12",
         "titulo": "Solicitar verificação metrológica de taxímetro, moto taxímetro e medidores de velocidade",
         "setor": "UVTT - Unidade de Instrumentos de Verificação de Trânsito e Taxímetro",
         "nivel": 4,
         "etapaPresencial": "Verificação em campo dos instrumentos e do desempenho dos mesmo.",
-        "demandaMensal": null,
-        "demandaTexto": "Sazonal aproximadamente 20 taximetros, 10 mototaximetros, 50 medidores de velocidade",
+        "demandaMensal": 80.0,
+        "demandaTexto": null,
         "slug": "verificacao-de-taximetromototaximetro-e-de-medidores-de-velocidade144",
         "urlServico": "https://www.ms.gov.br/administracao-publica/verificacao-de-taximetromototaximetro-e-de-medidores-de-velocidade144"
       }
@@ -157,7 +168,7 @@
         "titulo": "Solicitar regularização de imóveis urbanos e rurais.",
         "setor": "Diretoria de Gestão de Empreendimentos e de Regularização Fundiária - Gerência de Regularização Fundiária",
         "nivel": 3,
-        "etapaPresencial": null,
+        "etapaPresencial": "Ação coletiva",
         "demandaMensal": 370.0,
         "demandaTexto": null,
         "slug": null,
@@ -167,7 +178,7 @@
         "id": "agehab-4",
         "titulo": "Solicitar atendimento nos postos fácil",
         "setor": "Setor de Cadastramento e Atendimento ao Público",
-        "nivel": 1,
+        "nivel": 4,
         "etapaPresencial": "Orientação quanto ao Programas e Projetos Habitacionais/ Emissão de boleto / Termo de Quitação / Informação de documentos necessários para atualizar o cadastro.",
         "demandaMensal": 572.0,
         "demandaTexto": null,
@@ -178,7 +189,7 @@
         "id": "agehab-5",
         "titulo": "Solicitar inscrição para participação nos programas habitacionais",
         "setor": "Setor de Cadastramento e Atendimento ao Público",
-        "nivel": 2,
+        "nivel": 1,
         "etapaPresencial": "Separação e Junção de protocolo. Mudança de cidade.",
         "demandaMensal": 5534.0,
         "demandaTexto": null,
@@ -207,7 +218,7 @@
         "titulo": "Recorrer de notificação ou autuação oriunda de fiscalização da AGEMS",
         "setor": "Câmara de Julgamento",
         "nivel": 2,
-        "etapaPresencial": "Pessoalmente no Protocolo da AGEMS; Via Correios; Por e-mail institucional das Diretorias responsáveis",
+        "etapaPresencial": null,
         "demandaMensal": null,
         "demandaTexto": "Depende de outras diretorias encaminharem, sem media no momento.",
         "slug": "recorrer-de-notificacao-ou-autuacao-oriunda-de-fiscalizacao-da-agems2",
@@ -220,7 +231,7 @@
         "nivel": 5,
         "etapaPresencial": null,
         "demandaMensal": null,
-        "demandaTexto": "Recorrer de notificação ou autuação oriunda de fiscalização da",
+        "demandaTexto": "Sem consultas no momento",
         "slug": "consultar-valor-de-pedagio-das-rodovias-concedidas-em-ms195",
         "urlServico": "https://www.ms.gov.br/transito-e-transportes/consultar-valor-de-pedagio-das-rodovias-concedidas-em-ms195"
       },
@@ -272,8 +283,8 @@
         "id": "agems-8",
         "titulo": "Solicitar registro ou vistoria de veículo de linha de transporte intermunicipal de passageiros",
         "setor": "Câmara Técnica de Transportes",
-        "nivel": 4,
-        "etapaPresencial": null,
+        "nivel": 3,
+        "etapaPresencial": "Vistoria",
         "demandaMensal": 350.0,
         "demandaTexto": null,
         "slug": "solicitar-vistoria-de-veiculo-de-transporte-intermunicipal32",
@@ -283,12 +294,12 @@
         "id": "agems-9",
         "titulo": "Solicitar vistoria de veículo de passageiros de viagem intermunicipal na modalidade fretamento",
         "setor": "Câmara Técnica de Transportes",
-        "nivel": 3,
-        "etapaPresencial": "Vistoria",
+        "nivel": 4,
+        "etapaPresencial": null,
         "demandaMensal": 50.0,
         "demandaTexto": null,
-        "slug": "solicitar-vistoria-de-veiculo-de-passageiros-intermunicipal-na-modalidade-fretamento82",
-        "urlServico": "https://www.ms.gov.br/transito-e-transportes/solicitar-vistoria-de-veiculo-de-passageiros-intermunicipal-na-modalidade-fretamento82"
+        "slug": null,
+        "urlServico": null
       },
       {
         "id": "agems-10",
@@ -410,7 +421,7 @@
         "id": "agepen-1",
         "titulo": "Solicitar atestado de permanência carcerária",
         "setor": "Agência Estadual de Administração do Sistema Penitenciário",
-        "nivel": 2,
+        "nivel": null,
         "etapaPresencial": "PREJUDICADO",
         "demandaMensal": null,
         "demandaTexto": null,
@@ -432,7 +443,7 @@
         "id": "agepen-3",
         "titulo": "Solicitar orientações para cumprimento de alternativas penais",
         "setor": "Central Integrada de Alternativas Penais de Campo Grande",
-        "nivel": 3,
+        "nivel": 1,
         "etapaPresencial": "3.1 – Atendimento para análise do processo; Impressão de guias de pagamento, em caso de prestação pecuniária; Atendimento psicossocial com respostas a questionário sócio demográfico; Encaminhamento para prestação de serviço, sendo necessário a impressão de termo; Aplicação de cursos e palestras, conforme determinação judicial; Orientações diversas entre elas solicitação de adequação à medida estabelecida e/ou troca de local de prestação de serviço.",
         "demandaMensal": 600.0,
         "demandaTexto": null,
@@ -454,7 +465,7 @@
         "id": "agepen-5",
         "titulo": "Solicitar atendimento para reinserção social do egresso",
         "setor": "Escritório Social",
-        "nivel": 1,
+        "nivel": null,
         "etapaPresencial": "PREJUDICADO",
         "demandaMensal": null,
         "demandaTexto": null,
@@ -476,7 +487,7 @@
         "id": "agepen-7",
         "titulo": "Localizar pessoa privada de liberdade",
         "setor": "Ouvidoria",
-        "nivel": 4,
+        "nivel": null,
         "etapaPresencial": "PREJUDICADO",
         "demandaMensal": 1303.0,
         "demandaTexto": null,
@@ -487,7 +498,7 @@
         "id": "agepen-8",
         "titulo": "Registrar elogio aos servidores",
         "setor": "Ouvidoria",
-        "nivel": 4,
+        "nivel": null,
         "etapaPresencial": "PREJUDICADO",
         "demandaMensal": null,
         "demandaTexto": null,
@@ -498,7 +509,7 @@
         "id": "agepen-9",
         "titulo": "Solicitar Carteira de Visitante do Sistema Prisional",
         "setor": "Patronato Penitenciário",
-        "nivel": 4,
+        "nivel": 2,
         "etapaPresencial": "Durante o requerimento, análise e emissão do cartão, todo processo é feito de forma digital, somente em casos de cancelamento do cartão a visitante deve fazer a solicitação presencialmente.",
         "demandaMensal": 1246.0,
         "demandaTexto": null,
@@ -537,7 +548,7 @@
         "id": "ageprev-2",
         "titulo": "Buscar atendimento previdenciário - servidores, aposentados e pensionistas",
         "setor": "Diretoria de Benefícios (DIRB)",
-        "nivel": 1,
+        "nivel": 0,
         "etapaPresencial": "Esse atendimento é essencialmente presencial, pois é um serviço oferecido ao segurado que não tem familiaridade com tecnologia, pois são idosos",
         "demandaMensal": 750.0,
         "demandaTexto": null,
@@ -557,6 +568,17 @@
       },
       {
         "id": "ageprev-4",
+        "titulo": "Falar com a ouvidoria",
+        "setor": "Ouvidoria",
+        "nivel": 4,
+        "etapaPresencial": "O processo é 100% digital quando o interessado usa o canal online do Fala BR, mas quando o interessado vem presencialmente será atendido presencialmente e registrada sua demanda no Fala BR",
+        "demandaMensal": 4.0,
+        "demandaTexto": null,
+        "slug": "ouvidoria-da-previdencia119",
+        "urlServico": "https://www.ms.gov.br/trabalho-emprego-e-previdencia/ouvidoria-da-previdencia119"
+      },
+      {
+        "id": "ageprev-5",
         "titulo": "Fazer o recenseamento previdenciário",
         "setor": "Diretoria de Benefícios (DIRB)",
         "nivel": 4,
@@ -567,10 +589,10 @@
         "urlServico": "https://www.ms.gov.br/trabalho-emprego-e-previdencia/censo-previdenciario128"
       },
       {
-        "id": "ageprev-5",
+        "id": "ageprev-6",
         "titulo": "Pagar contribuição previdenciária - servidor cedido sem ônus para o órgão de origem",
         "setor": "Diretoria de Administração e Finanças (DIRAF)",
-        "nivel": 4,
+        "nivel": 5,
         "etapaPresencial": null,
         "demandaMensal": 30.0,
         "demandaTexto": null,
@@ -578,10 +600,10 @@
         "urlServico": null
       },
       {
-        "id": "ageprev-6",
+        "id": "ageprev-7",
         "titulo": "Pagar contribuição previdenciária - servidor em licença para acompnhamento de cônjuge (L. A. C.)",
         "setor": "Diretoria de Administração e Finanças (DIRAF)",
-        "nivel": 4,
+        "nivel": 5,
         "etapaPresencial": null,
         "demandaMensal": 5.0,
         "demandaTexto": null,
@@ -589,10 +611,10 @@
         "urlServico": null
       },
       {
-        "id": "ageprev-7",
+        "id": "ageprev-8",
         "titulo": "Pagar contribuição previdenciária - servidor em licença para trato de interesse particular (TIP)",
         "setor": "Diretoria de Administração e Finanças (DIRAF)",
-        "nivel": 4,
+        "nivel": 5,
         "etapaPresencial": null,
         "demandaMensal": 20.0,
         "demandaTexto": null,
@@ -600,10 +622,10 @@
         "urlServico": null
       },
       {
-        "id": "ageprev-8",
+        "id": "ageprev-9",
         "titulo": "Pagar contribuição previdenciária - servidor em período de formação na Acadepol",
         "setor": "Diretoria de Administração e Finanças (DIRAF)",
-        "nivel": 4,
+        "nivel": 5,
         "etapaPresencial": null,
         "demandaMensal": 3.0,
         "demandaTexto": null,
@@ -611,7 +633,7 @@
         "urlServico": null
       },
       {
-        "id": "ageprev-9",
+        "id": "ageprev-10",
         "titulo": "Pedir nova análise da Perícia Médica (recorrer de decisão)",
         "setor": "Diretoria de Perícia Médica (DIPEM)",
         "nivel": 4,
@@ -622,7 +644,7 @@
         "urlServico": "https://www.ms.gov.br/trabalho-emprego-e-previdencia/pedir-nova-analise-da-pericia-medica-recorrer-de-decisao123"
       },
       {
-        "id": "ageprev-10",
+        "id": "ageprev-11",
         "titulo": "Realizar Perícia Médica Remota",
         "setor": "Diretoria de Perícia Médica (DIPEM)",
         "nivel": 4,
@@ -633,7 +655,7 @@
         "urlServico": "https://www.ms.gov.br/trabalho-emprego-e-previdencia/realizar-pericia-medica-remota47"
       },
       {
-        "id": "ageprev-11",
+        "id": "ageprev-12",
         "titulo": "Receber apoio para emitir contracheque (aposentado e pensionsita)",
         "setor": "Diretoria de Benefícios (DIRB)",
         "nivel": 2,
@@ -644,7 +666,18 @@
         "urlServico": null
       },
       {
-        "id": "ageprev-12",
+        "id": "ageprev-13",
+        "titulo": "Registrar denúncia, reclamação, solicitação, sugestão ou elogio",
+        "setor": "Ouvidoria",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": 20.0,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "ageprev-14",
         "titulo": "Requerer aposentadoria, reserva ou reforma",
         "setor": "Diretoria de Benefícios (DIRB)",
         "nivel": 4,
@@ -655,7 +688,7 @@
         "urlServico": null
       },
       {
-        "id": "ageprev-13",
+        "id": "ageprev-15",
         "titulo": "Requerer Certidão de Tempo de Contribuição (CTC) ou Declaração de Tempo de Contribuição (DTC)",
         "setor": "Diretoria de Benefícios (DIRB)",
         "nivel": 4,
@@ -666,10 +699,10 @@
         "urlServico": null
       },
       {
-        "id": "ageprev-14",
+        "id": "ageprev-16",
         "titulo": "Requerer a isenção de imposto de renda",
         "setor": "Diretoria de Benefícios (DIRB)",
-        "nivel": 4,
+        "nivel": 2,
         "etapaPresencial": "Os pedidos de isenção de IR são instruídos digitalmente e seguem análise do médico perito, para em seguida a etapa final (deferindo ou não) de modo também digital",
         "demandaMensal": 100.0,
         "demandaTexto": null,
@@ -677,10 +710,10 @@
         "urlServico": "https://www.ms.gov.br/trabalho-emprego-e-previdencia/requer-isencao-de-imposto-de-renda156"
       },
       {
-        "id": "ageprev-15",
+        "id": "ageprev-17",
         "titulo": "Requerer a pensão previdenciária",
         "setor": "Diretoria de Benefícios (DIRB)",
-        "nivel": 4,
+        "nivel": 2,
         "etapaPresencial": "O requerimento é feito de forma digital e posteriormente a análise se utiliza de informações nos bancos de dados",
         "demandaMensal": 40.0,
         "demandaTexto": null,
@@ -688,7 +721,7 @@
         "urlServico": "https://www.ms.gov.br/trabalho-emprego-e-previdencia/requerer-pensao-previdenciaria116"
       },
       {
-        "id": "ageprev-16",
+        "id": "ageprev-18",
         "titulo": "Requerer a redução da contribuição previdenciária",
         "setor": "Diretoria de Benefícios (DIRB)",
         "nivel": 2,
@@ -699,7 +732,7 @@
         "urlServico": "https://www.ms.gov.br/trabalho-emprego-e-previdencia/requerer-a-reducao-da-contribuicao-previdenciaria195"
       },
       {
-        "id": "ageprev-17",
+        "id": "ageprev-19",
         "titulo": "Requerer a reversão de cota de pensão",
         "setor": "Diretoria de Benefícios (DIRB)",
         "nivel": 4,
@@ -710,10 +743,10 @@
         "urlServico": "https://www.ms.gov.br/trabalho-emprego-e-previdencia/requerer-a-reversao-de-cota-de-pensao8"
       },
       {
-        "id": "ageprev-18",
+        "id": "ageprev-20",
         "titulo": "Requerer a revisão de proventos - alteração de aposentadoria",
         "setor": "Diretoria de Benefícios (DIRB)",
-        "nivel": 1,
+        "nivel": 2,
         "etapaPresencial": "O requerimento é feito de forma digital e posteriormente a análise se utiliza de informações nos bancos de dados",
         "demandaMensal": 20.0,
         "demandaTexto": null,
@@ -721,10 +754,10 @@
         "urlServico": "https://www.ms.gov.br/trabalho-emprego-e-previdencia/solicitacao-de-revisao-de-proventos-alteracao-de-aposentadoria175"
       },
       {
-        "id": "ageprev-19",
+        "id": "ageprev-21",
         "titulo": "Requerer a revisão de proventos de pensão previdenciária",
         "setor": "Diretoria de Benefícios (DIRB)",
-        "nivel": 4,
+        "nivel": 2,
         "etapaPresencial": "O requerimento é feito de forma digital e posteriormente a análise se utiliza de informações nos bancos de dados",
         "demandaMensal": 10.0,
         "demandaTexto": null,
@@ -732,10 +765,10 @@
         "urlServico": "https://www.ms.gov.br/trabalho-emprego-e-previdencia/revisao-de-pensao-previdenciaria120"
       },
       {
-        "id": "ageprev-20",
+        "id": "ageprev-22",
         "titulo": "Requerer a revisão de reforma",
         "setor": "Diretoria de Benefícios (DIRB)",
-        "nivel": 2,
+        "nivel": 4,
         "etapaPresencial": "O requerimento é feito de forma digital e posteriormente a análise se utiliza de informações nos bancos de dados",
         "demandaMensal": 2.0,
         "demandaTexto": null,
@@ -743,10 +776,10 @@
         "urlServico": "https://www.ms.gov.br/trabalho-emprego-e-previdencia/requerer-a-revisao-de-reforma35"
       },
       {
-        "id": "ageprev-21",
+        "id": "ageprev-23",
         "titulo": "Requerer o auxílio-invalidez ao aposentado por incapacitade definitiva",
         "setor": "Diretoria de Benefícios (DIRB)",
-        "nivel": 4,
+        "nivel": 2,
         "etapaPresencial": "O requerimento é feito de forma digital e posteriormente a análise se utiliza de informações nos bancos de dados",
         "demandaMensal": 5.0,
         "demandaTexto": null,
@@ -754,7 +787,7 @@
         "urlServico": null
       },
       {
-        "id": "ageprev-22",
+        "id": "ageprev-24",
         "titulo": "Solicitar a avaliação pericial para comunicação de acidente de trabalho - CAT",
         "setor": "Diretoria de Perícia Médica (DIPEM)",
         "nivel": 3,
@@ -765,10 +798,10 @@
         "urlServico": "https://www.ms.gov.br/trabalho-emprego-e-previdencia/avaliacao-pericial-para-comunicacao-de-acidente-de-trabalho-cat-avaliacao-pericial-para-comunicacao-de-acidente-de-trabalho-cat172"
       },
       {
-        "id": "ageprev-23",
+        "id": "ageprev-25",
         "titulo": "Solicitar a avaliação pericial para concessão de licença para trato de saúde",
         "setor": "Diretoria de Perícia Médica (DIPEM)",
-        "nivel": 4,
+        "nivel": 3,
         "etapaPresencial": "O requerimento é feito de forma digital e posteriormente a análise se utiliza de informações nos bancos de dados",
         "demandaMensal": 800.0,
         "demandaTexto": null,
@@ -776,7 +809,7 @@
         "urlServico": null
       },
       {
-        "id": "ageprev-24",
+        "id": "ageprev-26",
         "titulo": "Solicitar a avaliação pericial para exames admissionais",
         "setor": "Diretoria de Perícia Médica (DIPEM)",
         "nivel": 2,
@@ -787,10 +820,10 @@
         "urlServico": "https://www.ms.gov.br/trabalho-emprego-e-previdencia/exames-medicos-admissionais-em-desenvolvimento128"
       },
       {
-        "id": "ageprev-25",
+        "id": "ageprev-27",
         "titulo": "Solicitar a avaliação pericial para readaptação provisória ou definitiva",
         "setor": "Diretoria de Perícia Médica (DIPEM)",
-        "nivel": 2,
+        "nivel": 3,
         "etapaPresencial": "O requerimento é feito de forma digital e posteriormente a análise se utiliza de informações nos bancos de dados",
         "demandaMensal": 220.0,
         "demandaTexto": null,
@@ -840,8 +873,8 @@
         "id": "agesul-4",
         "titulo": "Pedir termo de autorização de uso da faixa de dominio - outdoor, acessos e outros",
         "setor": "GERÊNCIA DE OPERAÇÕES RODOVIÁRIAS",
-        "nivel": 4,
-        "etapaPresencial": null,
+        "nivel": 3,
+        "etapaPresencial": "Visita em locus",
         "demandaMensal": 3.0,
         "demandaTexto": null,
         "slug": null,
@@ -851,7 +884,7 @@
         "id": "agesul-5",
         "titulo": "Pedir termo de autorização de uso da faixa de dominio - infraetrutura eletrica, logica, saneamento e outros.",
         "setor": "GERÊNCIA DE OPERAÇÕES RODOVIÁRIAS",
-        "nivel": 4,
+        "nivel": 2,
         "etapaPresencial": "Reuniões de alinhamento de cronograma e ou ajuste de projetos",
         "demandaMensal": 17.0,
         "demandaTexto": null,
@@ -912,7 +945,7 @@
         "id": "agraer-5",
         "titulo": "Solicitar viabilização e aquisição de terra através do programa nacional de crédito fundiário",
         "setor": "SCF",
-        "nivel": 2,
+        "nivel": 1,
         "etapaPresencial": "O produtor rural vai ao escritório de posse dos documentos necessários; Realiza a entrevista e assina os documentos de elegibilidade; O técnico protocola os documentos no sistema Terra Brasil. Este serviço possui custo.",
         "demandaMensal": 1.0,
         "demandaTexto": null,
@@ -1114,7 +1147,7 @@
         "etapaPresencial": "O requerente solicita o serviço por e-mail através de requerimento assinado digitalmente ou com firma reconhecida, envia os documentos pessoais, demais documentos do imóvel e recebe por e-mail as informações. Caso hajam pendências na documentação, o requerente envia por e-mail os documentos faltantes. Por fim, a certidão pode ser retirada presencialmente na Agraer Central, enviada por e-mail ou correio. Este serviço possui custo.",
         "demandaMensal": 8.0,
         "demandaTexto": null,
-        "slug": "solicitar-declaracao-de-inexistencia-de-projeto-de-assentamento78",
+        "slug": null,
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/solicitar-declaracao-de-inexistencia-de-projeto-de-assentamento78"
       },
       {
@@ -1249,17 +1282,6 @@
         "demandaTexto": null,
         "slug": "avaliar-programas-de-integridade119",
         "urlServico": "https://www.ms.gov.br/empresa-industria-e-comercio/avaliar-programas-de-integridade119"
-      },
-      {
-        "id": "cge-2",
-        "titulo": "Acessar dados do portal da transparência",
-        "setor": "Ouvidoria Geral do Estado de Mato Grosso do Sul",
-        "nivel": 5,
-        "etapaPresencial": "N/A",
-        "demandaMensal": null,
-        "demandaTexto": "SETDIG",
-        "slug": "acessar-dados-do-portal-da-transparencia171",
-        "urlServico": "https://www.ms.gov.br/comunicacao-e-transparencia/acessar-dados-do-portal-da-transparencia171"
       }
     ]
   },
@@ -1275,14 +1297,14 @@
         "etapaPresencial": null,
         "demandaMensal": null,
         "demandaTexto": null,
-        "slug": "falar-com-a-gloria167",
-        "urlServico": "https://www.ms.gov.br/comunicacao-e-transparencia/falar-com-a-gloria167"
+        "slug": null,
+        "urlServico": null
       },
       {
         "id": "detran-2",
         "titulo": "Buscar atendimento Guichê 60+",
         "setor": "Diretoria de Educação de Trânsito",
-        "nivel": 1,
+        "nivel": 0,
         "etapaPresencial": null,
         "demandaMensal": null,
         "demandaTexto": null,
@@ -1319,8 +1341,8 @@
         "etapaPresencial": null,
         "demandaMensal": null,
         "demandaTexto": null,
-        "slug": "curso-de-direcao-defensiva133",
-        "urlServico": "https://www.ms.gov.br/transito-e-transportes/curso-de-direcao-defensiva133"
+        "slug": null,
+        "urlServico": null
       },
       {
         "id": "detran-6",
@@ -1330,8 +1352,8 @@
         "etapaPresencial": "Obrigatoria parcipação da aula prática e teórica(Legal)",
         "demandaMensal": null,
         "demandaTexto": null,
-        "slug": "curso-de-formacao-de-condutores-para-1o-habilitacao58",
-        "urlServico": "https://www.ms.gov.br/transito-e-transportes/curso-de-formacao-de-condutores-para-1o-habilitacao58"
+        "slug": null,
+        "urlServico": null
       },
       {
         "id": "detran-7",
@@ -1451,8 +1473,8 @@
         "etapaPresencial": null,
         "demandaMensal": null,
         "demandaTexto": null,
-        "slug": "programa-detran-vai-onde-o-idoso-esta68",
-        "urlServico": "https://www.ms.gov.br/transito-e-transportes/programa-detran-vai-onde-o-idoso-esta68"
+        "slug": null,
+        "urlServico": null
       },
       {
         "id": "detran-18",
@@ -1473,8 +1495,8 @@
         "etapaPresencial": null,
         "demandaMensal": null,
         "demandaTexto": null,
-        "slug": "homologacao-de-certificados-de-cursos-especializados-para-condutores-de-veiculos95",
-        "urlServico": "https://www.ms.gov.br/transito-e-transportes/homologacao-de-certificados-de-cursos-especializados-para-condutores-de-veiculos95"
+        "slug": null,
+        "urlServico": null
       },
       {
         "id": "detran-20",
@@ -1590,8 +1612,8 @@
         "id": "detran-30",
         "titulo": "Solicitar Avaliação por Junta Médica/Psicológica em Processo de Habilitação",
         "setor": "Diretoria de Habilitação",
-        "nivel": 4,
-        "etapaPresencial": null,
+        "nivel": 3,
+        "etapaPresencial": "Avaliação médica",
         "demandaMensal": null,
         "demandaTexto": null,
         "slug": "junta-medica-e-junta-psicologica147",
@@ -1733,8 +1755,8 @@
         "id": "detran-43",
         "titulo": "Emitir certidões de veículos",
         "setor": "Diretoria de Registro e Controle de Veículos",
-        "nivel": 5,
-        "etapaPresencial": null,
+        "nivel": 2,
+        "etapaPresencial": "Levar documentos presencialmente",
         "demandaMensal": null,
         "demandaTexto": null,
         "slug": "emissao-de-certidoes-solicitadas-pelos-condutores36",
@@ -1766,8 +1788,8 @@
         "id": "detran-46",
         "titulo": "Fazer transferência digital de veículo",
         "setor": "Diretoria de Registro e Controle de Veículos",
-        "nivel": 4,
-        "etapaPresencial": null,
+        "nivel": 3,
+        "etapaPresencial": "Vistoria",
         "demandaMensal": null,
         "demandaTexto": null,
         "slug": "fazer-transferencia-digital-de-veiculo196",
@@ -1789,7 +1811,7 @@
         "titulo": "Solicitar baixa definitiva do veículo",
         "setor": "Diretoria de Registro e Controle de Veículos",
         "nivel": 3,
-        "etapaPresencial": "Entrega do chassi",
+        "etapaPresencial": "Vistoria",
         "demandaMensal": null,
         "demandaTexto": null,
         "slug": "solicitacao-de-baixa-definitiva-de-cadastro-de-veiculo55",
@@ -1844,7 +1866,7 @@
         "titulo": "Solicitar remarcação de chassi ou motor do veículo",
         "setor": "Diretoria de Registro e Controle de Veículos",
         "nivel": 3,
-        "etapaPresencial": "Remarcação do chassi",
+        "etapaPresencial": "Vistoria",
         "demandaMensal": null,
         "demandaTexto": null,
         "slug": "solicitacao-de-remarcacao-de-chassi-eou-motor-do-veiculo173",
@@ -1866,7 +1888,7 @@
         "titulo": "Transferir propriedade do veículo",
         "setor": "Diretoria de Registro e Controle de Veículos",
         "nivel": 3,
-        "etapaPresencial": "vistoria",
+        "etapaPresencial": "Vistoria",
         "demandaMensal": null,
         "demandaTexto": null,
         "slug": "transferencia-de-propriedade-veicular1",
@@ -1876,8 +1898,8 @@
         "id": "detran-56",
         "titulo": "Trocar endereço do registro do veículo - mesmo proprietário (dono)",
         "setor": "Diretoria de Registro e Controle de Veículos",
-        "nivel": 5,
-        "etapaPresencial": null,
+        "nivel": 3,
+        "etapaPresencial": "Vistoria",
         "demandaMensal": null,
         "demandaTexto": null,
         "slug": "solicitacao-de-mudanca-de-domicilio-do-condutor184",
@@ -1929,6 +1951,17 @@
       },
       {
         "id": "detran-61",
+        "titulo": "Fazer pedido de informação",
+        "setor": "Unidade Setorial/Seccional de Controle Interno",
+        "nivel": 5,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "pedido-de-acesso-a-informacao98",
+        "urlServico": "https://www.ms.gov.br/comunicacao-e-transparencia/pedido-de-acesso-a-informacao98"
+      },
+      {
+        "id": "detran-62",
         "titulo": "Consulta de débitos de veículos",
         "setor": "VEÍCULOS",
         "nivel": 5,
@@ -1939,7 +1972,7 @@
         "urlServico": null
       },
       {
-        "id": "detran-62",
+        "id": "detran-63",
         "titulo": "Emissão de guia de débitos de veiculos",
         "setor": "VEÍCULOS",
         "nivel": 5,
@@ -1950,7 +1983,7 @@
         "urlServico": null
       },
       {
-        "id": "detran-63",
+        "id": "detran-64",
         "titulo": "Guia FLEX",
         "setor": "VEÍCULOS",
         "nivel": 5,
@@ -1961,7 +1994,7 @@
         "urlServico": null
       },
       {
-        "id": "detran-64",
+        "id": "detran-65",
         "titulo": "Renovação CNH",
         "setor": "CNH",
         "nivel": 3,
@@ -1972,7 +2005,7 @@
         "urlServico": null
       },
       {
-        "id": "detran-65",
+        "id": "detran-66",
         "titulo": "Primeira Habilitação",
         "setor": "CNH",
         "nivel": 3,
@@ -1983,7 +2016,7 @@
         "urlServico": null
       },
       {
-        "id": "detran-66",
+        "id": "detran-67",
         "titulo": "CNH Definitiva",
         "setor": "CNH",
         "nivel": 5,
@@ -1994,7 +2027,7 @@
         "urlServico": null
       },
       {
-        "id": "detran-67",
+        "id": "detran-68",
         "titulo": "Alteração de endereço de veículo",
         "setor": "VEICULOS",
         "nivel": 4,
@@ -2005,7 +2038,7 @@
         "urlServico": null
       },
       {
-        "id": "detran-68",
+        "id": "detran-69",
         "titulo": "Alteração de endereço de condutor",
         "setor": "CNH",
         "nivel": 5,
@@ -2016,7 +2049,7 @@
         "urlServico": null
       },
       {
-        "id": "detran-69",
+        "id": "detran-70",
         "titulo": "Consulta de exames e provas",
         "setor": "CNH",
         "nivel": 5,
@@ -2027,7 +2060,7 @@
         "urlServico": null
       },
       {
-        "id": "detran-70",
+        "id": "detran-71",
         "titulo": "Junta Médica",
         "setor": "CNH",
         "nivel": 3,
@@ -2038,10 +2071,10 @@
         "urlServico": null
       },
       {
-        "id": "detran-71",
+        "id": "detran-72",
         "titulo": "PID",
         "setor": "CNH",
-        "nivel": null,
+        "nivel": 4,
         "etapaPresencial": null,
         "demandaMensal": 725.0,
         "demandaTexto": null,
@@ -2049,7 +2082,7 @@
         "urlServico": null
       },
       {
-        "id": "detran-72",
+        "id": "detran-73",
         "titulo": "Consulta infrações",
         "setor": "INFRAÇÕES",
         "nivel": 5,
@@ -2060,7 +2093,7 @@
         "urlServico": null
       },
       {
-        "id": "detran-73",
+        "id": "detran-74",
         "titulo": "Agendamento de atendimento presencial",
         "setor": "GERAL",
         "nivel": 5,
@@ -2071,7 +2104,7 @@
         "urlServico": null
       },
       {
-        "id": "detran-74",
+        "id": "detran-75",
         "titulo": "Dashboard do cidadão",
         "setor": "DASHBOARD",
         "nivel": 5,
@@ -2080,6 +2113,89 @@
         "demandaTexto": null,
         "slug": null,
         "urlServico": null
+      }
+    ]
+  },
+  {
+    "orgaoSigla": "ESCOLAGOV",
+    "orgaoNome": "Fundação Escola de Governo",
+    "cartas": [
+      {
+        "id": "escolagov-1",
+        "titulo": "Confirmar a autenticidade de certificações",
+        "setor": "Diretoria de Desenvolvimento Profissional",
+        "nivel": 5,
+        "etapaPresencial": null,
+        "demandaMensal": 1.0,
+        "demandaTexto": null,
+        "slug": "confirmar-a-autenticidade-de-certificacao-de-curso-ou-programa-de-educacao-continuada158",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/confirmar-a-autenticidade-de-certificacao-de-curso-ou-programa-de-educacao-continuada158"
+      },
+      {
+        "id": "escolagov-2",
+        "titulo": "Realizar programa ou cursos de capacitação continuada",
+        "setor": "Diretoria de Desenvolvimento Profissional",
+        "nivel": 3,
+        "etapaPresencial": "Cursos presenciais",
+        "demandaMensal": 300.0,
+        "demandaTexto": null,
+        "slug": "realizar-programa-ou-cursos-de-capacitacao-continuada91",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/realizar-programa-ou-cursos-de-capacitacao-continuada91"
+      },
+      {
+        "id": "escolagov-3",
+        "titulo": "Obter descontos em instituições de ensino parceiras",
+        "setor": "Diretoria de Expansão Institucional e Planejamento Estratégico",
+        "nivel": 3,
+        "etapaPresencial": "Análise da proposta de desconto",
+        "demandaMensal": 1.0,
+        "demandaTexto": null,
+        "slug": "identificar-as-instituicoes-de-ensino-que-oferecem-descontos-e-gerar-documentos-para-uso38",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/identificar-as-instituicoes-de-ensino-que-oferecem-descontos-e-gerar-documentos-para-uso38"
+      },
+      {
+        "id": "escolagov-4",
+        "titulo": "Oferecer parceria de descontos para servidores estaduais",
+        "setor": "Diretoria de Expansão Institucional e Planejamento Estratégico",
+        "nivel": 3,
+        "etapaPresencial": "Aceite e avaliação da parceria",
+        "demandaMensal": 1.0,
+        "demandaTexto": null,
+        "slug": "divulgar-instituicao-de-ensino-oferecendo-descontos-para-servidores-publicos180",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/divulgar-instituicao-de-ensino-oferecendo-descontos-para-servidores-publicos180"
+      },
+      {
+        "id": "escolagov-5",
+        "titulo": "Realizar cursos de aperfeiçoamento (carga horária acima de 120 horas)",
+        "setor": "Diretoria de Formação Avançada e Educação Superior",
+        "nivel": 5,
+        "etapaPresencial": null,
+        "demandaMensal": 300.0,
+        "demandaTexto": null,
+        "slug": "realizar-cursos-de-aperfeicoamento-carga-horaria-acima-de-120-horas150",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/realizar-cursos-de-aperfeicoamento-carga-horaria-acima-de-120-horas150"
+      },
+      {
+        "id": "escolagov-6",
+        "titulo": "Realizar cursos de graduação e pós-graduação",
+        "setor": "Diretoria de Formação Avançada e Educação Superior",
+        "nivel": 1,
+        "etapaPresencial": null,
+        "demandaMensal": 10.0,
+        "demandaTexto": null,
+        "slug": "graduacao-tecnologo-em-gestao-publica40",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/graduacao-tecnologo-em-gestao-publica40"
+      },
+      {
+        "id": "escolagov-7",
+        "titulo": "Concorrer ao Prêmio Sul-Mato-Grossense de Inovação na Gestão Pública",
+        "setor": "Laboratório de Eficiência e Inovação na Gestão de Mato Grosso do Sul",
+        "nivel": 2,
+        "etapaPresencial": "Etapa do Pitch e Cerimonia de Premiação",
+        "demandaMensal": 1.0,
+        "demandaTexto": null,
+        "slug": "concorrer-ao-premio-sul-mato-grossense-de-inovacao-na-gestao-publica142",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/concorrer-ao-premio-sul-mato-grossense-de-inovacao-na-gestao-publica142"
       }
     ]
   },
@@ -2112,6 +2228,111 @@
     ]
   },
   {
+    "orgaoSigla": "FCMS",
+    "orgaoNome": "Fundação de Cultura de Mato Grosso do Sul",
+    "cartas": [
+      {
+        "id": "fcms-1",
+        "titulo": "Cadastro no Sistema Estadual de Bibliotecas Públicas de Mato Grosso do Sul (SEBP/MS)",
+        "setor": "Biblioteca Estadual Dr. Isaías Paim",
+        "nivel": 4,
+        "etapaPresencial": "certificação efetuada pelo setor",
+        "demandaMensal": 6.0,
+        "demandaTexto": null,
+        "slug": "cadastro-no-sistema-estadual-de-bibliotecas-publicas-de-mato-grosso-do-sul-sebpms195",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/cadastro-no-sistema-estadual-de-bibliotecas-publicas-de-mato-grosso-do-sul-sebpms195"
+      },
+      {
+        "id": "fcms-2",
+        "titulo": "Solicitar consulta e empréstimo de publicações, periódicos, livros e obras raras do acervo da biblioteca estadual",
+        "setor": "Biblioteca Estadual Dr. Isaías Paim",
+        "nivel": 4,
+        "etapaPresencial": "retirada e devolução presencial, livros físicos",
+        "demandaMensal": 450.0,
+        "demandaTexto": null,
+        "slug": "solicitar-consulta-e-emprestimo-de-publicacoes-periodicos-livros-e-obras-raras-do-acervo-da-biblioteca-estadual14",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/solicitar-consulta-e-emprestimo-de-publicacoes-periodicos-livros-e-obras-raras-do-acervo-da-biblioteca-estadual14"
+      },
+      {
+        "id": "fcms-3",
+        "titulo": "Solicitar apoio a projetos culturais por meio de editais públicos",
+        "setor": "Fundo de Investimentos Culturais",
+        "nivel": 4,
+        "etapaPresencial": "avaliação de projetos por técnicos do fic, Procuradoria, pareceristas e Conselho",
+        "demandaMensal": 169.0,
+        "demandaTexto": null,
+        "slug": "apoio-a-projetos-culturais-por-meio-de-editais-publicos23",
+        "urlServico": "https://www.ms.gov.br/administracao-publica/apoio-a-projetos-culturais-por-meio-de-editais-publicos23"
+      },
+      {
+        "id": "fcms-4",
+        "titulo": "Solicitar a confecção de carteira nacional do artesão",
+        "setor": "Gerencia de Desenvolvimento de Atividades Artesanais.",
+        "nivel": 4,
+        "etapaPresencial": "Emissão e comprovação técnica pode ocorrer de maneira presencial",
+        "demandaMensal": 625.0,
+        "demandaTexto": null,
+        "slug": "registro-e-confeccao-de-carteira-nacional-do-artesao85",
+        "urlServico": "https://www.ms.gov.br/arte-e-cultura/registro-e-confeccao-de-carteira-nacional-do-artesao85"
+      },
+      {
+        "id": "fcms-5",
+        "titulo": "Solicitar liberação para exposição e comercialização de peças artesanais de MS",
+        "setor": "Gerencia de Desenvolvimento de Atividades Artesanais.",
+        "nivel": 1,
+        "etapaPresencial": "Comercialização e exposição presencial",
+        "demandaMensal": 30000.0,
+        "demandaTexto": null,
+        "slug": "exposicao-e-comercializacao-de-pecas-artesanais-de-ms143",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/exposicao-e-comercializacao-de-pecas-artesanais-de-ms143"
+      },
+      {
+        "id": "fcms-6",
+        "titulo": "Solicitar visitação e consulta de fotografias, filmes, vídeos, cartazes, discos de vinil e registros sonoros do acervo do MIS- Museu da Imagem e do Som",
+        "setor": "Museu da imagem e do som",
+        "nivel": 0,
+        "etapaPresencial": "TRata-se de consulta a acervo físico",
+        "demandaMensal": 500.0,
+        "demandaTexto": null,
+        "slug": "solicitar-visitacao-e-consulta-de-fotografias-filmes-videos-cartazes-discos-de-vinil-e-registros-sonoros-do-acervo-do-museu-da-imagem-e-do-som11",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/solicitar-visitacao-e-consulta-de-fotografias-filmes-videos-cartazes-discos-de-vinil-e-registros-sonoros-do-acervo-do-museu-da-imagem-e-do-som11"
+      },
+      {
+        "id": "fcms-7",
+        "titulo": "Solicitar consulta de livros e catálogos de artes visuais da biblioteca do MARCO - Museu de Arte Contemporânea.",
+        "setor": "Museu de Arte Contemporânea/Biblioteca.",
+        "nivel": 0,
+        "etapaPresencial": "O Museu encontra-se fechado para atendimento ao público",
+        "demandaMensal": 0.0,
+        "demandaTexto": null,
+        "slug": "consulta-de-livros-e-catalogos-de-artes-visuais-da-biblioteca-do-marco76",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/consulta-de-livros-e-catalogos-de-artes-visuais-da-biblioteca-do-marco76"
+      },
+      {
+        "id": "fcms-8",
+        "titulo": "Visitar e contemplar obras plásticas de arte contemporânea do acervo do MARCO - Museu de Arte Contemporânea",
+        "setor": "Museu de Arte Contemporânea/Obras Plásticas.",
+        "nivel": 0,
+        "etapaPresencial": "O Museu encontra-se fechado para atendimento ao público",
+        "demandaMensal": 0.0,
+        "demandaTexto": null,
+        "slug": "visitacao-e-contemplacao-de-obras-plasticas-de-arte-contemporanea-do-acervo-do-marco96",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/visitacao-e-contemplacao-de-obras-plasticas-de-arte-contemporanea-do-acervo-do-marco96"
+      },
+      {
+        "id": "fcms-9",
+        "titulo": "Orientações para solicitação de certidão negativa de tombamento",
+        "setor": "Protocolo Geral FCMS",
+        "nivel": 4,
+        "etapaPresencial": "Emissão efetuada por técnicos com consulta a documentos",
+        "demandaMensal": 2.0,
+        "demandaTexto": null,
+        "slug": "orientacoes-para-solicitacao-de-certidao-negativa-de-tombamento142",
+        "urlServico": "https://www.ms.gov.br/arte-e-cultura/orientacoes-para-solicitacao-de-certidao-negativa-de-tombamento142"
+      }
+    ]
+  },
+  {
     "orgaoSigla": "FUNDECT",
     "orgaoNome": "Fundação de Apoio ao Desenvolvimento do Ensino, Ciência e Tecnologia de Mato Grosso do Sul",
     "cartas": [
@@ -2134,8 +2355,8 @@
         "etapaPresencial": "-",
         "demandaMensal": 4.0,
         "demandaTexto": null,
-        "slug": null,
-        "urlServico": null
+        "slug": "atualizar-dados-bancarios-para-recebimento-de-bolsa11",
+        "urlServico": "https://www.ms.gov.br/ciencia-e-tecnologia/atualizar-dados-bancarios-para-recebimento-de-bolsa11"
       },
       {
         "id": "fundect-3",
@@ -2145,8 +2366,8 @@
         "etapaPresencial": "-",
         "demandaMensal": 0.0,
         "demandaTexto": null,
-        "slug": null,
-        "urlServico": null
+        "slug": "atualizar-dados-de-representantes-legais-de-instituicoes-parceiras122",
+        "urlServico": "https://www.ms.gov.br/ciencia-e-tecnologia/atualizar-dados-de-representantes-legais-de-instituicoes-parceiras122"
       },
       {
         "id": "fundect-4",
@@ -2156,8 +2377,8 @@
         "etapaPresencial": "-",
         "demandaMensal": null,
         "demandaTexto": "Não é possível estimar",
-        "slug": null,
-        "urlServico": null
+        "slug": "consultar-chamadas-publicas-da-fundect181",
+        "urlServico": "https://www.ms.gov.br/ciencia-e-tecnologia/consultar-chamadas-publicas-da-fundect181"
       },
       {
         "id": "fundect-5",
@@ -2167,8 +2388,8 @@
         "etapaPresencial": "Cidadão pode comparecer presencialmente na Fundect ou esclarecer dúvidas via e-mail, telefone e WPP institucional. Esclarecimento da dúvida.",
         "demandaMensal": 600.0,
         "demandaTexto": null,
-        "slug": null,
-        "urlServico": null
+        "slug": "esclarecer-duvidas-relacionadas-a-fundect126",
+        "urlServico": "https://www.ms.gov.br/ciencia-e-tecnologia/esclarecer-duvidas-relacionadas-a-fundect126"
       },
       {
         "id": "fundect-6",
@@ -2178,8 +2399,8 @@
         "etapaPresencial": "-",
         "demandaMensal": 0.0,
         "demandaTexto": null,
-        "slug": null,
-        "urlServico": null
+        "slug": "impugnar-edital-da-fundect23",
+        "urlServico": "https://www.ms.gov.br/ciencia-e-tecnologia/impugnar-edital-da-fundect23"
       },
       {
         "id": "fundect-7",
@@ -2189,8 +2410,8 @@
         "etapaPresencial": "-",
         "demandaMensal": 400.0,
         "demandaTexto": null,
-        "slug": null,
-        "urlServico": null
+        "slug": "prestar-contas-dos-recursos-recebidos60",
+        "urlServico": "https://www.ms.gov.br/ciencia-e-tecnologia/prestar-contas-dos-recursos-recebidos60"
       },
       {
         "id": "fundect-8",
@@ -2211,8 +2432,8 @@
         "etapaPresencial": "-",
         "demandaMensal": 2.0,
         "demandaTexto": null,
-        "slug": null,
-        "urlServico": null
+        "slug": "solicitar-prorrogacao-do-prazo-de-vigencia-de-projeto94",
+        "urlServico": "https://www.ms.gov.br/ciencia-e-tecnologia/solicitar-prorrogacao-do-prazo-de-vigencia-de-projeto94"
       },
       {
         "id": "fundect-10",
@@ -2222,8 +2443,8 @@
         "etapaPresencial": "-",
         "demandaMensal": 100.0,
         "demandaTexto": null,
-        "slug": null,
-        "urlServico": null
+        "slug": "solicitar-remanejamento-de-recursos34",
+        "urlServico": "https://www.ms.gov.br/ciencia-e-tecnologia/solicitar-remanejamento-de-recursos34"
       }
     ]
   },
@@ -2250,8 +2471,8 @@
         "etapaPresencial": "O ATENDIMENTO DA SOLICITAÇÃO É POR MEIO DE OFÍCIO (PROTOCOLO FÍSICO OU E-MAIL) E APROVADA A SOLICITAÇÃO, A FASE DE INCRIÇÃO É TOTALMENTE DIGITAL E AS CAPACITAÇÕES PODEM SER PRESENCIAIS OU ON-LINE.",
         "demandaMensal": null,
         "demandaTexto": "NÃO HÁ REGISTRO",
-        "slug": null,
-        "urlServico": null
+        "slug": "programa-de-formacao-e-capacitacao-em-educacao-fisica-atividade-fisica-para-a-saude-desporto-paradesporto-arbritagem-e-lazer100",
+        "urlServico": "https://www.ms.gov.br/esporte-e-lazer/programa-de-formacao-e-capacitacao-em-educacao-fisica-atividade-fisica-para-a-saude-desporto-paradesporto-arbritagem-e-lazer100"
       },
       {
         "id": "fundesporte-3",
@@ -2272,8 +2493,8 @@
         "etapaPresencial": "O ATENDIMENTO DA SOLICITAÇÃO É POR MEIO DE OFÍCIO (PROTOCOLO FÍSICO OU E-MAIL) E APROVADA A SOLICITAÇÃO, A FASE DE INCRIÇÃO É TOTALMENTE DIGITAL E AS CAPACITAÇÕES PODEM SER PRESENCIAIS OU ON-LINE.",
         "demandaMensal": null,
         "demandaTexto": "NÃO HÁ REGISTRO OFICIAL, MAS É UMA QUANTIDADE ALTA",
-        "slug": null,
-        "urlServico": null
+        "slug": "apoio-as-prefeituras-municipais137",
+        "urlServico": "https://www.ms.gov.br/administracao-publica/apoio-as-prefeituras-municipais137"
       },
       {
         "id": "fundesporte-5",
@@ -2434,7 +2655,7 @@
         "id": "funtrab-3",
         "titulo": "Cadastrar às vagas de emprego",
         "setor": "INTERMEDIAÇÃO DE EMPREGOS",
-        "nivel": 2,
+        "nivel": 1,
         "etapaPresencial": "Cadastramento",
         "demandaMensal": 1485.0,
         "demandaTexto": null,
@@ -2445,7 +2666,7 @@
         "id": "funtrab-4",
         "titulo": "Consultar vagas de emprego",
         "setor": "INTERMEDIAÇÃO DE EMPREGOS",
-        "nivel": 2,
+        "nivel": 4,
         "etapaPresencial": "Candidar a vaga",
         "demandaMensal": null,
         "demandaTexto": null,
@@ -2966,6 +3187,17 @@
       },
       {
         "id": "iagro-43",
+        "titulo": "Regularizar rebanho de caprino e ovino (anistia) serviço excluido",
+        "setor": "Divisão de Defesa Sanitária Animal",
+        "nivel": 4,
+        "etapaPresencial": "não tem etapa presencial",
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "iagro-44",
         "titulo": "Renovar credenciamento de responsável técnico para emissão de GTS",
         "setor": "Divisão de Defesa Sanitária Animal",
         "nivel": 4,
@@ -2976,7 +3208,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/renovar-credenciamento-de-responsavel-tecnico-para-emissao-de-gts165"
       },
       {
-        "id": "iagro-44",
+        "id": "iagro-45",
         "titulo": "Renovar registro de núcleo avícola",
         "setor": "Divisão de Defesa Sanitária Animal",
         "nivel": 3,
@@ -2987,7 +3219,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/renovar-o-registro-de-nucleos-avicolas67"
       },
       {
-        "id": "iagro-45",
+        "id": "iagro-46",
         "titulo": "Solicitar autorização para eventos com aglomeração de animais",
         "setor": "Divisão de Defesa Sanitária Animal",
         "nivel": 3,
@@ -2998,7 +3230,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/solicitar-autorizacao-para-realizacao-de-eventos-com-aglomeracao-de-animais194"
       },
       {
-        "id": "iagro-46",
+        "id": "iagro-47",
         "titulo": "Solicitar cadastro e recadastro de suinoculturas",
         "setor": "Divisão de Defesa Sanitária Animal",
         "nivel": 3,
@@ -3009,7 +3241,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/cadastrar-recadastrar-suinoculturas-tecnificadas-suinocultura-nao-tecnificada-de-substistencia-e-suinocultura-nao-tecnificada-de-comercio-local181"
       },
       {
-        "id": "iagro-47",
+        "id": "iagro-48",
         "titulo": "Solicitar pré-vistoria para instalação de núcleo avícola",
         "setor": "Divisão de Defesa Sanitária Animal",
         "nivel": 3,
@@ -3020,7 +3252,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/solicitacao-de-pre-vistoria-para-instalacao-de-estabelecimentos-avicolas50"
       },
       {
-        "id": "iagro-48",
+        "id": "iagro-49",
         "titulo": "Solicitar vistoria de sala de exame de MVH no PNCEBT",
         "setor": "Divisão de Defesa Sanitária Animal",
         "nivel": 3,
@@ -3031,7 +3263,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/solicitar-de-vistoria-de-sala-de-exame-de-mvh-no-pncebt3"
       },
       {
-        "id": "iagro-49",
+        "id": "iagro-50",
         "titulo": "Autorizar cultivos em unidades de pesquisa ou demonstrativa",
         "setor": "Divisão de Defesa Sanitária Vegetal",
         "nivel": 4,
@@ -3042,7 +3274,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/autorizacao-para-cultivos-em-unidades-de-pesquisa-ou-demonstrativa146"
       },
       {
-        "id": "iagro-50",
+        "id": "iagro-51",
         "titulo": "Cadastrar área com plantio florestal",
         "setor": "Divisão de Defesa Sanitária Vegetal",
         "nivel": 5,
@@ -3053,7 +3285,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/cadastrar-area-com-plantio-florestal62"
       },
       {
-        "id": "iagro-51",
+        "id": "iagro-52",
         "titulo": "Cadastrar área com produção de citros",
         "setor": "Divisão de Defesa Sanitária Vegetal",
         "nivel": 5,
@@ -3064,7 +3296,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/cadastro-de-area-de-producao-comercial-de-citros79"
       },
       {
-        "id": "iagro-52",
+        "id": "iagro-53",
         "titulo": "Cadastrar área de plantio de soja ou algodão",
         "setor": "Divisão de Defesa Sanitária Vegetal",
         "nivel": 5,
@@ -3075,7 +3307,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/cadastramento-de-area-de-plantio-de-soja177"
       },
       {
-        "id": "iagro-53",
+        "id": "iagro-54",
         "titulo": "Cadastrar profissional habilitado para cultivos e estabelecimentos de insumos agrícolas",
         "setor": "Divisão de Defesa Sanitária Vegetal",
         "nivel": 4,
@@ -3086,7 +3318,7 @@
         "urlServico": null
       },
       {
-        "id": "iagro-54",
+        "id": "iagro-55",
         "titulo": "Consultar ocorrências de ferrugem asiática da soja",
         "setor": "Divisão de Defesa Sanitária Vegetal",
         "nivel": 5,
@@ -3097,7 +3329,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/acesso-publico-notificacoes-de-ferrugem-asiatica-da-soja110"
       },
       {
-        "id": "iagro-55",
+        "id": "iagro-56",
         "titulo": "Emitir Certificado Fitossanitário de Origem (CFO) ou Certificado Fitossanitário de Origem Consolidado (CFOC)",
         "setor": "Divisão de Defesa Sanitária Vegetal",
         "nivel": 5,
@@ -3108,7 +3340,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/emitir-certificado-fitossanitario-de-origem-cfo-ou-certificado-fitossanitario-de-origem-consolidado-cfoc193"
       },
       {
-        "id": "iagro-56",
+        "id": "iagro-57",
         "titulo": "Emitir Permissão de Trânsito Vegetal (PTV)",
         "setor": "Divisão de Defesa Sanitária Vegetal",
         "nivel": 4,
@@ -3119,7 +3351,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/emitir-permissao-de-transito-vegetal-ptv84"
       },
       {
-        "id": "iagro-57",
+        "id": "iagro-58",
         "titulo": "Habilitar ou renovar responsável técnico para emissão de Certificado Fitossanitário de Origem (CFO) e Certificado Fitossanitário de Origem Consolidado (CFOC)",
         "setor": "Divisão de Defesa Sanitária Vegetal",
         "nivel": 4,
@@ -3130,7 +3362,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/habilitacaorenovacao-de-habilitacao-de-responsavel-tecnico-para-emissao-de-certificado-fitossanitario-de-origem-cfo-e-certificado-fitossanitario-de-origem-consolidado-cfoc62"
       },
       {
-        "id": "iagro-58",
+        "id": "iagro-59",
         "titulo": "Inscrever Unidade de Produção para emissão de Certificado Fitossanitário de Origem (CFO).",
         "setor": "Divisão de Defesa Sanitária Vegetal",
         "nivel": 4,
@@ -3141,18 +3373,18 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/inscricao-de-unidade-de-producao-para-emissao-de-certificado-fitossanitario-de-origem-cfo69"
       },
       {
-        "id": "iagro-59",
+        "id": "iagro-60",
         "titulo": "Inscrever Unidade de Produção para emissão de Certificado Fitossanitário de Origem Consolidada (CFOC).",
         "setor": "Divisão de Defesa Sanitária Vegetal",
         "nivel": 4,
         "etapaPresencial": "não tem etapa presencial",
         "demandaMensal": null,
         "demandaTexto": null,
-        "slug": "inscricao-de-unidade-de-producao-para-emissao-de-certificado-fitossanitario-de-origem-cfo100",
-        "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/inscricao-de-unidade-de-producao-para-emissao-de-certificado-fitossanitario-de-origem-cfo100"
+        "slug": null,
+        "urlServico": null
       },
       {
-        "id": "iagro-60",
+        "id": "iagro-61",
         "titulo": "Notificar Ferrugem Asiática da Soja",
         "setor": "Divisão de Defesa Sanitária Vegetal",
         "nivel": 5,
@@ -3163,7 +3395,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/notificar-ocorrencia-de-ferrugem-asiatica-da-soja160"
       },
       {
-        "id": "iagro-61",
+        "id": "iagro-62",
         "titulo": "Registrar estabelecimento comerciante de mudas cítricas",
         "setor": "Divisão de Defesa Sanitária Vegetal",
         "nivel": 3,
@@ -3174,7 +3406,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/cadastrar-estabelecimento-como-comerciante-de-mudas-citricas100"
       },
       {
-        "id": "iagro-62",
+        "id": "iagro-63",
         "titulo": "Registrar Relatório Semestral Fitossanitário de Área de Citros",
         "setor": "Divisão de Defesa Sanitária Vegetal",
         "nivel": 5,
@@ -3185,7 +3417,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/declarar-semestralmente-as-condicoes-fitossanitarias-da-area-de-citros-cadastrada16"
       },
       {
-        "id": "iagro-63",
+        "id": "iagro-64",
         "titulo": "Requerer autorização para aquisição/importação de mudas cítricas - estabelecimentos",
         "setor": "Divisão de Defesa Sanitária Vegetal",
         "nivel": 3,
@@ -3196,7 +3428,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/autorizacao-de-aquisicaoimportacao-de-mudas-citricas-para-estabelecimentos-registrados-na-iagro-como-comerciante-de-mudas-citricas135"
       },
       {
-        "id": "iagro-64",
+        "id": "iagro-65",
         "titulo": "Requerer a Manutenção da Unidade de Produção de Cultura Perene",
         "setor": "Divisão de Defesa Sanitária Vegetal",
         "nivel": 5,
@@ -3207,7 +3439,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/requerer-a-manutencao-da-unidade-de-producao-de-cultura-perene131"
       },
       {
-        "id": "iagro-65",
+        "id": "iagro-66",
         "titulo": "Requerer autorização para aquisição/importação e plantio de mudas cítricas",
         "setor": "Divisão de Defesa Sanitária Vegetal",
         "nivel": 3,
@@ -3218,7 +3450,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/autorizacao-de-aquisicaoimportacao-e-plantio-de-mudas-citricas-para-produtores-rurais138"
       },
       {
-        "id": "iagro-66",
+        "id": "iagro-67",
         "titulo": "Requerer Habilitação de Colheita em Unidade de Produção de Citros",
         "setor": "Divisão de Defesa Sanitária Vegetal",
         "nivel": 4,
@@ -3229,7 +3461,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/requerer-habilitacao-de-colheita-em-unidade-de-producao-de-citros186"
       },
       {
-        "id": "iagro-67",
+        "id": "iagro-68",
         "titulo": "Termo de Habilitação de colheita",
         "setor": "Divisão de Defesa Sanitária Vegetal",
         "nivel": 4,
@@ -3240,7 +3472,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/termo-de-habilitacao-de-colheita44"
       },
       {
-        "id": "iagro-68",
+        "id": "iagro-69",
         "titulo": "Participar do seminário socioeducativo área animal",
         "setor": "Divisão de Educação Sanitária",
         "nivel": 4,
@@ -3251,7 +3483,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/conceder-desconto-no-valor-do-auto-de-infracao-atraves-do-seminario-socioeducativo-facultativo95"
       },
       {
-        "id": "iagro-69",
+        "id": "iagro-70",
         "titulo": "Solicitar palestra para produtores e educadores",
         "setor": "Divisão de Educação Sanitária",
         "nivel": 4,
@@ -3262,7 +3494,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/ofertar-cursos-para-produtores-rurais-e-agricultura-familiar-palestras-e-capacitacao-a-professores-multiplicadores159"
       },
       {
-        "id": "iagro-70",
+        "id": "iagro-71",
         "titulo": "Solicitar participação em seminário socioeducativo da área vegetal",
         "setor": "Divisão de Educação Sanitária",
         "nivel": 2,
@@ -3273,7 +3505,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/assistir-seminario-socioeducativo-da-area-vegetal141"
       },
       {
-        "id": "iagro-71",
+        "id": "iagro-72",
         "titulo": "Notificar suspeita ou casos confirmados de doenças e/ou mortalidade de animais.",
         "setor": "Divisão de Epidemiologia",
         "nivel": 5,
@@ -3284,7 +3516,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/receber-e-atender-notificacoes-e-denuncias-de-suspeita-ou-ocorrencia-de-doencas-dos-animais104"
       },
       {
-        "id": "iagro-72",
+        "id": "iagro-73",
         "titulo": "Aderir ao PECOMS",
         "setor": "Divisão de Execução de Auto de Infração e Multa",
         "nivel": 5,
@@ -3295,7 +3527,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/requerimento-de-adesao-ao-pecoms-iagro7"
       },
       {
-        "id": "iagro-73",
+        "id": "iagro-74",
         "titulo": "Consultar Auto de Infração e Multa on-line",
         "setor": "Divisão de Execução de Auto de Infração e Multa",
         "nivel": 4,
@@ -3306,7 +3538,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/consultar-atraves-do-e-saniagro-modulo-aim-autos-de-infracao-existentes-ao-interessado143"
       },
       {
-        "id": "iagro-74",
+        "id": "iagro-75",
         "titulo": "Reemitir ou substituir DAEMS vencida",
         "setor": "Divisão de Execução de Contabilidade, Orçamento e Finanças",
         "nivel": 5,
@@ -3317,7 +3549,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/reemitir-ou-substituir-daems-vencida20"
       },
       {
-        "id": "iagro-75",
+        "id": "iagro-76",
         "titulo": "Solicitar ressarcimento de valor pelo Iagro",
         "setor": "Divisão de Execução de Contabilidade, Orçamento e Finanças",
         "nivel": 2,
@@ -3328,7 +3560,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/ressarcimento-de-valores40"
       },
       {
-        "id": "iagro-76",
+        "id": "iagro-77",
         "titulo": "Aderir ao PACPOA-MS",
         "setor": "Divisão de Inspeção de Produtos de Origem Animal",
         "nivel": 4,
@@ -3339,18 +3571,18 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/aderir-ao-pacpoa-ms41"
       },
       {
-        "id": "iagro-77",
+        "id": "iagro-78",
         "titulo": "Credenciar laboratório de alimentos e/ou água de abastecimento",
         "setor": "Divisão de Inspeção de Produtos de Origem Animal",
-        "nivel": 2,
-        "etapaPresencial": "Protocolar",
+        "nivel": 4,
+        "etapaPresencial": null,
         "demandaMensal": 1.0,
         "demandaTexto": null,
         "slug": "credenciamento-de-laboratorios-de-alimentos-eou-agua-de-abastecimento91",
         "urlServico": "https://www.ms.gov.br/empresa-industria-e-comercio/credenciamento-de-laboratorios-de-alimentos-eou-agua-de-abastecimento91"
       },
       {
-        "id": "iagro-78",
+        "id": "iagro-79",
         "titulo": "Denunciar locais ou produtos e subprodutos clandestinos de origem animal",
         "setor": "Divisão de Inspeção de Produtos de Origem Animal",
         "nivel": 4,
@@ -3361,10 +3593,10 @@
         "urlServico": "https://www.ms.gov.br/empresa-industria-e-comercio/atendimento-a-denuncias-sobre-locais-eou-produtos-e-subprodutos-clandestinos-de-origem-animal23"
       },
       {
-        "id": "iagro-79",
+        "id": "iagro-80",
         "titulo": "Obter selo arte",
         "setor": "Divisão de Inspeção de Produtos de Origem Animal",
-        "nivel": 2,
+        "nivel": 4,
         "etapaPresencial": "vistoria no local interessado pelo fiscal da IAGRO",
         "demandaMensal": 1.0,
         "demandaTexto": null,
@@ -3372,7 +3604,7 @@
         "urlServico": "https://www.ms.gov.br/empresa-industria-e-comercio/obtencao-do-selo-arte50"
       },
       {
-        "id": "iagro-80",
+        "id": "iagro-81",
         "titulo": "Realizar transferência do registro no Serviço de Inspeção Estadual (SIE)",
         "setor": "Divisão de Inspeção de Produtos de Origem Animal",
         "nivel": 4,
@@ -3383,7 +3615,7 @@
         "urlServico": "https://www.ms.gov.br/empresa-industria-e-comercio/transferencia-de-sie-alteracao-de-razao-social7"
       },
       {
-        "id": "iagro-81",
+        "id": "iagro-82",
         "titulo": "Registrar estabelecimento no serviço de inspeção estadual (SIE)",
         "setor": "Divisão de Inspeção de Produtos de Origem Animal",
         "nivel": 4,
@@ -3394,7 +3626,7 @@
         "urlServico": "https://www.ms.gov.br/empresa-industria-e-comercio/registro-de-estabelecimento-no-servico-de-inspecao-estadual-sie28"
       },
       {
-        "id": "iagro-82",
+        "id": "iagro-83",
         "titulo": "Registrar produtos de origem animal junto ao Serviço de Inspeção Estadual (SIE)",
         "setor": "Divisão de Inspeção de Produtos de Origem Animal",
         "nivel": 4,
@@ -3405,7 +3637,7 @@
         "urlServico": "https://www.ms.gov.br/empresa-industria-e-comercio/registro-de-produtos-no-sie4"
       },
       {
-        "id": "iagro-83",
+        "id": "iagro-84",
         "titulo": "Solicitar adesão ao sistema brasileiro de inspeção de produtos de origem animal (SISBI/POA)",
         "setor": "Divisão de Inspeção de Produtos de Origem Animal",
         "nivel": 4,
@@ -3416,7 +3648,7 @@
         "urlServico": "https://www.ms.gov.br/empresa-industria-e-comercio/insercao-de-estabelecimentos-no-sisbi87"
       },
       {
-        "id": "iagro-84",
+        "id": "iagro-85",
         "titulo": "Suspender ou cancelar registro junto ao Serviço de Inspeção Estadual - SIE a pedido",
         "setor": "Divisão de Inspeção de Produtos de Origem Animal",
         "nivel": 4,
@@ -3427,7 +3659,7 @@
         "urlServico": "https://www.ms.gov.br/empresa-industria-e-comercio/suspensao-ou-cancelamento-de-registro-a-pedido-da-industria118"
       },
       {
-        "id": "iagro-85",
+        "id": "iagro-86",
         "titulo": "Classificar produtos e subprodutos de origem vegetal",
         "setor": "Divisão de Inspeção e Classificação de Produtos de Origem Vegetal",
         "nivel": 3,
@@ -3438,7 +3670,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/classificacao-de-produtos-e-subprodutos-de-origem-vegetal46"
       },
       {
-        "id": "iagro-86",
+        "id": "iagro-87",
         "titulo": "Alterar registro de empresa comerciante de agrotóxico e prestador de serviço",
         "setor": "Divisão de Insumos e Serviços Agrícolas",
         "nivel": 4,
@@ -3449,7 +3681,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/alterar-registro-de-empresa-comerciante-de-agrotoxico-e-prestador-de-servico103"
       },
       {
-        "id": "iagro-87",
+        "id": "iagro-88",
         "titulo": "Cadastrar e alterar registro de produtos agrotóxicos",
         "setor": "Divisão de Insumos e Serviços Agrícolas",
         "nivel": 4,
@@ -3460,7 +3692,7 @@
         "urlServico": "https://www.ms.gov.br/empresa-industria-e-comercio/cadastrar-e-alterar-registro-de-produtos-agrotoxicos133"
       },
       {
-        "id": "iagro-88",
+        "id": "iagro-89",
         "titulo": "Cadastrar indústria produtos agrotóxicos no e-saniagro",
         "setor": "Divisão de Insumos e Serviços Agrícolas",
         "nivel": 4,
@@ -3471,7 +3703,7 @@
         "urlServico": null
       },
       {
-        "id": "iagro-89",
+        "id": "iagro-90",
         "titulo": "Cancelar o registro de estabelecimento comercial e prestador de serviço de agrotóxico",
         "setor": "Divisão de Insumos e Serviços Agrícolas",
         "nivel": 4,
@@ -3482,7 +3714,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/baixar-o-registro-de-estabelecimento-comercial-e-prestador-de-servico-de-agrotoxico141"
       },
       {
-        "id": "iagro-90",
+        "id": "iagro-91",
         "titulo": "Consultar produtos agrotóxicos",
         "setor": "Divisão de Insumos e Serviços Agrícolas",
         "nivel": 5,
@@ -3493,7 +3725,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/consulta-de-produtos-agrotoxicos114"
       },
       {
-        "id": "iagro-91",
+        "id": "iagro-92",
         "titulo": "Consultar relatório de fiscalização em comércio de agrotóxico",
         "setor": "Divisão de Insumos e Serviços Agrícolas",
         "nivel": 5,
@@ -3504,7 +3736,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/consultar-relatorio-de-fiscalizacao-em-comercio-de-agrotoxico99"
       },
       {
-        "id": "iagro-92",
+        "id": "iagro-93",
         "titulo": "Declarar a prestação de serviços de aplicação de agrotóxicos",
         "setor": "Divisão de Insumos e Serviços Agrícolas",
         "nivel": 4,
@@ -3515,7 +3747,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/declarar-a-prestacao-de-servicos-de-aplicacao-de-agrotoxicos162"
       },
       {
-        "id": "iagro-93",
+        "id": "iagro-94",
         "titulo": "Registrar empresa comerciante de agrotóxico e prestador de serviço",
         "setor": "Divisão de Insumos e Serviços Agrícolas",
         "nivel": 4,
@@ -3526,7 +3758,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/registrar-empresa-comerciante-de-agrotoxico-e-prestador-de-servico165"
       },
       {
-        "id": "iagro-94",
+        "id": "iagro-95",
         "titulo": "Regularizar estoque de agrotóxicos",
         "setor": "Divisão de Insumos e Serviços Agrícolas",
         "nivel": 3,
@@ -3537,7 +3769,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/regularizar-estoque-de-agrotoxicos163"
       },
       {
-        "id": "iagro-95",
+        "id": "iagro-96",
         "titulo": "Renovar registro de empresa comerciante de agrotóxico e prestador de serviço",
         "setor": "Divisão de Insumos e Serviços Agrícolas",
         "nivel": 4,
@@ -3548,7 +3780,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/registrar-empresas-comerciantes-de-agrotoxicos-e-prestadores-de-servicos63"
       },
       {
-        "id": "iagro-96",
+        "id": "iagro-97",
         "titulo": "Realizar exame de anemia infecciosa equina",
         "setor": "Divisão de Laboratório de Diagnósticos de Doenças de Animais",
         "nivel": 3,
@@ -3559,7 +3791,7 @@
         "urlServico": null
       },
       {
-        "id": "iagro-97",
+        "id": "iagro-98",
         "titulo": "Solicitar exame de doença de Aujeszky Realizar exame de Doença de Aujeszky",
         "setor": "Divisão de Laboratório de Diagnósticos de Doenças de Animais",
         "nivel": 3,
@@ -3570,7 +3802,7 @@
         "urlServico": null
       },
       {
-        "id": "iagro-98",
+        "id": "iagro-99",
         "titulo": "Solicitar exame de mormo Realizar exame de mormo",
         "setor": "Divisão de Laboratório de Diagnósticos de Doenças de Animais",
         "nivel": 3,
@@ -3581,7 +3813,7 @@
         "urlServico": null
       },
       {
-        "id": "iagro-99",
+        "id": "iagro-100",
         "titulo": "Solicitar exame de Peste Suína Africana Realizar exame de Peste Suína Africana",
         "setor": "Divisão de Laboratório de Diagnósticos de Doenças de Animais",
         "nivel": 3,
@@ -3592,7 +3824,7 @@
         "urlServico": null
       },
       {
-        "id": "iagro-100",
+        "id": "iagro-101",
         "titulo": "Solicitar exame de peste suína clássica Realizar exame de peste suína clássica",
         "setor": "Divisão de Laboratório de Diagnósticos de Doenças de Animais",
         "nivel": 3,
@@ -3603,7 +3835,7 @@
         "urlServico": null
       },
       {
-        "id": "iagro-101",
+        "id": "iagro-102",
         "titulo": "Solicitar exame de Síndrome Reprodutiva e Respiratória dos Suínos Realizar exame de Síndrome Reprodutiva e Respiratória dos Suínos",
         "setor": "Divisão de Laboratório de Diagnósticos de Doenças de Animais",
         "nivel": 3,
@@ -3614,7 +3846,7 @@
         "urlServico": null
       },
       {
-        "id": "iagro-102",
+        "id": "iagro-103",
         "titulo": "Solicitar exame de raiva",
         "setor": "Divisão de Laboratório de Diagnósticos de Doenças de Animais",
         "nivel": 3,
@@ -3625,7 +3857,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/diagnosticar-raiva126"
       },
       {
-        "id": "iagro-103",
+        "id": "iagro-104",
         "titulo": "Solicitar análise e reanálise de sementes",
         "setor": "Divisão de Laboratórios de Análises de Sementes Oficiais",
         "nivel": 3,
@@ -3636,7 +3868,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/analisar-sementes-de-vegetais-ou-de-partes-de-vegetais57"
       },
       {
-        "id": "iagro-104",
+        "id": "iagro-105",
         "titulo": "Consultar on line o trâmite das análises de solos e calcários",
         "setor": "Divisão de Laboratórios de Análises de Solos e Corretivos Agrícolas",
         "nivel": 5,
@@ -3647,7 +3879,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/consultar-online-o-tramite-das-analises-de-solos-e-calcarios16"
       },
       {
-        "id": "iagro-105",
+        "id": "iagro-106",
         "titulo": "Solicitar análise de amostra de calcário",
         "setor": "Divisão de Laboratórios de Análises de Solos e Corretivos Agrícolas",
         "nivel": 1,
@@ -3658,7 +3890,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/analisar-calcarios186"
       },
       {
-        "id": "iagro-106",
+        "id": "iagro-107",
         "titulo": "Solicitar análise de amostra de solo",
         "setor": "Divisão de Laboratórios de Análises de Solos e Corretivos Agrícolas",
         "nivel": 1,
@@ -3669,10 +3901,10 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/analisar-solos125"
       },
       {
-        "id": "iagro-107",
+        "id": "iagro-108",
         "titulo": "Consultar relatório de fiscalização em propriedade rural",
         "setor": "Divisão de Tecnologia da Informação e Comunicação",
-        "nivel": null,
+        "nivel": 4,
         "etapaPresencial": null,
         "demandaMensal": null,
         "demandaTexto": null,
@@ -3680,7 +3912,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/consultar-relatorio-de-fiscalizacao-em-propriedade-rural123"
       },
       {
-        "id": "iagro-108",
+        "id": "iagro-109",
         "titulo": "Cadastrar no aplicativo transportador",
         "setor": "Divisão de Trânsito Agropecuário",
         "nivel": 5,
@@ -3691,7 +3923,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/cadastro-e-utilizacao-do-app-transportador158"
       },
       {
-        "id": "iagro-109",
+        "id": "iagro-110",
         "titulo": "Consultar autenticidade de guia de trânsito animal - GTA",
         "setor": "Divisão de Trânsito Agropecuário",
         "nivel": 5,
@@ -3702,7 +3934,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/consultar-autenticidade-de-guia-de-transito-animal-gta77"
       },
       {
-        "id": "iagro-110",
+        "id": "iagro-111",
         "titulo": "Emitir Guia de Trânsito Animal (GTA)",
         "setor": "Divisão de Trânsito Agropecuário",
         "nivel": 5,
@@ -3713,7 +3945,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/emitir-guia-de-transito-animal-gta96"
       },
       {
-        "id": "iagro-111",
+        "id": "iagro-112",
         "titulo": "Solicitar cancelamento de GTA",
         "setor": "Divisão de Trânsito Agropecuário",
         "nivel": 2,
@@ -3724,7 +3956,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/solicitar-cancelamento-de-gta33"
       },
       {
-        "id": "iagro-112",
+        "id": "iagro-113",
         "titulo": "Utilizar o APP Transportador",
         "setor": "Divisão de Trânsito Agropecuário",
         "nivel": 5,
@@ -3735,7 +3967,7 @@
         "urlServico": "https://www.ms.gov.br/agropecuaria-e-vida-rural/utilizar-o-app-transportador189"
       },
       {
-        "id": "iagro-113",
+        "id": "iagro-114",
         "titulo": "Consultar informações de fichas habilitadas novo - sera inserido na carta",
         "setor": "Divisao de Cadastro",
         "nivel": 5,
@@ -3746,7 +3978,7 @@
         "urlServico": null
       },
       {
-        "id": "iagro-114",
+        "id": "iagro-115",
         "titulo": "Consultar profissionais habilitados novo - sera inserido na carta",
         "setor": null,
         "nivel": 5,
@@ -3757,7 +3989,7 @@
         "urlServico": null
       },
       {
-        "id": "iagro-115",
+        "id": "iagro-116",
         "titulo": "Solicitar cópia de Auto de Infração e Multa por e-mail. (Novo serviço - Será inserido na Carta)",
         "setor": "Divisão de Execução de Auto de Infração e Multa",
         "nivel": 5,
@@ -3768,7 +4000,7 @@
         "urlServico": null
       },
       {
-        "id": "iagro-116",
+        "id": "iagro-117",
         "titulo": "Juntar Defesa Administrativa em 1ª Instância e Recurso em 2ª Instância. (Novo serviço - Será inserido na Carta)",
         "setor": "Divisão de Execução de Auto de Infração e Multa",
         "nivel": 5,
@@ -3803,8 +4035,8 @@
         "etapaPresencial": null,
         "demandaMensal": null,
         "demandaTexto": null,
-        "slug": "realizar-consulta-de-processos2",
-        "urlServico": "https://www.ms.gov.br/meio-ambiente/realizar-consulta-de-processos2"
+        "slug": null,
+        "urlServico": null
       },
       {
         "id": "imasul-3",
@@ -3990,8 +4222,8 @@
         "etapaPresencial": null,
         "demandaMensal": 5500.0,
         "demandaTexto": null,
-        "slug": "emissao-de-autorizacoes-ambientais-para-a-pesca-amadora116",
-        "urlServico": "https://www.ms.gov.br/meio-ambiente/emissao-de-autorizacoes-ambientais-para-a-pesca-amadora116"
+        "slug": null,
+        "urlServico": null
       },
       {
         "id": "imasul-20",
@@ -4034,8 +4266,8 @@
         "etapaPresencial": "As Autorizações são expedidas em papel e enviadas pelo correio ou entregues pessoalmente",
         "demandaMensal": 250.0,
         "demandaTexto": null,
-        "slug": "emissao-de-autorizacoes-ambientais-para-a-pesca-profissional86",
-        "urlServico": "https://www.ms.gov.br/meio-ambiente/emissao-de-autorizacoes-ambientais-para-a-pesca-profissional86"
+        "slug": null,
+        "urlServico": null
       },
       {
         "id": "imasul-24",
@@ -4096,8 +4328,8 @@
         "id": "imasul-29",
         "titulo": "Solicitar de criação (ou ampliação) de RPPN",
         "setor": "Gerência de Unidades de Conservação",
-        "nivel": 3,
-        "etapaPresencial": "visita in locus",
+        "nivel": 4,
+        "etapaPresencial": null,
         "demandaMensal": null,
         "demandaTexto": null,
         "slug": "solicitar-de-criacao-ou-ampliacao-de-rppn155",
@@ -4129,7 +4361,7 @@
         "id": "imasul-32",
         "titulo": "Solicitar realização de atividade acadêmica e outros usos nos Parques Estaduais",
         "setor": "Gerência de Unidades de Conservação",
-        "nivel": 2,
+        "nivel": 4,
         "etapaPresencial": null,
         "demandaMensal": null,
         "demandaTexto": null,
@@ -4140,7 +4372,7 @@
         "id": "imasul-33",
         "titulo": "Descentralizar o licenciamento ambiental",
         "setor": "Unidade de Municipalização e Gestão Ambiental",
-        "nivel": 2,
+        "nivel": 4,
         "etapaPresencial": null,
         "demandaMensal": null,
         "demandaTexto": null,
@@ -4326,8 +4558,8 @@
         "etapaPresencial": null,
         "demandaMensal": 1468.0,
         "demandaTexto": null,
-        "slug": "registrar-abertura-de-empresa14",
-        "urlServico": "https://www.ms.gov.br/empresa-industria-e-comercio/registrar-abertura-de-empresa14"
+        "slug": null,
+        "urlServico": null
       },
       {
         "id": "jucems-3",
@@ -4436,8 +4668,8 @@
         "etapaPresencial": null,
         "demandaMensal": 4194.0,
         "demandaTexto": null,
-        "slug": "validar-documentos163",
-        "urlServico": "https://www.ms.gov.br/empresa-industria-e-comercio/validar-documentos163"
+        "slug": "validar-documentos144",
+        "urlServico": "https://www.ms.gov.br/empresa-industria-e-comercio/validar-documentos144"
       },
       {
         "id": "jucems-13",
@@ -4524,6 +4756,17 @@
       },
       {
         "id": "pcms-6",
+        "titulo": "Registrar pedido de acesso à informação",
+        "setor": "OUVIDORIA",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": 19.0,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "pcms-7",
         "titulo": "Solicitar vista ou cópia de autos",
         "setor": "DGPC",
         "nivel": 4,
@@ -4534,7 +4777,7 @@
         "urlServico": null
       },
       {
-        "id": "pcms-7",
+        "id": "pcms-8",
         "titulo": "Registrar ocorrência envolvendo Violência Doméstica e Familiar contra a mulher",
         "setor": "DEAM",
         "nivel": 0,
@@ -4545,7 +4788,7 @@
         "urlServico": null
       },
       {
-        "id": "pcms-8",
+        "id": "pcms-9",
         "titulo": "Solicitar Alvará de Funcionamento de estabelecimento comercial",
         "setor": "DEOPS",
         "nivel": 1,
@@ -4556,7 +4799,7 @@
         "urlServico": null
       },
       {
-        "id": "pcms-9",
+        "id": "pcms-10",
         "titulo": "Solicitar Medida Protetiva",
         "setor": "DEAM",
         "nivel": 4,
@@ -4567,7 +4810,7 @@
         "urlServico": null
       },
       {
-        "id": "pcms-10",
+        "id": "pcms-11",
         "titulo": "Disque 100",
         "setor": "OUVIDORIA",
         "nivel": 4,
@@ -4591,14 +4834,14 @@
         "etapaPresencial": "A parte presencial diz respeito ao contato telefônico, pois é necessário a coleta de informação do usuário",
         "demandaMensal": 40000.0,
         "demandaTexto": null,
-        "slug": "01-servico-de-emergencia-e-urgencia-190141",
-        "urlServico": "https://www.ms.gov.br/seguranca/01-servico-de-emergencia-e-urgencia-190141"
+        "slug": null,
+        "urlServico": null
       },
       {
         "id": "pmms-2",
         "titulo": "Policiamento Rural – Guardião da vida, do Progresso e da Segurança no Campo",
         "setor": "Patrulha Rural - Proteção de vidas no campo",
-        "nivel": 3,
+        "nivel": 2,
         "etapaPresencial": null,
         "demandaMensal": null,
         "demandaTexto": null,
@@ -4624,8 +4867,8 @@
         "etapaPresencial": "Não há etapa presencial obrigatória. Entretanto, muitos cidadãos comparecem à Seção ROST/BPMTRAN relatando dificuldades para realizar o registro. Para auxiliá-los, são disponibilizados dois computadores, e um policial militar presta orientações sobre como proceder para efetuar o registro.",
         "demandaMensal": 950.0,
         "demandaTexto": null,
-        "slug": "051-boletim-on-line-de-acidente-de-transito-atendimento-sem-vitimas170",
-        "urlServico": "https://www.ms.gov.br/seguranca/051-boletim-on-line-de-acidente-de-transito-atendimento-sem-vitimas170"
+        "slug": null,
+        "urlServico": null
       },
       {
         "id": "pmms-5",
@@ -4756,14 +4999,14 @@
       },
       {
         "id": "sad-2",
-        "titulo": "Solicitar peticionamento processual",
+        "titulo": "Consultar Processos",
         "setor": "Serviços de Protocolos",
-        "nivel": 3,
-        "etapaPresencial": "Petição de amostra de documentos e objetos que não estejam digitalizados",
-        "demandaMensal": 250.0,
-        "demandaTexto": null,
-        "slug": "solicitar-peticionamento-processual90",
-        "urlServico": "https://www.ms.gov.br/administracao-publica/solicitar-peticionamento-processual90"
+        "nivel": 2,
+        "etapaPresencial": "Em caso de processo que não foram digitalizados o usuário precisa realizar a petição e colher essas informações presencialmente com a equipe da DIPAR onde ele pode solicitar Cópia ou acessar o processo na integra",
+        "demandaMensal": null,
+        "demandaTexto": "Verificar acesso no site: https://e-ms.ms.gov.br/#/UIVII/public/consultar-solicitacao",
+        "slug": "consultar-processos16",
+        "urlServico": "https://www.ms.gov.br/administracao-publica/consultar-processos16"
       },
       {
         "id": "sad-3",
@@ -4795,8 +5038,8 @@
         "etapaPresencial": null,
         "demandaMensal": null,
         "demandaTexto": null,
-        "slug": null,
-        "urlServico": null
+        "slug": "intencao-de-registro-de-preco-irp2",
+        "urlServico": "https://www.ms.gov.br/administracao-publica/intencao-de-registro-de-preco-irp2"
       },
       {
         "id": "sad-6",
@@ -4960,8 +5203,8 @@
         "etapaPresencial": "prova escrita objetiva, psicotecnico, exame de saude, TAF, heteroidentificacao. Etapas do processo administrativo dstao em fase de digitalização pelo e-concursos",
         "demandaMensal": 4504.0,
         "demandaTexto": null,
-        "slug": null,
-        "urlServico": null
+        "slug": "selecao-e-ingresso-de-pessoal-por-meio-de-concursos-publicos-processos-seletivos-internos-e-processos-seletivos-simplificados149",
+        "urlServico": "https://www.ms.gov.br/administracao-publica/selecao-e-ingresso-de-pessoal-por-meio-de-concursos-publicos-processos-seletivos-internos-e-processos-seletivos-simplificados149"
       },
       {
         "id": "sad-21",
@@ -4971,8 +5214,8 @@
         "etapaPresencial": null,
         "demandaMensal": null,
         "demandaTexto": null,
-        "slug": null,
-        "urlServico": null
+        "slug": "participar-de-processos-seletivos26",
+        "urlServico": "https://www.ms.gov.br/administracao-publica/participar-de-processos-seletivos26"
       },
       {
         "id": "sad-22",
@@ -5010,6 +5253,265 @@
     ]
   },
   {
+    "orgaoSigla": "SEAD",
+    "orgaoNome": "Secretaria de Estado de Assistência Social e Direitos Humanos",
+    "cartas": [
+      {
+        "id": "sead-1",
+        "titulo": "Solicitar atendimento no Procon/MS",
+        "setor": "Procon",
+        "nivel": 4,
+        "etapaPresencial": "A etapa presencial é facultada ao consumidor, pois até mesmo a conciliação pode ser realizada de forma on-line.",
+        "demandaMensal": 1175.0,
+        "demandaTexto": null,
+        "slug": "solicitar-atendimento-no-proconms97",
+        "urlServico": "https://www.ms.gov.br/direitos-e-cidadania/solicitar-atendimento-no-proconms97"
+      },
+      {
+        "id": "sead-2",
+        "titulo": "Solicitar bloqueio de ligação de telemarketing",
+        "setor": "Procon",
+        "nivel": 4,
+        "etapaPresencial": "Fichas de atendimento são processadas por servidores a fim de assegurar o cumprimento das medidas previstas em legislação, antes da inserção dos dados na solução E-Procon.",
+        "demandaMensal": 13.0,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "sead-3",
+        "titulo": "Solicitar fiscalização Procon/MS",
+        "setor": "Procon",
+        "nivel": 4,
+        "etapaPresencial": "A etapa presencial pode ser requerida pelo consumidor. Esta também ocorre quando da fiscalização in loco realizada por servidores do Procon Mato Grosso do Sul.",
+        "demandaMensal": 75.0,
+        "demandaTexto": null,
+        "slug": "solicitar-fiscalizacao-proconms179",
+        "urlServico": "https://www.ms.gov.br/direitos-e-cidadania/solicitar-fiscalizacao-proconms179"
+      },
+      {
+        "id": "sead-4",
+        "titulo": "Solicitar orientação Procon/MS",
+        "setor": "Procon",
+        "nivel": 4,
+        "etapaPresencial": "A etapa presencial é facultada ao consumidor ou fornecedor, uma vez que todo o processo pode ser realizado de forma on-line.",
+        "demandaMensal": 937.0,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "sead-5",
+        "titulo": "Denunciar violação de direitos humanos pelo Disque 100",
+        "setor": "SUPDH",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": 400.0,
+        "demandaTexto": null,
+        "slug": "disque-direitos-humanos69",
+        "urlServico": "https://www.ms.gov.br/direitos-e-cidadania/disque-direitos-humanos69"
+      },
+      {
+        "id": "sead-6",
+        "titulo": "Solicitar apoio e orientação às organizações da sociedade civil",
+        "setor": "SUTES",
+        "nivel": 3,
+        "etapaPresencial": null,
+        "demandaMensal": 30.0,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "sead-7",
+        "titulo": "Solicitar atendimento a pessoas em situação de violação de direitos",
+        "setor": "SUPDH",
+        "nivel": 3,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": "Sem quantitativo",
+        "slug": "solicitacao-de-atendimento-relacionado-a-direitos-humanos61",
+        "urlServico": "https://www.ms.gov.br/direitos-e-cidadania/solicitacao-de-atendimento-relacionado-a-direitos-humanos61"
+      },
+      {
+        "id": "sead-8",
+        "titulo": "Solicitar atendimento pelo Programa Direitos Humanos em Ação",
+        "setor": "SUPDH",
+        "nivel": 3,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": "Sem quantitativo",
+        "slug": "solicitacao-do-programa-direitos-humanos-em-acao171",
+        "urlServico": "https://www.ms.gov.br/direitos-e-cidadania/solicitacao-do-programa-direitos-humanos-em-acao171"
+      },
+      {
+        "id": "sead-9",
+        "titulo": "Solicitar capacitação para conselheiros tutelares e municipais dos direitos da criança e do adolescente",
+        "setor": "SUPDH",
+        "nivel": 3,
+        "etapaPresencial": null,
+        "demandaMensal": 200.0,
+        "demandaTexto": null,
+        "slug": "solicitacao-de-apoio-para-conselheiros-tutelares-e-municipais-dos-direitos-da-crianca-e-do-adolescente149",
+        "urlServico": "https://www.ms.gov.br/direitos-e-cidadania/solicitacao-de-apoio-para-conselheiros-tutelares-e-municipais-dos-direitos-da-crianca-e-do-adolescente149"
+      },
+      {
+        "id": "sead-10",
+        "titulo": "Solicitar emissão de certidão de nascimento e documentos básicos",
+        "setor": "SUPDH",
+        "nivel": 3,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": "Sem quantitativo",
+        "slug": "solicitar-emissao-de-certidao-de-nascimento-e-documentos-basicos152",
+        "urlServico": "https://www.ms.gov.br/direitos-e-cidadania/solicitar-emissao-de-certidao-de-nascimento-e-documentos-basicos152"
+      },
+      {
+        "id": "sead-11",
+        "titulo": "Solicite una cita para la regularización de su estatus migratorio",
+        "setor": "SUPDH",
+        "nivel": 3,
+        "etapaPresencial": null,
+        "demandaMensal": 200.0,
+        "demandaTexto": null,
+        "slug": "solicite-una-cita-para-la-regularizacion-de-su-estatus-migratorio127",
+        "urlServico": "https://www.ms.gov.br/direitos-e-cidadania/solicite-una-cita-para-la-regularizacion-de-su-estatus-migratorio127"
+      },
+      {
+        "id": "sead-12",
+        "titulo": "Acessar cursos da Escola do SUAS/MS",
+        "setor": "SUPAS",
+        "nivel": 4,
+        "etapaPresencial": "A inscrição é feita online, pelo portal da Escola de Governo de MS. A equipe da Escola do SUAS realiza manualmente a divulgação das ofertas no site da Escola e [completar: homologação das inscrições / acompanhamento dos inscritos / emissão de certificados, conforme o caso].",
+        "demandaMensal": 323.0,
+        "demandaTexto": null,
+        "slug": "solicitacao-de-cursos-na-escola-do-suas-ms60",
+        "urlServico": "https://www.ms.gov.br/assistencia-social/solicitacao-de-cursos-na-escola-do-suas-ms60"
+      },
+      {
+        "id": "sead-13",
+        "titulo": "Emitir, no formato digital, a Carteira de Identificação da Pessoa com Transtorno do Espectro Autista",
+        "setor": "SUPAS",
+        "nivel": 4,
+        "etapaPresencial": "não há",
+        "demandaMensal": 650.0,
+        "demandaTexto": null,
+        "slug": "emitir-no-formato-digital-a-carteira-de-identificacao-da-pessoa-com-transtorno-do-espectro-autista63",
+        "urlServico": "https://www.ms.gov.br/assistencia-social/emitir-no-formato-digital-a-carteira-de-identificacao-da-pessoa-com-transtorno-do-espectro-autista63"
+      },
+      {
+        "id": "sead-14",
+        "titulo": "Solicitar acolhimento institucional para mulheres vítimas de violência doméstica",
+        "setor": "SUPAS",
+        "nivel": 3,
+        "etapaPresencial": "Busca ativa da mulher e de seus filhos para encaminhamento ao acolhimento, a partir das portas de entrada da rede de atendimento: Casa da Mulher Brasileira (CMB) ou Centro Especializado de Atendimento à Mulher, à Criança e ao Adolescente em Situação de Violência (CEAMCA).",
+        "demandaMensal": 3.0,
+        "demandaTexto": null,
+        "slug": "solicitacao-de-abrigo-para-mulheres-vitimas-de-violencia-domestica-em-risco-de-morte48",
+        "urlServico": "https://www.ms.gov.br/assistencia-social/solicitacao-de-abrigo-para-mulheres-vitimas-de-violencia-domestica-em-risco-de-morte48"
+      },
+      {
+        "id": "sead-15",
+        "titulo": "Solicitar acolhimento em residências inclusivas regionalizadas para adultos com deficiência",
+        "setor": "SUPAS",
+        "nivel": 3,
+        "etapaPresencial": "Visita Técnica para análise de perfil e emissão de Relatórios",
+        "demandaMensal": 3.0,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "sead-16",
+        "titulo": "Solicitar carteira do Passe Livre Intermunicipal",
+        "setor": "SUPAS",
+        "nivel": 4,
+        "etapaPresencial": "Requerente precisa comparecer ao CRAS para fornecer seus dados pessoais para serem inseridos no SGPLI - Sistema de Gestão do Passe Livre Intermunicipal.",
+        "demandaMensal": 2131.0,
+        "demandaTexto": null,
+        "slug": "solicitacao-de-passe-livre-intermunicipal62",
+        "urlServico": "https://www.ms.gov.br/assistencia-social/solicitacao-de-passe-livre-intermunicipal62"
+      },
+      {
+        "id": "sead-17",
+        "titulo": "Solicitar inclusão no Programa Cuidar de Quem Cuida",
+        "setor": "SUPES",
+        "nivel": 3,
+        "etapaPresencial": "Visita na residência",
+        "demandaMensal": 89.0,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "sead-18",
+        "titulo": "Solicitar inclusão no Programa Mais Social",
+        "setor": "SUMAIS",
+        "nivel": 2,
+        "etapaPresencial": "Levar documentação presencialmente",
+        "demandaMensal": 2015.0,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "sead-19",
+        "titulo": "Solicitar inscrição no programa Energia Social: Conta de Luz Zero",
+        "setor": "SUPES",
+        "nivel": 4,
+        "etapaPresencial": "não existe",
+        "demandaMensal": 180.0,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "sead-20",
+        "titulo": "Solicitar o benefício do MS Supera",
+        "setor": "SUPES",
+        "nivel": null,
+        "etapaPresencial": null,
+        "demandaMensal": 6094.0,
+        "demandaTexto": null,
+        "slug": "programa-ms-supera157",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/programa-ms-supera157"
+      },
+      {
+        "id": "sead-21",
+        "titulo": "Solicitar pré-cadastro no Programa Criança na Creche",
+        "setor": "SUMAIS",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": 35.0,
+        "demandaTexto": null,
+        "slug": "solicitar-pre-cadastro-no-programa-crianca-na-creche36",
+        "urlServico": "https://www.ms.gov.br/assistencia-social/solicitar-pre-cadastro-no-programa-crianca-na-creche36"
+      },
+      {
+        "id": "sead-22",
+        "titulo": "Consultar endereço da CRAS em Mato Grosso do Sul",
+        "setor": "SUPAS",
+        "nivel": 4,
+        "etapaPresencial": "não se aplica",
+        "demandaMensal": null,
+        "demandaTexto": "não se aplica",
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "sead-23",
+        "titulo": "Consultar carteira do Passe livre Intermunicipal",
+        "setor": "SUPAS",
+        "nivel": 4,
+        "etapaPresencial": "não se aplica",
+        "demandaMensal": 1.0,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      }
+    ]
+  },
+  {
     "orgaoSigla": "SEC",
     "orgaoNome": "Secretaria de Estado da Cidadania",
     "cartas": [
@@ -5019,7 +5521,7 @@
         "setor": "Centro Especializado de Atendimento à Mulher, à Criança e ao Adolescente em Situação de Violência",
         "nivel": 1,
         "etapaPresencial": "O atendimento no CEAMCA pode ser agendado previamente pela usuária por meio do WhatsApp ou telefone ou realizado presencialmente, com procura direta à unidade, sem necessidade de agendamento prévio.",
-        "demandaMensal": 0.0,
+        "demandaMensal": 80.0,
         "demandaTexto": null,
         "slug": "solicitar-atendimento-pelo-centro-especializado-de-atendimento-a-mulher-ceam181",
         "urlServico": "https://www.ms.gov.br/direitos-e-cidadania/solicitar-atendimento-pelo-centro-especializado-de-atendimento-a-mulher-ceam181"
@@ -5030,7 +5532,7 @@
         "setor": "Subsecretaria de Políticas Públicas para Assuntos Comunitários",
         "nivel": 1,
         "etapaPresencial": "Na Carta de Serviços, o cidadão manifesta seu interesse pelo serviço desejado. A partir dessa manifestação, a equipe da Subsecretaria de Assuntos Comunitários entra em contato para orientar o cidadão e dar continuidade ao atendimento.",
-        "demandaMensal": null,
+        "demandaMensal": 2.0,
         "demandaTexto": null,
         "slug": "orientacao-tecnica-para-a-criacao-e-fortalecimento-de-associacoes-e-cooperativas-comunitarias154",
         "urlServico": "https://www.ms.gov.br/direitos-e-cidadania/orientacao-tecnica-para-a-criacao-e-fortalecimento-de-associacoes-e-cooperativas-comunitarias154"
@@ -5052,7 +5554,7 @@
         "setor": "Subsecretaria de Políticas Públicas para População LGBTQIA+",
         "nivel": 1,
         "etapaPresencial": "Todo o atendimento",
-        "demandaMensal": null,
+        "demandaMensal": 139.0,
         "demandaTexto": null,
         "slug": "solicitar-atendimento-pelo-centro-de-referencia-em-direitos-humanos-de-prevencao-e-combate-a-homofobia-centrho132",
         "urlServico": "https://www.ms.gov.br/direitos-e-cidadania/solicitar-atendimento-pelo-centro-de-referencia-em-direitos-humanos-de-prevencao-e-combate-a-homofobia-centrho132"
@@ -5063,7 +5565,7 @@
         "setor": "Subsecretaria de Políticas Públicas para População LGBTQIA+",
         "nivel": 2,
         "etapaPresencial": "Retirada da CNS",
-        "demandaMensal": null,
+        "demandaMensal": 4.0,
         "demandaTexto": null,
         "slug": "solicitar-carteira-de-identificacao-por-nome-social-cns171",
         "urlServico": "https://www.ms.gov.br/direitos-e-cidadania/solicitar-carteira-de-identificacao-por-nome-social-cns171"
@@ -5074,76 +5576,21 @@
         "setor": "Subsecretaria de Políticas Públicas para População LGBTQIA+",
         "nivel": 5,
         "etapaPresencial": null,
-        "demandaMensal": null,
+        "demandaMensal": 1.0,
         "demandaTexto": null,
         "slug": "orientacao-para-retificacao-do-nome-no-registro-civil39",
         "urlServico": "https://www.ms.gov.br/assistencia-social/orientacao-para-retificacao-do-nome-no-registro-civil39"
       },
       {
         "id": "sec-7",
-        "titulo": "Solicitar pedido de vista e cópia",
-        "setor": "Unidade de Protocolo da SEC",
-        "nivel": 2,
-        "etapaPresencial": "Protocolo presencial na SEC",
-        "demandaMensal": null,
-        "demandaTexto": null,
-        "slug": "solicitar-pedido-de-vista-e-copia76",
-        "urlServico": "https://www.ms.gov.br/administracao-publica/solicitar-pedido-de-vista-e-copia76"
-      },
-      {
-        "id": "sec-8",
-        "titulo": "Solicitar peticionamento processual",
-        "setor": "Unidade de Protocolo da SEC",
-        "nivel": 3,
-        "etapaPresencial": "Análise da assessoria de gabinete sec",
-        "demandaMensal": null,
-        "demandaTexto": null,
-        "slug": "solicitar-peticionamento-processual140",
-        "urlServico": "https://www.ms.gov.br/administracao-publica/solicitar-peticionamento-processual140"
-      },
-      {
-        "id": "sec-9",
         "titulo": "Central de Orientação à Cidadania e Gestão Pública",
         "setor": "Unidade Setorial/Seccional de Controle Interno",
         "nivel": 1,
         "etapaPresencial": "O atendimento presencial é realizado por meio de reuniões com equipes técnicas, principalmente de prefeituras municipais, para prestar orientações sobre a adesão aos programas e projetos da Secretaria de Estado da Cidadania (SEC), bem como sobre os procedimentos necessários para sua implementação e execução nos municípios.",
-        "demandaMensal": null,
+        "demandaMensal": 0.0,
         "demandaTexto": null,
         "slug": "central-de-orientacao-a-cidadania-e-gestao-publica181",
         "urlServico": "https://www.ms.gov.br/administracao-publica/central-de-orientacao-a-cidadania-e-gestao-publica181"
-      },
-      {
-        "id": "sec-10",
-        "titulo": "Fazer pedido de acesso à informação",
-        "setor": "Unidade Setorial/Seccional de Controle Interno",
-        "nivel": 4,
-        "etapaPresencial": "Unidade de Controle Interno avalia a solicitação e responde o usuário.",
-        "demandaMensal": null,
-        "demandaTexto": null,
-        "slug": "pedido-de-acesso-a-informacao46",
-        "urlServico": "https://www.ms.gov.br/comunicacao-e-transparencia/pedido-de-acesso-a-informacao46"
-      },
-      {
-        "id": "sec-11",
-        "titulo": "Registrar denúncia",
-        "setor": "Unidade Setorial/Seccional de Controle Interno",
-        "nivel": 4,
-        "etapaPresencial": "Unidade de Controle Interno avalia a denuncia e responde o usuário.",
-        "demandaMensal": null,
-        "demandaTexto": null,
-        "slug": "registrar-denuncia148",
-        "urlServico": "https://www.ms.gov.br/comunicacao-e-transparencia/registrar-denuncia148"
-      },
-      {
-        "id": "sec-12",
-        "titulo": "Registrar reclamação, solicitação, sugestão e elogio",
-        "setor": "Unidade Setorial/Seccional de Controle Interno",
-        "nivel": 4,
-        "etapaPresencial": "Unidade de Controle Interno avalia a solicitação e responde o usuário.",
-        "demandaMensal": null,
-        "demandaTexto": null,
-        "slug": "registrar-reclamacao-solicitacao-sugestao-e-elogio143",
-        "urlServico": "https://www.ms.gov.br/comunicacao-e-transparencia/registrar-reclamacao-solicitacao-sugestao-e-elogio143"
       }
     ]
   },
@@ -5500,8 +5947,8 @@
         "etapaPresencial": null,
         "demandaMensal": null,
         "demandaTexto": "Variável e sazonal, com maior demanda nos períodos definidos no calendário anual de matrícula.",
-        "slug": "oferta-da-educacao-do-campo148",
-        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/oferta-da-educacao-do-campo148"
+        "slug": null,
+        "urlServico": null
       },
       {
         "id": "sed-33",
@@ -5573,7 +6020,7 @@
         "id": "sed-39",
         "titulo": "Solicitar a verificação de vida escolar e autenticidade de documentos escolares de estudantes do sistema de ensino de Mato Grosso do Sul",
         "setor": "Coordenadoria de Normatização Educacional",
-        "nivel": null,
+        "nivel": 4,
         "etapaPresencial": null,
         "demandaMensal": null,
         "demandaTexto": "Variável e sazonal",
@@ -5595,7 +6042,7 @@
         "id": "sed-41",
         "titulo": "Participar dos projetos do programa MS desporto escolar PRODESC – treinamento desportivo",
         "setor": "Núcleo de Esportes",
-        "nivel": null,
+        "nivel": 3,
         "etapaPresencial": null,
         "demandaMensal": null,
         "demandaTexto": null,
@@ -5610,8 +6057,8 @@
         "etapaPresencial": "NÃO HÁ ETAPA PRESENCIAL",
         "demandaMensal": 113.0,
         "demandaTexto": null,
-        "slug": "emitir-no-formato-digital-a-carteira-de-identificacao-estudantil-de-mato-grosso-do-sul75",
-        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/emitir-no-formato-digital-a-carteira-de-identificacao-estudantil-de-mato-grosso-do-sul75"
+        "slug": null,
+        "urlServico": null
       },
       {
         "id": "sed-43",
@@ -6485,8 +6932,8 @@
         "etapaPresencial": null,
         "demandaMensal": 0.2,
         "demandaTexto": null,
-        "slug": "icms-homologacao-de-transferencia-de-credito-realizada-por-distribuidora-de-combustiveis70",
-        "urlServico": "https://www.ms.gov.br/empresa-industria-e-comercio/icms-homologacao-de-transferencia-de-credito-realizada-por-distribuidora-de-combustiveis70"
+        "slug": null,
+        "urlServico": null
       },
       {
         "id": "sefaz-77",
@@ -6969,8 +7416,8 @@
         "etapaPresencial": null,
         "demandaMensal": 0.3,
         "demandaTexto": null,
-        "slug": "icms-isencao-na-aquisicao-de-motocicleta-nova-para-mototaxista-ou-moto-entregador86",
-        "urlServico": "https://www.ms.gov.br/financas-e-impostos/icms-isencao-na-aquisicao-de-motocicleta-nova-para-mototaxista-ou-moto-entregador86"
+        "slug": null,
+        "urlServico": null
       },
       {
         "id": "sefaz-121",
@@ -6991,8 +7438,8 @@
         "etapaPresencial": null,
         "demandaMensal": 57.7,
         "demandaTexto": null,
-        "slug": "icms-diferencial-de-aliquotas-dispensa-da-cobranca-na-aquisicao-de-maquinario-por-industrial-ou-produtor-rural84",
-        "urlServico": "https://www.ms.gov.br/financas-e-impostos/icms-diferencial-de-aliquotas-dispensa-da-cobranca-na-aquisicao-de-maquinario-por-industrial-ou-produtor-rural84"
+        "slug": null,
+        "urlServico": null
       },
       {
         "id": "sefaz-123",
@@ -7013,8 +7460,8 @@
         "etapaPresencial": null,
         "demandaMensal": 5.9,
         "demandaTexto": null,
-        "slug": "icms-importacao-dispensa-da-cobranca-de-icms-sobre-a-importacao-de-bens-de-uso-exclusivo-em-processo-de-producao-industrial-ou-agropecuaria48",
-        "urlServico": "https://www.ms.gov.br/financas-e-impostos/icms-importacao-dispensa-da-cobranca-de-icms-sobre-a-importacao-de-bens-de-uso-exclusivo-em-processo-de-producao-industrial-ou-agropecuaria48"
+        "slug": null,
+        "urlServico": null
       },
       {
         "id": "sefaz-125",
@@ -7790,7 +8237,7 @@
         "id": "sefaz-195",
         "titulo": "ITCD - pedido de parcelamento de débito (PPD)",
         "setor": "Unidade de Fiscalização do ITCD",
-        "nivel": 1,
+        "nivel": 4,
         "etapaPresencial": null,
         "demandaMensal": 17.2,
         "demandaTexto": null,
@@ -8680,6 +9127,133 @@
     ]
   },
   {
+    "orgaoSigla": "SEGOV",
+    "orgaoNome": "Secretaria de Estado de Governo e Gestão Estratégica de Mato Grosso do Sul",
+    "cartas": [
+      {
+        "id": "segov-1",
+        "titulo": "Solicitar locação do auditório do Bioparque para realização de eventos",
+        "setor": "BIOPARQUE DO PANTANAL",
+        "nivel": null,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "realizacao-de-eventos103",
+        "urlServico": "https://www.ms.gov.br/arte-e-cultura/realizacao-de-eventos103"
+      },
+      {
+        "id": "segov-2",
+        "titulo": "Visitar Bioparque Pantanal",
+        "setor": "BIOPARQUE DO PANTANAL",
+        "nivel": null,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "visitacao-e-realizacao-de-eventos188",
+        "urlServico": "https://www.ms.gov.br/turismo/visitacao-e-realizacao-de-eventos188"
+      },
+      {
+        "id": "segov-3",
+        "titulo": "Solicitar apoio técnico no âmbito do plano P2R2 produtos químicos perigosos",
+        "setor": "COORDENADORIA ESTADUAL DE PROTEÇÃO E DEFESA CIVIL",
+        "nivel": 3,
+        "etapaPresencial": "Uma equipe da da CEPDEC comparece ao local do desastres para apoio técnico.",
+        "demandaMensal": 1.0,
+        "demandaTexto": null,
+        "slug": "apoio-tecnico-no-ambito-do-plano-p2r2-produtos-quimicos-perigosos63",
+        "urlServico": "https://www.ms.gov.br/seguranca/apoio-tecnico-no-ambito-do-plano-p2r2-produtos-quimicos-perigosos63"
+      },
+      {
+        "id": "segov-4",
+        "titulo": "Solicitar apoio técnico/operacional em ocorrência de desastres",
+        "setor": "COORDENADORIA ESTADUAL DE PROTEÇÃO E DEFESA CIVIL",
+        "nivel": 3,
+        "etapaPresencial": "Uma equipe da da CEPDEC comparece ao local do desastres para apoio técnico.",
+        "demandaMensal": 3.0,
+        "demandaTexto": null,
+        "slug": "apoio-tecnico-aos-municipios-na-ocorrencia-de-desastres6",
+        "urlServico": "https://www.ms.gov.br/seguranca/apoio-tecnico-aos-municipios-na-ocorrencia-de-desastres6"
+      },
+      {
+        "id": "segov-5",
+        "titulo": "Solicitar capacitação e qualificação para atuar como agente voluntário de Defesa Civil - AVDC",
+        "setor": "COORDENADORIA ESTADUAL DE PROTEÇÃO E DEFESA CIVIL",
+        "nivel": 3,
+        "etapaPresencial": "Os cursos quando disponiveis são de forma presencial.",
+        "demandaMensal": 5.0,
+        "demandaTexto": null,
+        "slug": "agente-voluntario-de-defesa-civil-avdc25",
+        "urlServico": "https://www.ms.gov.br/seguranca/agente-voluntario-de-defesa-civil-avdc25"
+      },
+      {
+        "id": "segov-6",
+        "titulo": "Solicitar consultoria técnica de legislação da defesa civil",
+        "setor": "COORDENADORIA ESTADUAL DE PROTEÇÃO E DEFESA CIVIL",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": 2.0,
+        "demandaTexto": null,
+        "slug": "consultoria-tecnica-quanto-a-legislacao-da-defesa-civil58",
+        "urlServico": "https://www.ms.gov.br/seguranca/consultoria-tecnica-quanto-a-legislacao-da-defesa-civil58"
+      },
+      {
+        "id": "segov-7",
+        "titulo": "Participar do programa de trainee de Gestão Pública - TGP",
+        "setor": "SECRETARIA-EXECUTIVA DE GESTÃO ESTRATÉGICA E MUNICIPALISMO",
+        "nivel": 3,
+        "etapaPresencial": "As etapas presenciais consistem em: 1. Alocação do trainee no setor solicitante e reuniões mensais, de acordo com a trilha de acompanhamento.",
+        "demandaMensal": null,
+        "demandaTexto": "Não há um número de solcitações mensais, uma vez que o Programa funciona da seguinte forma: 1. Realização de demanda de necessidade de trainees nos órgãos estaduais; 2 realização de selecão de candidatos aos órgãos solicitantes; realização de entrevistas aos candidatos; lotação dos trainees selecionados nos órgãos solicitantes; acompamhamento mensal dos trainees.",
+        "slug": "programa-trainee-de-gestao-publica68",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/programa-trainee-de-gestao-publica68"
+      },
+      {
+        "id": "segov-8",
+        "titulo": "Solicitar adesão ao Programa MS Ativo",
+        "setor": "SECRETARIA-EXECUTIVA DE GESTÃO ESTRATÉGICA E MUNICIPALISMO",
+        "nivel": 2,
+        "etapaPresencial": "O Governador recebe pessoalmente os prefeitos e representantes municipais. Nas fases de Programas e Cooperação há entregas presencias.",
+        "demandaMensal": 79.0,
+        "demandaTexto": null,
+        "slug": "programa-ms-ativo34",
+        "urlServico": "https://www.ms.gov.br/administracao-publica/programa-ms-ativo34"
+      },
+      {
+        "id": "segov-9",
+        "titulo": "Criar senha de carteira de Pesca",
+        "setor": "SECRETARIA-EXECUTIVA DE TRANSFORMAÇÃO DIGITAL",
+        "nivel": null,
+        "etapaPresencial": null,
+        "demandaMensal": 101.0,
+        "demandaTexto": null,
+        "slug": "criar-senha-de-carteira-de-pesca171",
+        "urlServico": "https://www.ms.gov.br/ciencia-e-tecnologia/criar-senha-de-carteira-de-pesca171"
+      },
+      {
+        "id": "segov-10",
+        "titulo": "Redefinir senha de e-mail SIRIEMA",
+        "setor": "SECRETARIA-EXECUTIVA DE TRANSFORMAÇÃO DIGITAL",
+        "nivel": null,
+        "etapaPresencial": "Não há",
+        "demandaMensal": 549.0,
+        "demandaTexto": null,
+        "slug": "redefinir-senha-de-e-mail-siriema162",
+        "urlServico": "https://www.ms.gov.br/ciencia-e-tecnologia/redefinir-senha-de-e-mail-siriema162"
+      },
+      {
+        "id": "segov-11",
+        "titulo": "Solicitar Suporte de Tecnologia do Governo do Estado",
+        "setor": "SECRETARIA-EXECUTIVA DE TRANSFORMAÇÃO DIGITAL",
+        "nivel": 4,
+        "etapaPresencial": "Não há",
+        "demandaMensal": 4840.0,
+        "demandaTexto": null,
+        "slug": "atendimento-de-suporte-tecnico176",
+        "urlServico": "https://www.ms.gov.br/ciencia-e-tecnologia/atendimento-de-suporte-tecnico176"
+      }
+    ]
+  },
+  {
     "orgaoSigla": "SEILOG",
     "orgaoNome": "Secretaria de Estado de Infraestrutura e Logística de Mato Grosso do Sul",
     "cartas": []
@@ -8907,7 +9481,7 @@
         "id": "semadesc-11",
         "titulo": "Solicitar informações sobre o FCO",
         "setor": "Secretaria-Executiva de Desenvolvimento Econômico Sustentável",
-        "nivel": 2,
+        "nivel": 4,
         "etapaPresencial": "Analese pela COCEM e deliberação no Conselho Estadual do FCO",
         "demandaMensal": 100.0,
         "demandaTexto": null,
@@ -8933,8 +9507,8 @@
         "etapaPresencial": "Analise da equipe CEMTEC",
         "demandaMensal": 600.0,
         "demandaTexto": null,
-        "slug": "centro-de-monitoramento-do-tempo-e-do-clima-de-ms-cemtecms36",
-        "urlServico": "https://www.ms.gov.br/ciencia-e-tecnologia/centro-de-monitoramento-do-tempo-e-do-clima-de-ms-cemtecms36"
+        "slug": null,
+        "urlServico": null
       },
       {
         "id": "semadesc-14",
@@ -9001,7 +9575,7 @@
         "id": "ses-5",
         "titulo": "Solicitar fornecimento de medicamentos da assistência farmacêutica estadual - componente básico",
         "setor": "Coordenadoria da Assistência Farmacêutica",
-        "nivel": 0,
+        "nivel": 1,
         "etapaPresencial": "Exclusivamente presencial nas unidades de atendimento municipal.",
         "demandaMensal": null,
         "demandaTexto": "Não é possível quantificar",
@@ -9012,7 +9586,7 @@
         "id": "ses-6",
         "titulo": "Solicitar fornecimento de medicamentos da assistência farmacêutica estadual - componente estratégico",
         "setor": "Coordenadoria da Assistência Farmacêutica",
-        "nivel": 0,
+        "nivel": 1,
         "etapaPresencial": "Exclusivamente presencial nas unidades de atendimento municipal.",
         "demandaMensal": null,
         "demandaTexto": "Não é possível quantificar",
@@ -9034,7 +9608,7 @@
         "id": "ses-8",
         "titulo": "Solicitar programa remédio em casa - PRC",
         "setor": "Coordenadoria da Assistência Farmacêutica",
-        "nivel": 0,
+        "nivel": 1,
         "etapaPresencial": "O usuário preenche o termo de adesão para iniciar no programa.",
         "demandaMensal": 370.0,
         "demandaTexto": null,
@@ -9045,7 +9619,7 @@
         "id": "ses-9",
         "titulo": "Solicitação, renovação e retirada de medicamentos do componente especializado - Assistência Farmacêutica Estadual",
         "setor": "Coordenadoria da Assistência Farmacêutica",
-        "nivel": 0,
+        "nivel": 1,
         "etapaPresencial": "O usuário faz a entrega de documentos de solicitação e renovação nas unidades de atendimento.",
         "demandaMensal": 38702.0,
         "demandaTexto": null,
@@ -9144,7 +9718,7 @@
         "id": "ses-18",
         "titulo": "Solicitar parecer de viabilidade técnica de condição sanitária",
         "setor": "Coordenadoria de Vigilância em Saúde Ambiental e Toxicológica",
-        "nivel": null,
+        "nivel": 4,
         "etapaPresencial": null,
         "demandaMensal": null,
         "demandaTexto": null,
@@ -9223,8 +9797,8 @@
         "setor": "Escola de Saúde Pública Dr. Jorge David Nasser",
         "nivel": 1,
         "etapaPresencial": "O profissional após acessar o site da Escola de Saúde Pública, preencher e assinar o requerimento com a solicitação desejada, envia o documento para o e-mail da Secretaria Acadêmica, que fará a emissão do documento solicitado e encaminhará por e-mail ou entregar presencialmente, caso o profissional desejar.",
-        "demandaMensal": null,
-        "demandaTexto": "Em 2024: 02, 04, 02, 02, 02, 02, 01, 02; Em 2025: 01, 01, 02, 02, 05, 05, 06, 01, 02, 02; Em 2026: 06, 08, 04, 04, 05, 02, 06 e 07 (até o mês de setembro).",
+        "demandaMensal": 5.2,
+        "demandaTexto": null,
         "slug": "secretaria-academica169",
         "urlServico": "https://www.ms.gov.br/saude-e-cuidado/secretaria-academica169"
       },
@@ -9254,7 +9828,7 @@
         "id": "ses-28",
         "titulo": "Solicitar cursos de educação profissional na área da saúde",
         "setor": "Escola Técnica do SUS Prof. Ena de Araújo Galvão",
-        "nivel": 0,
+        "nivel": 1,
         "etapaPresencial": null,
         "demandaMensal": 1.0,
         "demandaTexto": null,
@@ -9313,61 +9887,17 @@
     "cartas": [
       {
         "id": "setesc-1",
-        "titulo": "Fazer pedido de acesso à Informação",
-        "setor": "SETESC - GERAL",
-        "nivel": 4,
-        "etapaPresencial": "O ATENDIMENTO PRESENCIAL É OPCIONAL, NA OUVIDORIA-GERAL DO ESTADO, MAS SERVE PARA ATENDER PESSOAS QUE NÃO LIDAM COM TECNOLOGIA DIGITAL, MAS O PEDIDO ACABA SENDO REGISTRADO NA PLATAFORMA FALA BR, PROVAVELMENTE POR ALGUM FUNCIONÁRIO DA OGE.",
-        "demandaMensal": null,
-        "demandaTexto": "NÃO HÁ REGISTRO",
-        "slug": "pedido-de-acesso-a-informacao32",
-        "urlServico": "https://www.ms.gov.br/comunicacao-e-transparencia/pedido-de-acesso-a-informacao32"
-      },
-      {
-        "id": "setesc-2",
-        "titulo": "Registrar denúncia",
-        "setor": "SETESC - GERAL",
-        "nivel": 4,
-        "etapaPresencial": "O ATENDIMENTO PRESENCIAL É OPCIONAL, NA OUVIDORIA-GERAL DO ESTADO, MAS SERVE PARA ATENDER PESSOAS QUE NÃO LIDAM COM TECNOLOGIA DIGITAL, MAS O PEDIDO ACABA SENDO REGISTRADO NA PLATAFORMA FALA BR, PROVAVELMENTE POR ALGUM FUNCIONÁRIO DA OGE.",
-        "demandaMensal": null,
-        "demandaTexto": "NÃO HÁ REGISTRO",
-        "slug": "denuncia18",
-        "urlServico": "https://www.ms.gov.br/comunicacao-e-transparencia/denuncia18"
-      },
-      {
-        "id": "setesc-3",
-        "titulo": "Registrar denúncia",
-        "setor": "SETESC - GERAL",
-        "nivel": 4,
-        "etapaPresencial": "O ATENDIMENTO PRESENCIAL É OPCIONAL, NA OUVIDORIA-GERAL DO ESTADO, MAS SERVE PARA ATENDER PESSOAS QUE NÃO LIDAM COM TECNOLOGIA DIGITAL, MAS O PEDIDO ACABA SENDO REGISTRADO NA PLATAFORMA FALA BR, PROVAVELMENTE POR ALGUM FUNCIONÁRIO DA OGE.",
-        "demandaMensal": null,
-        "demandaTexto": "NÃO HÁ REGISTRO",
-        "slug": "denuncia18",
-        "urlServico": "https://www.ms.gov.br/comunicacao-e-transparencia/denuncia18"
-      },
-      {
-        "id": "setesc-4",
-        "titulo": "Registrar reclamação, solicitação, sugestão e elogio",
-        "setor": "SETESC - GERAL",
-        "nivel": 4,
-        "etapaPresencial": "O ATENDIMENTO PRESENCIAL É OPCIONAL, NA OUVIDORIA-GERAL DO ESTADO, MAS SERVE PARA ATENDER PESSOAS QUE NÃO LIDAM COM TECNOLOGIA DIGITAL, MAS O PEDIDO ACABA SENDO REGISTRADO NA PLATAFORMA FALA BR, PROVAVELMENTE POR ALGUM FUNCIONÁRIO DA OGE.",
-        "demandaMensal": null,
-        "demandaTexto": "NÃO HÁ REGISTRO",
-        "slug": "registar-reclamacao-solicitacao-sugestao-e-elogio77",
-        "urlServico": "https://www.ms.gov.br/comunicacao-e-transparencia/registar-reclamacao-solicitacao-sugestao-e-elogio77"
-      },
-      {
-        "id": "setesc-5",
         "titulo": "Serviço de Denúncia contra Maus Tratos e Abandono de animais",
         "setor": "SETESC - SUPROVA - Superintendência de Políticas Integradas de Proteção da Vida Animal",
         "nivel": 4,
         "etapaPresencial": "O SERVIÇO ESTÁ TOTALMENTE DIGITAL PARA O CIDADÃO, MAS O ATENDIMENTO PRESENCIAL É OPCIONAL, EM QUALQUER DELEGACIA DO ESTADO.",
         "demandaMensal": null,
         "demandaTexto": "NÃO HÁ REGISTRO",
-        "slug": null,
-        "urlServico": null
+        "slug": "servico-denuncia-contra-maus-tratos-e-abandono-de-animais-servico-sera-iniciado-em-novembro-de-2024120",
+        "urlServico": "https://www.ms.gov.br/direitos-e-cidadania/servico-denuncia-contra-maus-tratos-e-abandono-de-animais-servico-sera-iniciado-em-novembro-de-2024120"
       },
       {
-        "id": "setesc-6",
+        "id": "setesc-2",
         "titulo": "SIG PET",
         "setor": "SETESC - SUPROVA - Superintendência de Políticas Integradas de Proteção da Vida Animal",
         "nivel": 4,
@@ -9378,7 +9908,7 @@
         "urlServico": "https://www.ms.gov.br/direitos-e-cidadania/sig-pet9"
       },
       {
-        "id": "setesc-7",
+        "id": "setesc-3",
         "titulo": "Solicitar agendamento do Cine Pet",
         "setor": "SETESC - SUPROVA - Superintendência de Políticas Integradas de Proteção da Vida Animal",
         "nivel": 2,
@@ -9389,7 +9919,7 @@
         "urlServico": "https://www.ms.gov.br/esporte-e-lazer/cine-pet158"
       },
       {
-        "id": "setesc-8",
+        "id": "setesc-4",
         "titulo": "Solicitar capacitação sobre economia criativa",
         "setor": "SETESC - SECPI - Superintendência de Economia Criativa E Políticas Integradas",
         "nivel": 2,
@@ -9400,7 +9930,7 @@
         "urlServico": "https://www.ms.gov.br/arte-e-cultura/solicitar-capacitacao-sobre-economia-criativa66"
       },
       {
-        "id": "setesc-9",
+        "id": "setesc-5",
         "titulo": "Solicitar Caravana da Castração",
         "setor": "SETESC - SUPROVA - Superintendência de Políticas Integradas de Proteção da Vida Animal",
         "nivel": 2,
@@ -9411,7 +9941,7 @@
         "urlServico": "https://www.ms.gov.br/direitos-e-cidadania/caravana-da-castracao-servico-a-ser-oferecido-a-partir-de-novembro202454"
       },
       {
-        "id": "setesc-10",
+        "id": "setesc-6",
         "titulo": "Solicitar certificado estadual de protetoras de animais de mato grosso do sul(CEPA)",
         "setor": "SETESC - SUPROVA - Superintendência de Políticas Integradas de Proteção da Vida Animal",
         "nivel": 2,
@@ -9420,17 +9950,1376 @@
         "demandaTexto": "NÃO HÁ REGISTRO",
         "slug": "solicitar-certificado-estadual-de-protetoras-de-animais-de-mato-grosso-do-sulcepa16",
         "urlServico": "https://www.ms.gov.br/direitos-e-cidadania/solicitar-certificado-estadual-de-protetoras-de-animais-de-mato-grosso-do-sulcepa16"
+      }
+    ]
+  },
+  {
+    "orgaoSigla": "UEMS",
+    "orgaoNome": "Universidade Estadual de Mato Grosso do Sul",
+    "cartas": [
+      {
+        "id": "uems-1",
+        "titulo": "Solicitar assessoria de cerimonial e reservas (salas de aula, auditório, sala de webconferência S09-D1, sala de reuniões S09-D2 e teatro de arena)",
+        "setor": "ASSESSORIA DE CERIMONIAL",
+        "nivel": 2,
+        "etapaPresencial": "validação da agenda",
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "assessoria-de-cerimonial-e-reservas-salas-de-aula-auditorio-sala-de-webconferencia-s09-d1-sala-de-reunioes-s09-d2-e-teatro-de-arena60",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/assessoria-de-cerimonial-e-reservas-salas-de-aula-auditorio-sala-de-webconferencia-s09-d1-sala-de-reunioes-s09-d2-e-teatro-de-arena60"
       },
       {
-        "id": "setesc-11",
-        "titulo": "Solicitar pedido de vista e cópia",
-        "setor": "SETESC - GERAL",
-        "nivel": 2,
-        "etapaPresencial": "O ATENDIMENTO DA SOLICITAÇÃO É POR MEIO DE OFÍCIO (PROTOCOLO FÍSICO OU E-MAIL) E TAMBÉM JÁ ESTÁ DIPONÍVEL VIA ACESSO PÚBLICO NO E-MS, PORÉM POUCO DIVULGADO.",
+        "id": "uems-2",
+        "titulo": "Atendimento da Equipe de Comunicação (Atendimento Geral)",
+        "setor": "DIRETORIA DE COMUNICAÇÃO SOCIAL",
+        "nivel": 4,
+        "etapaPresencial": null,
         "demandaMensal": null,
-        "demandaTexto": "NÃO HÁ REGISTRO OFICIAL, MAS É UMA QUANTIDADE RARA",
-        "slug": "solicitar-pedido-de-vista-e-copia182",
-        "urlServico": "https://www.ms.gov.br/administracao-publica/solicitar-pedido-de-vista-e-copia182"
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-3",
+        "titulo": "Divulgação nas Redes Sociais (Setor de Redes Sociais)",
+        "setor": "DIRETORIA DE COMUNICAÇÃO SOCIAL",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-4",
+        "titulo": "Produção de Artes Gráficas e Audiovisual (Setor de Publicidade e Audiovisual)",
+        "setor": "DIRETORIA DE COMUNICAÇÃO SOCIAL",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-5",
+        "titulo": "Produção de Pautas Jornalísticas ou Cobertura de Evento (Setor de Jornalismo)",
+        "setor": "DIRETORIA DE COMUNICAÇÃO SOCIAL",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-6",
+        "titulo": "Gestão de Contratos Publicitários (Diretor e Assistente)",
+        "setor": "DIRETORIA DE COMUNICAÇÃO SOCIAL",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-7",
+        "titulo": "Inserção de usuário para acesso inicial em espaços virtuais vinculados a matrícula",
+        "setor": "DIRETORIA DE EDUCAÇÃO A DISTÂNCIA",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-8",
+        "titulo": "Criação de Login UEMS para os alunos de graduação",
+        "setor": "DIRETORIA DE INFORMÁTICA",
+        "nivel": 5,
+        "etapaPresencial": "verificar dados, criar login e enviar resposta",
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-9",
+        "titulo": "Criação de e-mail institucional para os alunos de graduação",
+        "setor": "DIRETORIA DE INFORMÁTICA",
+        "nivel": 5,
+        "etapaPresencial": "gerar pelo sistema",
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-10",
+        "titulo": "Recuperação de senha do login UEMS para servidores",
+        "setor": "DIRETORIA DE INFORMÁTICA",
+        "nivel": 4,
+        "etapaPresencial": "verificar dados, criar login e enviar resposta",
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-11",
+        "titulo": "Criação de Conta Microsoft Office 365 na versão Student",
+        "setor": "DIRETORIA DE INFORMÁTICA",
+        "nivel": 4,
+        "etapaPresencial": "verificar dados, criar login e enviar resposta",
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "criacao-de-conta-microsoft-office-365-na-versao-student170",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/criacao-de-conta-microsoft-office-365-na-versao-student170"
+      },
+      {
+        "id": "uems-12",
+        "titulo": "Recuperação de contas Microsoft e do e-mail institucional",
+        "setor": "DIRETORIA DE INFORMÁTICA",
+        "nivel": 4,
+        "etapaPresencial": "verificar dados, criar login e enviar resposta",
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-13",
+        "titulo": "Suporte para sistemas institucionais da UEMS",
+        "setor": "DIRETORIA DE INFORMÁTICA",
+        "nivel": 4,
+        "etapaPresencial": "atendimento Help Desk",
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "suporte-para-sistemas-institucionais-da-uems73",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/suporte-para-sistemas-institucionais-da-uems73"
+      },
+      {
+        "id": "uems-14",
+        "titulo": "Desenvolvimento de projetos ambientais",
+        "setor": "DIRETORIA DE INFRAESTRUTURA",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "desenvolvimento-de-projetos-ambientais30",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/desenvolvimento-de-projetos-ambientais30"
+      },
+      {
+        "id": "uems-15",
+        "titulo": "Manutenção e conservação dos espaços físicos da UEMS",
+        "setor": "DIRETORIA DE INFRAESTRUTURA",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "manutencao-e-conservacao-dos-espacos-fisicos-da-uems191",
+        "urlServico": "https://www.ms.gov.br/infraestrutura/manutencao-e-conservacao-dos-espacos-fisicos-da-uems191"
+      },
+      {
+        "id": "uems-16",
+        "titulo": "Projetos de arquitetura, engenharia, urbanização e infraestrutura das áreas físicas da UEMS",
+        "setor": "DIRETORIA DE INFRAESTRUTURA",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "projetos-de-arquitetura-engenharia-urbanizacao-e-infraestrutura-das-areas-fisicas-da-uems154",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/projetos-de-arquitetura-engenharia-urbanizacao-e-infraestrutura-das-areas-fisicas-da-uems154"
+      },
+      {
+        "id": "uems-17",
+        "titulo": "Serviço de protocolo integrado",
+        "setor": "DIRETORIA DE INFRAESTRUTURA",
+        "nivel": 1,
+        "etapaPresencial": "Protocolo pessoal no setor (entrega física de correspondência/malote).",
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "servico-de-protocolo-integrado147",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/servico-de-protocolo-integrado147"
+      },
+      {
+        "id": "uems-18",
+        "titulo": "Serviços de fiscalização de contratos",
+        "setor": "DIRETORIA DE INFRAESTRUTURA",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "servicos-de-fiscalizacao-de-contratos119",
+        "urlServico": "https://www.ms.gov.br/comunicacao-e-transparencia/servicos-de-fiscalizacao-de-contratos119"
+      },
+      {
+        "id": "uems-19",
+        "titulo": "Serviços de telefonia",
+        "setor": "DIRETORIA DE INFRAESTRUTURA",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "servicos-de-telefonia35",
+        "urlServico": "https://www.ms.gov.br/comunicacao-e-transparencia/servicos-de-telefonia35"
+      },
+      {
+        "id": "uems-20",
+        "titulo": "Serviços de transporte",
+        "setor": "DIRETORIA DE INFRAESTRUTURA",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "servicos-de-transporte111",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/servicos-de-transporte111"
+      },
+      {
+        "id": "uems-21",
+        "titulo": "Serviços gerais e conservação e asseio das áreas físicas",
+        "setor": "DIRETORIA DE INFRAESTRUTURA",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "servicos-gerais-e-conservacao-e-asseio-das-areas-fisicas75",
+        "urlServico": "https://www.ms.gov.br/infraestrutura/servicos-gerais-e-conservacao-e-asseio-das-areas-fisicas75"
+      },
+      {
+        "id": "uems-22",
+        "titulo": "Solicitar manutenção e conservação dos espaços físicos da UEMS",
+        "setor": "DIRETORIA DE INFRAESTRUTURA",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": 1760.0,
+        "demandaTexto": null,
+        "slug": "manutencao-e-conservacao-dos-espacos-fisicos-da-uems155",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/manutencao-e-conservacao-dos-espacos-fisicos-da-uems155"
+      },
+      {
+        "id": "uems-23",
+        "titulo": "Solicitar serviços de fiscalização de contratos",
+        "setor": "DIRETORIA DE INFRAESTRUTURA",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": 10.5,
+        "demandaTexto": null,
+        "slug": "servicos-de-fiscalizacao-de-contratos65",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/servicos-de-fiscalizacao-de-contratos65"
+      },
+      {
+        "id": "uems-24",
+        "titulo": "Solicitar serviços de telefonia",
+        "setor": "DIRETORIA DE INFRAESTRUTURA",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "servicos-de-telefonia4",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/servicos-de-telefonia4"
+      },
+      {
+        "id": "uems-25",
+        "titulo": "Solicitar suporte de serviço de asseio e conservação nos espaços físicos",
+        "setor": "DIRETORIA DE INFRAESTRUTURA",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "servicos-de-asseio-e-conservacao-nos-espacos-fisicos63",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/servicos-de-asseio-e-conservacao-nos-espacos-fisicos63"
+      },
+      {
+        "id": "uems-26",
+        "titulo": "2ª via de certificado de conclusão de curso",
+        "setor": "DIRETORIA DE REGISTRO ACADÊMICO",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "2a-via-de-certificado-de-conclusao-de-curso97",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/2a-via-de-certificado-de-conclusao-de-curso97"
+      },
+      {
+        "id": "uems-27",
+        "titulo": "2ª via do diploma",
+        "setor": "DIRETORIA DE REGISTRO ACADÊMICO",
+        "nivel": 3,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "2a-via-do-diploma58",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/2a-via-do-diploma58"
+      },
+      {
+        "id": "uems-28",
+        "titulo": "Autenticidade de validação e veracidade de diploma",
+        "setor": "DIRETORIA DE REGISTRO ACADÊMICO",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "autenticidade-de-validacao-e-veracidade-de-diploma52",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/autenticidade-de-validacao-e-veracidade-de-diploma52"
+      },
+      {
+        "id": "uems-29",
+        "titulo": "Ingressar em curso como portador de diploma",
+        "setor": "DIRETORIA DE REGISTRO ACADÊMICO",
+        "nivel": 2,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "portador-de-diploma139",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/portador-de-diploma139"
+      },
+      {
+        "id": "uems-30",
+        "titulo": "Requerimento de 2ª via de diploma/certificado",
+        "setor": "DIRETORIA DE REGISTRO ACADÊMICO",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "requerimento-de-2a-via-de-diplomacertificado73",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/requerimento-de-2a-via-de-diplomacertificado73"
+      },
+      {
+        "id": "uems-31",
+        "titulo": "Solicitar abono de faltas",
+        "setor": "DIRETORIA DE REGISTRO ACADÊMICO",
+        "nivel": 2,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "abono-de-faltas128",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/abono-de-faltas128"
+      },
+      {
+        "id": "uems-32",
+        "titulo": "Solicitar aproveitamento de disciplinas",
+        "setor": "DIRETORIA DE REGISTRO ACADÊMICO",
+        "nivel": 1,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "extraordinario-aproveitamento-de-estudos71",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/extraordinario-aproveitamento-de-estudos71"
+      },
+      {
+        "id": "uems-33",
+        "titulo": "Solicitar atendimento excepcional por licença médica",
+        "setor": "DIRETORIA DE REGISTRO ACADÊMICO",
+        "nivel": 3,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "atendimento-excepcional188",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/atendimento-excepcional188"
+      },
+      {
+        "id": "uems-34",
+        "titulo": "Solicitar cancelamento de matrícula por iniciativa do acadêmico",
+        "setor": "DIRETORIA DE REGISTRO ACADÊMICO",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "cancelamento-de-matricula-por-iniciativa-do-academico68",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/cancelamento-de-matricula-por-iniciativa-do-academico68"
+      },
+      {
+        "id": "uems-35",
+        "titulo": "Solicitar inscrição acadêmico especial",
+        "setor": "DIRETORIA DE REGISTRO ACADÊMICO",
+        "nivel": 1,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "inscricao-academico-especial186",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/inscricao-academico-especial186"
+      },
+      {
+        "id": "uems-36",
+        "titulo": "Solicitar matrícula para Portador de diploma",
+        "setor": "DIRETORIA DE REGISTRO ACADÊMICO",
+        "nivel": 3,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "075-dra-portador-de-diploma115",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/075-dra-portador-de-diploma115"
+      },
+      {
+        "id": "uems-37",
+        "titulo": "Solicitar reingresso ao curso de graduação",
+        "setor": "DIRETORIA DE REGISTRO ACADÊMICO",
+        "nivel": 1,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "071-dra-reingresso185",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/071-dra-reingresso185"
+      },
+      {
+        "id": "uems-38",
+        "titulo": "Solicitar trancamento especial de matrícula de graduação",
+        "setor": "DIRETORIA DE REGISTRO ACADÊMICO",
+        "nivel": 2,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "trancamento-especial-de-matricula-de-graduacao62",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/trancamento-especial-de-matricula-de-graduacao62"
+      },
+      {
+        "id": "uems-39",
+        "titulo": "Solicitação de diploma e certificados universitários",
+        "setor": "DIRETORIA DE REGISTRO ACADÊMICO",
+        "nivel": 1,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "077-sreddra-expedicao-de-certificados-e-diplomas68",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/077-sreddra-expedicao-de-certificados-e-diplomas68"
+      },
+      {
+        "id": "uems-40",
+        "titulo": "Solicitação de emissão de diploma de graduação",
+        "setor": "DIRETORIA DE REGISTRO ACADÊMICO",
+        "nivel": 1,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "solicitacao-de-emissao-de-diploma-de-graduacao56",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/solicitacao-de-emissao-de-diploma-de-graduacao56"
+      },
+      {
+        "id": "uems-41",
+        "titulo": "Transferência externa",
+        "setor": "DIRETORIA DE REGISTRO ACADÊMICO",
+        "nivel": 1,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "073-dra-transferencia-externa198",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/073-dra-transferencia-externa198"
+      },
+      {
+        "id": "uems-42",
+        "titulo": "Programa de mobilidade internacional",
+        "setor": "Diretoria de Relações Internacionais",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "programa-de-mobilidade-internacional16",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/programa-de-mobilidade-internacional16"
+      },
+      {
+        "id": "uems-43",
+        "titulo": "Consulta sobre licitações",
+        "setor": "PRÓ-REITORIA DE ADMINISTRAÇÃO E PLANEJAMENTO",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": 15.0,
+        "demandaTexto": null,
+        "slug": "consulta-sobre-licitacoes88",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/consulta-sobre-licitacoes88"
+      },
+      {
+        "id": "uems-44",
+        "titulo": "Processos licitatórios da Universidade Estadual de Mato Grosso do Sul",
+        "setor": "PRÓ-REITORIA DE ADMINISTRAÇÃO E PLANEJAMENTO",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": 15.0,
+        "demandaTexto": null,
+        "slug": "processos-licitatorios-da-universidade-estadual-de-mato-grosso-do-sul80",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/processos-licitatorios-da-universidade-estadual-de-mato-grosso-do-sul80"
+      },
+      {
+        "id": "uems-45",
+        "titulo": "Atendimento Educacional Especializado",
+        "setor": "Pró-reitoria de Ações Afirmativas Equidade e Permanência Estudantil",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "atendimento-educacional-especializado188",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/atendimento-educacional-especializado188"
+      },
+      {
+        "id": "uems-46",
+        "titulo": "Processo seletivo para ingresso aos cursos de graduação para refugiados, migrantes em situação de vulnerabilidade e apátridas",
+        "setor": "Pró-reitoria de Ações Afirmativas Equidade e Permanência Estudantil",
+        "nivel": 2,
+        "etapaPresencial": "Matrícula após convocação (conferência de documentos), conforme edital.",
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "processo-seletivo-para-ingresso-aos-cursos-de-graduacao-para-refugiados-migrantes-em-situacao-de-vulnerabilidade-e-apatridas79",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/processo-seletivo-para-ingresso-aos-cursos-de-graduacao-para-refugiados-migrantes-em-situacao-de-vulnerabilidade-e-apatridas79"
+      },
+      {
+        "id": "uems-47",
+        "titulo": "Realização de cursos, palestras e formações em Direitos Humanos",
+        "setor": "Pró-reitoria de Ações Afirmativas Equidade e Permanência Estudantil",
+        "nivel": 1,
+        "etapaPresencial": "Encaminhamento da solicitação formal à PROAFE (sede, Dourados); ações realizadas presencialmente.",
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "realizacao-de-cursos-palestras-e-formacoes-em-direitos-humanos46",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/realizacao-de-cursos-palestras-e-formacoes-em-direitos-humanos46"
+      },
+      {
+        "id": "uems-48",
+        "titulo": "Solicitar interpretação em eventos e reuniões institucionais da UEMS",
+        "setor": "Pró-reitoria de Ações Afirmativas Equidade e Permanência Estudantil",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "interpretacao-em-eventos-e-reunioes-institucionais-da-uems186",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/interpretacao-em-eventos-e-reunioes-institucionais-da-uems186"
+      },
+      {
+        "id": "uems-49",
+        "titulo": "Solicitar Tradução e interpretação de vídeos institucionais da UEMS",
+        "setor": "Pró-reitoria de Ações Afirmativas Equidade e Permanência Estudantil",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "traducao-e-interpretacao-de-videos-institucionais-da-uems135",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/traducao-e-interpretacao-de-videos-institucionais-da-uems135"
+      },
+      {
+        "id": "uems-50",
+        "titulo": "Pedido de Declaração das remunerações de contribuições previdenciárias para fins de benefício junto ao INSS",
+        "setor": "PRÓ-REITORIA DE DESENVOLVIMENTO HUMANO E SOCIAL",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-51",
+        "titulo": "Declaração para fins de proporcionalização ou isenção do desconto do INSS acima do teto (pode excluir, este serviço se dá quando o servidor tem vínculo na UEMS)",
+        "setor": "PRÓ-REITORIA DE DESENVOLVIMENTO HUMANO E SOCIAL",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-52",
+        "titulo": "Pedido de Declaração de Tempo de Contribuição ao RGPS (DTC)",
+        "setor": "PRÓ-REITORIA DE DESENVOLVIMENTO HUMANO E SOCIAL",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "pedido-de-declaracao-de-tempo-de-contribuicao-ao-rgps-dtc49",
+        "urlServico": "https://www.ms.gov.br/comunicacao-e-transparencia/pedido-de-declaracao-de-tempo-de-contribuicao-ao-rgps-dtc49"
+      },
+      {
+        "id": "uems-53",
+        "titulo": "Pedido de Declaração de Vínculo",
+        "setor": "PRÓ-REITORIA DE DESENVOLVIMENTO HUMANO E SOCIAL",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "pedido-de-declaracao-de-vinculo43",
+        "urlServico": "https://www.ms.gov.br/administracao-publica/pedido-de-declaracao-de-vinculo43"
+      },
+      {
+        "id": "uems-54",
+        "titulo": "Processo de seleção de docentes temporários",
+        "setor": "PRÓ-REITORIA DE DESENVOLVIMENTO HUMANO E SOCIAL",
+        "nivel": 3,
+        "etapaPresencial": null,
+        "demandaMensal": 7.0,
+        "demandaTexto": null,
+        "slug": "processo-de-selecao-de-docentes-temporarios98",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/processo-de-selecao-de-docentes-temporarios98"
+      },
+      {
+        "id": "uems-55",
+        "titulo": "Solicitar processo de concurso público docente (não compete a PRODHS e sim a PROE)",
+        "setor": "PRÓ-REITORIA DE DESENVOLVIMENTO HUMANO E SOCIAL",
+        "nivel": 3,
+        "etapaPresencial": "Provas e demais etapas presenciais previstas no edital do concurso.",
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-56",
+        "titulo": "Solicitar declaração de não-pendência",
+        "setor": "PRÓ-REITORIA DE ENSINO",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": 10.0,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-57",
+        "titulo": "Solicitar declaração de professor substituto",
+        "setor": "PRÓ-REITORIA DE ENSINO",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": 10.0,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-58",
+        "titulo": "Informações sobre os processos de avaliação dos cursos de graduação da UEMS",
+        "setor": "PRÓ-REITORIA DE ENSINO",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "informacoes-sobre-os-processos-de-avaliacao-dos-cursos-de-graduacao-da-uems27",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/informacoes-sobre-os-processos-de-avaliacao-dos-cursos-de-graduacao-da-uems27"
+      },
+      {
+        "id": "uems-59",
+        "titulo": "Informações sobre os processos seletivos",
+        "setor": "PRÓ-REITORIA DE ENSINO",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": 30.0,
+        "demandaTexto": null,
+        "slug": "informacoes-sobre-os-processos-seletivos86",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/informacoes-sobre-os-processos-seletivos86"
+      },
+      {
+        "id": "uems-60",
+        "titulo": "Inscrever no processo de seleção unificada (SiSU)",
+        "setor": "PRÓ-REITORIA DE ENSINO",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-61",
+        "titulo": "Processo Seletivo de Docentes",
+        "setor": "PRÓ-REITORIA DE ENSINO",
+        "nivel": 2,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "processo-seletivo-de-docentes164",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/processo-seletivo-de-docentes164"
+      },
+      {
+        "id": "uems-62",
+        "titulo": "Processo Seletivo Permanente - Notas do ENEM (ProUEMS)",
+        "setor": "PRÓ-REITORIA DE ENSINO",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-63",
+        "titulo": "Processo seletivo permanente – Histórico Escolar (ProUEMS)",
+        "setor": "PRÓ-REITORIA DE ENSINO",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-64",
+        "titulo": "Processo Seletivo Vestibular (UEMSVest)",
+        "setor": "PRÓ-REITORIA DE ENSINO",
+        "nivel": 2,
+        "etapaPresencial": "Realização de prova objetiva e de redação",
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-65",
+        "titulo": "Seleção do Programa Institucional de Monitoria (PIM)",
+        "setor": "PRÓ-REITORIA DE ENSINO",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": "Conforme demanda do calendário acadêmico.",
+        "slug": "selecao-do-programa-institucional-de-monitoria-pim178",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/selecao-do-programa-institucional-de-monitoria-pim178"
+      },
+      {
+        "id": "uems-66",
+        "titulo": "Solicitar certificado de atividades complementares de ensino (ACE)",
+        "setor": "PRÓ-REITORIA DE ENSINO",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": 40.0,
+        "demandaTexto": null,
+        "slug": "emissao-de-certificados-de-atividades-complementares-de-ensino-ace2",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/emissao-de-certificados-de-atividades-complementares-de-ensino-ace2"
+      },
+      {
+        "id": "uems-67",
+        "titulo": "Solicitar acesso ao processo seletivo de ingresso aos cursos de graduação para refugiados, migrantes em situação de vulnerabilidade e apátridas",
+        "setor": "PRÓ-REITORIA DE ENSINO",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "0332-proe-divisao-de-ingresso-discente-dindproe-processo-seletivo-de-ingresso-aos-cursos-de-graduacao-para-refugiadosas-migrantes-em-situacao-de-vulnerabilidade-e-apatridas66",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/0332-proe-divisao-de-ingresso-discente-dindproe-processo-seletivo-de-ingresso-aos-cursos-de-graduacao-para-refugiadosas-migrantes-em-situacao-de-vulnerabilidade-e-apatridas66"
+      },
+      {
+        "id": "uems-68",
+        "titulo": "Solicitar cadastro de atividades complementares de ensino (ACE)",
+        "setor": "PRÓ-REITORIA DE ENSINO",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": 10.0,
+        "demandaTexto": null,
+        "slug": "cadastro-de-atividades-complementares-de-ensino-ace40",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/cadastro-de-atividades-complementares-de-ensino-ace40"
+      },
+      {
+        "id": "uems-69",
+        "titulo": "Solicitar emissão de certificados de projetos de ensino",
+        "setor": "PRÓ-REITORIA DE ENSINO",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": 25.0,
+        "demandaTexto": null,
+        "slug": "emissao-de-certificados-de-projetos-de-ensino45",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/emissao-de-certificados-de-projetos-de-ensino45"
+      },
+      {
+        "id": "uems-70",
+        "titulo": "Solicitar Informações sobre o reconhecimento ou renovação do reconhecimento de cursos de graduação",
+        "setor": "PRÓ-REITORIA DE ENSINO",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": 5.0,
+        "demandaTexto": null,
+        "slug": "informacoes-sobre-o-reconhecimento-ou-renovacao-do-reconhecimento-de-cursos-de-graduacao146",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/informacoes-sobre-o-reconhecimento-ou-renovacao-do-reconhecimento-de-cursos-de-graduacao146"
+      },
+      {
+        "id": "uems-71",
+        "titulo": "Solicitar inscrição no vestibular",
+        "setor": "PRÓ-REITORIA DE ENSINO",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "0334-proe-divisao-de-ingresso-discente-dindproe-vestibular141",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/0334-proe-divisao-de-ingresso-discente-dindproe-vestibular141"
+      },
+      {
+        "id": "uems-72",
+        "titulo": "Solicitar reconhecimento de identidade de gênero nos documentos acadêmicos (não compete a Pró-Reitoria de Ensino)",
+        "setor": "PRÓ-REITORIA DE ENSINO",
+        "nivel": 2,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-73",
+        "titulo": "Fazer publicação de obras em e-book",
+        "setor": "PRÓ-REITORIA DE EXTENSÃO, CULTURA E ASSUNTOS COMUNITÁRIOS",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "publicacao-de-obras-em-e-book152",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/publicacao-de-obras-em-e-book152"
+      },
+      {
+        "id": "uems-74",
+        "titulo": "Inscrever nas aulas piano e violino",
+        "setor": "PRÓ-REITORIA DE EXTENSÃO, CULTURA E ASSUNTOS COMUNITÁRIOS",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "058-proec-aula-de-piano137",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/058-proec-aula-de-piano137"
+      },
+      {
+        "id": "uems-75",
+        "titulo": "Disponibilidade de espaço para eventos culturais (Casa da Cultura)",
+        "setor": "PRÓ-REITORIA DE EXTENSÃO, CULTURA E ASSUNTOS COMUNITÁRIOS",
+        "nivel": 3,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-76",
+        "titulo": "Participar do coral",
+        "setor": "PRÓ-REITORIA DE EXTENSÃO, CULTURA E ASSUNTOS COMUNITÁRIOS",
+        "nivel": 1,
+        "etapaPresencial": "Inscrição presencial na Casa da Cultura (R. Monte Alegre, 1955, Dourados).",
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "059-proec-coral-uems51",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/059-proec-coral-uems51"
+      },
+      {
+        "id": "uems-77",
+        "titulo": "Serviço de inclusão e diversidade",
+        "setor": "PRÓ-REITORIA DE EXTENSÃO, CULTURA E ASSUNTOS COMUNITÁRIOS",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "054-proec-servico-de-inclusao-e-diversidade113",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/054-proec-servico-de-inclusao-e-diversidade113"
+      },
+      {
+        "id": "uems-78",
+        "titulo": "Solicitar apoio ao empreendedorismo solidário",
+        "setor": "PRÓ-REITORIA DE EXTENSÃO, CULTURA E ASSUNTOS COMUNITÁRIOS",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "053-proec-programa-elos-incubadora-de-tecnologia-social-para-cooperativas-populares-itcp158",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/053-proec-programa-elos-incubadora-de-tecnologia-social-para-cooperativas-populares-itcp158"
+      },
+      {
+        "id": "uems-79",
+        "titulo": "Solicitar inscrição em curso de língua estrangeira e especiais",
+        "setor": "PRÓ-REITORIA DE EXTENSÃO, CULTURA E ASSUNTOS COMUNITÁRIOS",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "0512-proec-solicitacao-de-isbn-para-materiais-produzidos-pela-instituicao195",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/0512-proec-solicitacao-de-isbn-para-materiais-produzidos-pela-instituicao195"
+      },
+      {
+        "id": "uems-80",
+        "titulo": "Solicitar inscrição para a realização de proficiência",
+        "setor": "PRÓ-REITORIA DE EXTENSÃO, CULTURA E ASSUNTOS COMUNITÁRIOS",
+        "nivel": 0,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "05131-proec-nel-nucleo-de-ensino-de-linguas-cursos99",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/05131-proec-nel-nucleo-de-ensino-de-linguas-cursos99"
+      },
+      {
+        "id": "uems-81",
+        "titulo": "Solicitação de registro de ISBN vinculado à Fundação Universidade Estadual de Mato Grosso do Sul",
+        "setor": "PRÓ-REITORIA DE EXTENSÃO, CULTURA E ASSUNTOS COMUNITÁRIOS",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "solicitacao-de-registro-de-isbn-vinculado-a-fundacao-universidade-estadual-de-mato-grosso-do-sul31",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/solicitacao-de-registro-de-isbn-vinculado-a-fundacao-universidade-estadual-de-mato-grosso-do-sul31"
+      },
+      {
+        "id": "uems-82",
+        "titulo": "Programa Institucional de Bolsas aos Alunos da Pós Graduação - PIBAP",
+        "setor": "PRÓ-REITORIA DE PESQUISA, PÓS-GRADUAÇÃO E INOVAÇÃO",
+        "nivel": 4,
+        "etapaPresencial": "Não se aplica",
+        "demandaMensal": null,
+        "demandaTexto": "Estimamos aproximadamente que seja em torno de 286 solicitações, visto que gerenciamos atualmente 22 planilhas de bolsas de pós-graduação. A demanda corresponde a 18 planilhas de mestrado com 11 bolsistas e 4 planilhas de doutorado com 22 bolsistas.",
+        "slug": "programa-institucional-de-bolsas-aos-alunos-da-pos-graduacao-pibap81",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/programa-institucional-de-bolsas-aos-alunos-da-pos-graduacao-pibap81"
+      },
+      {
+        "id": "uems-83",
+        "titulo": "Programa Institucional de Iniciação Científica – PIC",
+        "setor": "PRÓ-REITORIA DE PESQUISA, PÓS-GRADUAÇÃO E INOVAÇÃO",
+        "nivel": 4,
+        "etapaPresencial": "Não se aplica",
+        "demandaMensal": null,
+        "demandaTexto": "As solicitações por este serviço são anuais (editais para seleção de bolsistas no período de 12 meses). Recebemos anualmente entre 600 a 700 solicitações de bolsas. O número disponível de bolsas para serem implantadas fica em torno de 570 (com previsão de aumento para 2027), que são gerenciadas mensalmente pela equipe de Iniciação Científica.",
+        "slug": "programa-institucional-de-iniciacao-cientifica-pic98",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/programa-institucional-de-iniciacao-cientifica-pic98"
+      },
+      {
+        "id": "uems-84",
+        "titulo": "Projetos de pesquisa",
+        "setor": "PRÓ-REITORIA DE PESQUISA, PÓS-GRADUAÇÃO E INOVAÇÃO",
+        "nivel": 4,
+        "etapaPresencial": "Não se aplica",
+        "demandaMensal": 12.0,
+        "demandaTexto": null,
+        "slug": "projetos-de-pesquisa16",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/projetos-de-pesquisa16"
+      },
+      {
+        "id": "uems-85",
+        "titulo": "Solicitar bolsa de pós-graduação – PIBAP",
+        "setor": "PRÓ-REITORIA DE PESQUISA, PÓS-GRADUAÇÃO E INOVAÇÃO",
+        "nivel": 4,
+        "etapaPresencial": "Não se aplica",
+        "demandaMensal": null,
+        "demandaTexto": "Estimamos aproximadamente que seja em torno de 286 solicitações, visto que gerenciamos atualmente 22 planilhas de bolsas de pós-graduação. A demanda corresponde a 18 planilhas de mestrado com 11 bolsistas e 4 planilhas de doutorado com 22 bolsistas.",
+        "slug": "041-propp-programa-institucional-de-bolsas-aos-alunos-da-pos-graduacao-pibap155",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/041-propp-programa-institucional-de-bolsas-aos-alunos-da-pos-graduacao-pibap155"
+      },
+      {
+        "id": "uems-86",
+        "titulo": "Solicitar pedido de acesso à informação",
+        "setor": "Unidade Seccional de Controle Interno",
+        "nivel": 5,
+        "etapaPresencial": null,
+        "demandaMensal": 5.0,
+        "demandaTexto": null,
+        "slug": "pedido-de-acesso-a-informacao64",
+        "urlServico": "https://www.ms.gov.br/comunicacao-e-transparencia/pedido-de-acesso-a-informacao64"
+      },
+      {
+        "id": "uems-87",
+        "titulo": "Passe do estudante",
+        "setor": "UNIDADES UNIVERSITÁRIAS",
+        "nivel": 2,
+        "etapaPresencial": "Comparecer ao terminal de transbordo ou à Central de Atendimento do Consórcio Guaicurus para pagamento.",
+        "demandaMensal": 15.0,
+        "demandaTexto": null,
+        "slug": "passe-do-estudante70",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/passe-do-estudante70"
+      },
+      {
+        "id": "uems-88",
+        "titulo": "Programa UEMS acolhe – ações de acolhimento linguístico, humanístico e educacional a imigrantes internacionais",
+        "setor": "UNIDADES UNIVERSITÁRIAS",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": 5.0,
+        "demandaTexto": null,
+        "slug": "913-unidade-universitaria-de-campo-grande-programa-uems-acolhe-acoes-de-acolhimento-linguistico-humanitario-e-educacional-a-migrantes-internacionais189",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/913-unidade-universitaria-de-campo-grande-programa-uems-acolhe-acoes-de-acolhimento-linguistico-humanitario-e-educacional-a-migrantes-internacionais189"
+      },
+      {
+        "id": "uems-89",
+        "titulo": "Reingresso especial",
+        "setor": "UNIDADES UNIVERSITÁRIAS",
+        "nivel": 3,
+        "etapaPresencial": null,
+        "demandaMensal": 2.0,
+        "demandaTexto": null,
+        "slug": "reingresso-especial83",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/reingresso-especial83"
+      },
+      {
+        "id": "uems-90",
+        "titulo": "Reserva de laboratório de ensino de geografia (LEG)",
+        "setor": "UNIDADES UNIVERSITÁRIAS",
+        "nivel": 5,
+        "etapaPresencial": null,
+        "demandaMensal": 0.0,
+        "demandaTexto": null,
+        "slug": "reserva-de-laboratorio-de-ensino-de-geografia-leg57",
+        "urlServico": "https://www.ms.gov.br/direitos-e-cidadania/reserva-de-laboratorio-de-ensino-de-geografia-leg57"
+      },
+      {
+        "id": "uems-91",
+        "titulo": "Solicitar atualização de dados cadastrais do acadêmico",
+        "setor": "UNIDADES UNIVERSITÁRIAS",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": 5.0,
+        "demandaTexto": null,
+        "slug": "atualizacao-de-dados-cadastrais-do-academico173",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/atualizacao-de-dados-cadastrais-do-academico173"
+      },
+      {
+        "id": "uems-92",
+        "titulo": "Solicitar atualização de dados cadastrais no SAU - Sistema Acadêmico da UEMS",
+        "setor": "UNIDADES UNIVERSITÁRIAS",
+        "nivel": 5,
+        "etapaPresencial": null,
+        "demandaMensal": 20.0,
+        "demandaTexto": null,
+        "slug": "atualizacao-de-dados-cadastrais-no-sau-sistema-academico-da-uems70",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/atualizacao-de-dados-cadastrais-no-sau-sistema-academico-da-uems70"
+      },
+      {
+        "id": "uems-93",
+        "titulo": "Solicitar cedência de espaço por cidadão externo",
+        "setor": "UNIDADES UNIVERSITÁRIAS",
+        "nivel": 2,
+        "etapaPresencial": null,
+        "demandaMensal": 10.0,
+        "demandaTexto": null,
+        "slug": "91-unidade-universitaria-de-campo-grande-gerencia-solicitacao-de-espacos75",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/91-unidade-universitaria-de-campo-grande-gerencia-solicitacao-de-espacos75"
+      },
+      {
+        "id": "uems-94",
+        "titulo": "Solicitar cessão de espaço",
+        "setor": "UNIDADES UNIVERSITÁRIAS",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": 1.0,
+        "demandaTexto": null,
+        "slug": "151-unidade-de-aquidauana-solicitacao-de-infraestruturas-e-espacos149",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/151-unidade-de-aquidauana-solicitacao-de-infraestruturas-e-espacos149"
+      },
+      {
+        "id": "uems-95",
+        "titulo": "Solicitar empréstimo de materiais",
+        "setor": "UNIDADES UNIVERSITÁRIAS",
+        "nivel": 3,
+        "etapaPresencial": null,
+        "demandaMensal": 1.0,
+        "demandaTexto": null,
+        "slug": "emprestimo-de-materiais7",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/emprestimo-de-materiais7"
+      },
+      {
+        "id": "uems-96",
+        "titulo": "Solicitar matrícula inicial",
+        "setor": "UNIDADES UNIVERSITÁRIAS",
+        "nivel": 3,
+        "etapaPresencial": null,
+        "demandaMensal": 5.0,
+        "demandaTexto": null,
+        "slug": "matricula-inicial93",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/matricula-inicial93"
+      },
+      {
+        "id": "uems-97",
+        "titulo": "Solicitar o uso do laboratório de informática",
+        "setor": "UNIDADES UNIVERSITÁRIAS",
+        "nivel": 2,
+        "etapaPresencial": null,
+        "demandaMensal": 0.0,
+        "demandaTexto": null,
+        "slug": "113-unidade-universitaria-de-mundo-novo-laboratorio-de-informatica173",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/113-unidade-universitaria-de-mundo-novo-laboratorio-de-informatica173"
+      },
+      {
+        "id": "uems-98",
+        "titulo": "Solicitar passe estudantil",
+        "setor": "UNIDADES UNIVERSITÁRIAS",
+        "nivel": 2,
+        "etapaPresencial": "Retirada do cartão na unidade da UEMS.",
+        "demandaMensal": 15.0,
+        "demandaTexto": null,
+        "slug": "92-unidade-universitaria-de-campo-grande-servico-de-atendimento-estudantil-passe-do-estudante15",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/92-unidade-universitaria-de-campo-grande-servico-de-atendimento-estudantil-passe-do-estudante15"
+      },
+      {
+        "id": "uems-99",
+        "titulo": "Solicitar Reingresso",
+        "setor": "UNIDADES UNIVERSITÁRIAS",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": 2.0,
+        "demandaTexto": null,
+        "slug": "reingresso51",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/reingresso51"
+      },
+      {
+        "id": "uems-100",
+        "titulo": "Solicitar reserva do laboratório de informática multiuso da UEMS Campo Grande – Bloco F Sala T10",
+        "setor": "UNIDADES UNIVERSITÁRIAS",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": 4.0,
+        "demandaTexto": null,
+        "slug": "reserva-do-laboratorio-de-informatica-multiuso-da-uems-campo-grande-bloco-f-sala-t10179",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/reserva-do-laboratorio-de-informatica-multiuso-da-uems-campo-grande-bloco-f-sala-t10179"
+      },
+      {
+        "id": "uems-101",
+        "titulo": "Solicitar serviços de gestão de de patrimônio, infraestrutura e reserva de veículos oficiais",
+        "setor": "UNIDADES UNIVERSITÁRIAS",
+        "nivel": 1,
+        "etapaPresencial": null,
+        "demandaMensal": 1.0,
+        "demandaTexto": null,
+        "slug": "solicitar-servicos-de-gestao-de-de-patrimonio-infraestrutura-e-reserva-de-veiculos-oficiais195",
+        "urlServico": "https://www.ms.gov.br/infraestrutura/solicitar-servicos-de-gestao-de-de-patrimonio-infraestrutura-e-reserva-de-veiculos-oficiais195"
+      },
+      {
+        "id": "uems-102",
+        "titulo": "Solicitar suporte em informática aos alunos, técnicos e professores da UEMS Campo Grande",
+        "setor": "UNIDADES UNIVERSITÁRIAS",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": 20.0,
+        "demandaTexto": null,
+        "slug": "suporte-aos-alunos-tecnicos-e-professores-da-uems-campo-grande59",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/suporte-aos-alunos-tecnicos-e-professores-da-uems-campo-grande59"
+      },
+      {
+        "id": "uems-103",
+        "titulo": "Solicitar utilização do espaço e/ou equipamentos do Laboratório de Geoprocessamento (LAGEO)",
+        "setor": "UNIDADES UNIVERSITÁRIAS",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": 0.0,
+        "demandaTexto": null,
+        "slug": "utilizacao-do-espaco-eou-equipamentos-do-laboratorio-de-geoprocessamento-lageo101",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/utilizacao-do-espaco-eou-equipamentos-do-laboratorio-de-geoprocessamento-lageo101"
+      },
+      {
+        "id": "uems-104",
+        "titulo": "Solicitação de certificados",
+        "setor": "UNIDADES UNIVERSITÁRIAS",
+        "nivel": 1,
+        "etapaPresencial": null,
+        "demandaMensal": 5.0,
+        "demandaTexto": null,
+        "slug": "solicitacao-de-certificados144",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/solicitacao-de-certificados144"
+      },
+      {
+        "id": "uems-105",
+        "titulo": "Solicitação de documentos",
+        "setor": "UNIDADES UNIVERSITÁRIAS",
+        "nivel": 3,
+        "etapaPresencial": null,
+        "demandaMensal": 30.0,
+        "demandaTexto": null,
+        "slug": "solicitacao-de-documentos33",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/solicitacao-de-documentos33"
+      },
+      {
+        "id": "uems-106",
+        "titulo": "Solicitação de revisão de prova",
+        "setor": "UNIDADES UNIVERSITÁRIAS",
+        "nivel": 3,
+        "etapaPresencial": null,
+        "demandaMensal": 0.0,
+        "demandaTexto": null,
+        "slug": "solicitacao-de-revisao-de-prova19",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/solicitacao-de-revisao-de-prova19"
+      },
+      {
+        "id": "uems-107",
+        "titulo": "Trancamento de matrícula de graduação",
+        "setor": "UNIDADES UNIVERSITÁRIAS",
+        "nivel": 5,
+        "etapaPresencial": null,
+        "demandaMensal": 2.0,
+        "demandaTexto": null,
+        "slug": "trancamento-de-matricula-de-graduacao49",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/trancamento-de-matricula-de-graduacao49"
+      },
+      {
+        "id": "uems-108",
+        "titulo": "Transferência interna",
+        "setor": "UNIDADES UNIVERSITÁRIAS",
+        "nivel": 1,
+        "etapaPresencial": null,
+        "demandaMensal": 5.0,
+        "demandaTexto": null,
+        "slug": "transferencia-interna37",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/transferencia-interna37"
+      },
+      {
+        "id": "uems-109",
+        "titulo": "Utilizar o espaço e equipamentos do laboratório de estudos (LAET)",
+        "setor": "UNIDADES UNIVERSITÁRIAS",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": 0.0,
+        "demandaTexto": null,
+        "slug": "uso-de-espaco-e-equipamentos-do-laet54",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/uso-de-espaco-e-equipamentos-do-laet54"
+      },
+      {
+        "id": "uems-110",
+        "titulo": "Orientações para consulta do acervo e ambiente virtual da biblioteca",
+        "setor": "Assessoria de Coordenação de Bibliotecas",
+        "nivel": 5,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "orientacoes-para-consulta-do-acervo-e-ambiente-virtual-da-biblioteca165",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/orientacoes-para-consulta-do-acervo-e-ambiente-virtual-da-biblioteca165"
+      },
+      {
+        "id": "uems-111",
+        "titulo": "Pedido de confecção de carteirinha da biblioteca",
+        "setor": "Assessoria de Coordenação de Bibliotecas",
+        "nivel": 1,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "pedido-de-confeccao-de-carteirinha-da-biblioteca151",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/pedido-de-confeccao-de-carteirinha-da-biblioteca151"
+      },
+      {
+        "id": "uems-112",
+        "titulo": "Pedido de empréstimo de exemplar",
+        "setor": "Assessoria de Coordenação de Bibliotecas",
+        "nivel": 1,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "pedido-de-emprestimo-de-exemplar146",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/pedido-de-emprestimo-de-exemplar146"
+      },
+      {
+        "id": "uems-113",
+        "titulo": "Recebimento de doação de livros",
+        "setor": "Assessoria de Coordenação de Bibliotecas",
+        "nivel": 3,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "recebimento-de-doacao-de-livros24",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/recebimento-de-doacao-de-livros24"
+      },
+      {
+        "id": "uems-114",
+        "titulo": "Renovar o empréstimo de livro",
+        "setor": "Assessoria de Coordenação de Bibliotecas",
+        "nivel": 5,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": "renovar-o-emprestimo-de-livro166",
+        "urlServico": "https://www.ms.gov.br/educacao-e-pesquisa/renovar-o-emprestimo-de-livro166"
+      },
+      {
+        "id": "uems-115",
+        "titulo": "Solicitar acesso a consulta supervisionada a acervo bibliográfico, digital e audiovisual",
+        "setor": "Assessoria de Coordenação de Bibliotecas",
+        "nivel": 1,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-116",
+        "titulo": "Solicitar visita cultural do acervo bibliográfico, audiovisual e digital",
+        "setor": "Assessoria de Coordenação de Bibliotecas",
+        "nivel": 1,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-117",
+        "titulo": "Elaboração de ficha catalográfica",
+        "setor": "Assessoria de Coordenação de Bibliotecas",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-118",
+        "titulo": "Emissão de Certidão de Nada Consta da Biblioteca",
+        "setor": "Assessoria de Coordenação de Bibliotecas",
+        "nivel": 5,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-119",
+        "titulo": "Orientação e acesso às Normas Técnicas (ABNT)",
+        "setor": "Assessoria de Coordenação de Bibliotecas",
+        "nivel": 5,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-120",
+        "titulo": "Comutação Bibliográfica",
+        "setor": "Assessoria de Coordenação de Bibliotecas",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-121",
+        "titulo": "Orientação e acesso ao Portal de Periódicos CAPES",
+        "setor": "Assessoria de Coordenação de Bibliotecas",
+        "nivel": 5,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-122",
+        "titulo": "Atendimento Personalizado e Orientação a Grupos",
+        "setor": "Assessoria de Coordenação de Bibliotecas",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-123",
+        "titulo": "Treinamentos informacionais",
+        "setor": "Assessoria de Coordenação de Bibliotecas",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
+      },
+      {
+        "id": "uems-124",
+        "titulo": "Atendimento e dúvidas realizadas por WhatsApp, e-mail e redes sociais",
+        "setor": "Assessoria de Coordenação de Bibliotecas",
+        "nivel": 4,
+        "etapaPresencial": null,
+        "demandaMensal": null,
+        "demandaTexto": null,
+        "slug": null,
+        "urlServico": null
       }
     ]
   }

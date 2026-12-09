@@ -22,6 +22,8 @@ test("nova navegação remove seleção de ação sem apagar filtros globais", (
 
 test("valores inválidos usam navegação válida; endereço original abre o Secretário", () => {
   assert.deepEqual(lerNavegacao(new URLSearchParams()), { nivel: "secretario", aba: "relatorio" });
-  assert.deepEqual(lerNavegacao(new URLSearchParams("visao=gerente&aba=ust")), { nivel: "gerente", aba: "prioridades" });
+  assert.deepEqual(lerNavegacao(new URLSearchParams("visao=gerente&aba=ust")), { nivel: "gerente", aba: "cronograma" });
+  // A Central de ação saiu (Duda, 09/12/2026): endereço antigo abre o cronograma.
+  assert.deepEqual(lerNavegacao(new URLSearchParams("visao=gerente&aba=prioridades")), { nivel: "gerente", aba: "cronograma" });
   assert.deepEqual(lerNavegacao(new URLSearchParams("visao=invalida&aba=naoexiste")), { nivel: "secretario", aba: "relatorio" });
 });

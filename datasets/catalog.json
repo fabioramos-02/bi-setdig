@@ -297,17 +297,6 @@
     "bytes": 379
   },
   {
-    "dataset": "censo",
-    "source": "censo",
-    "owner": "SETDIG",
-    "updatedAt": "2026-11-03T14:28:29.875003+00:00",
-    "frequency": "manual",
-    "version": "v2",
-    "schema": "data-platform/schemas/censo-censo.schema.json",
-    "rows": 29,
-    "bytes": 490446
-  },
-  {
     "dataset": "etapas-n4",
     "source": "censo",
     "owner": "SETDIG",
@@ -757,5 +746,16 @@
     "schema": "data-platform/schemas/tfs-painel-time.schema.json",
     "rows": 14,
     "bytes": 2189
+  },
+  {
+    "dataset": "censo",
+    "source": "censo",
+    "owner": "SETDIG",
+    "updatedAt": "2026-12-09T14:37:56.963520+00:00",
+    "frequency": "manual",
+    "version": "v2",
+    "schema": "data-platform/schemas/censo-censo.schema.json",
+    "rows": 34,
+    "bytes": 569315
   }
 ]

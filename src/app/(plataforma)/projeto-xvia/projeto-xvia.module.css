@@ -109,3 +109,31 @@
   .root[data-export="resumo"] .conteudo { display: none !important; }
   .root[data-export="resumo"] .resumoPrint { display: block; }
 }
+
+/* Visão do Secretário por frente (Duda, 09/12/2026). Mobile-first: uma coluna; duas a partir de 760px. */
+.ancora { margin: .5rem 0; max-inline-size: var(--ds-bi-reading-width); font-size: var(--ds-bi-headline-size); font-weight: var(--ds-bi-weight-emphasis); line-height: var(--ds-bi-headline-leading); }
+.blocoSec { display: flex; flex-direction: column; gap: var(--ds-spacing-8); border-top: 1px solid var(--ds-color-border); padding-top: var(--ds-spacing-16); margin-top: var(--ds-spacing-8); min-width: 0; }
+.blocoSec h3 { margin: 0; font-size: var(--ds-bi-heading-1-size); }
+.tituloLinha { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--ds-spacing-4) var(--ds-spacing-12); }
+.frentes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--ds-spacing-12); }
+.frentes > li { display: flex; flex-direction: column; gap: var(--ds-spacing-8); border: 1px solid var(--ds-color-border); border-radius: var(--ds-radius-md); padding: var(--ds-spacing-16); min-width: 0; }
+.frentes h4 { margin: 0; font-size: var(--ds-bi-body-size); font-weight: 700; }
+.numFrente { font-size: var(--ds-bi-body-small-size); color: var(--ds-color-text-secondary); white-space: nowrap; }
+.numFrente b { color: var(--ds-color-text-primary); font-size: var(--ds-bi-body-size); }
+.barra { height: .5rem; border-radius: 999px; background: var(--ds-color-background-muted); overflow: hidden; min-width: 0; }
+.barra > span { display: block; height: 100%; background: var(--ds-color-primary-600); }
+.rotulo { margin: 0; font-size: var(--ds-bi-body-small-size); font-weight: 600; color: var(--ds-color-text-secondary); }
+.destaques { margin: 0; padding-left: 1.1rem; display: flex; flex-direction: column; gap: var(--ds-spacing-4); font-size: var(--ds-bi-body-small-size); }
+.falta { margin: 0; font-size: var(--ds-bi-body-small-size); line-height: 1.5; }
+.texto { margin: 0; font-size: var(--ds-bi-body-size); line-height: 1.5; }
+.modulos { list-style: none; margin: var(--ds-spacing-4) 0 var(--ds-spacing-12); padding: 0; display: flex; flex-direction: column; gap: var(--ds-spacing-8); }
+.modulos > li { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "nome num" "barra barra"; align-items: center; gap: var(--ds-spacing-4) var(--ds-spacing-12); }
+.modulos > li > button { grid-area: nome; justify-self: start; text-align: left; }
+.modulos > li > .barra { grid-area: barra; }
+.modulos > li > .numFrente { grid-area: num; }
+.pendencias { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.pendencias > li { display: flex; flex-direction: column; gap: var(--ds-spacing-4); padding: var(--ds-spacing-12) 0; border-bottom: 1px solid var(--ds-color-border); }
+@media (min-width: 760px) {
+  .frentes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .modulos > li { grid-template-columns: minmax(10rem, 14rem) minmax(0, 1fr) 4.5rem; grid-template-areas: "nome barra num"; }
+}

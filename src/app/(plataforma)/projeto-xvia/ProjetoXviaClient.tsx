@@ -5,6 +5,7 @@ import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { ContentTopBar } from "@/components/ds/ContentTopBar";
 import { ExportarProjeto, type ModoExportacao } from "./ExportarProjeto";
 import { VisaoExecutiva } from "./VisaoExecutiva";
+import { gestaoSgd, prepararFrentes } from "@/lib/xvia-frentes";
 import { prepararResumoXvia } from "@/lib/xvia-resumo";
 import { destinoDaAba, enderecoDoDestino, enderecoSemFiltros, lerNavegacao, type DestinoProjeto, type NivelProjeto } from "@/lib/xvia-navegacao";
 import styles from "./projeto-xvia.module.css";
@@ -18,7 +19,6 @@ import { RelatorioMensal } from "./RelatorioMensal";
 import { QualidadeTab } from "./QualidadeTab";
 import { FinanceiroTab } from "./FinanceiroTab";
 import { ModulosTab } from "./ModulosTab";
-import { PrioridadesTab } from "./PrioridadesTab";
 import { CronogramaTab } from "./CronogramaTab";
 import { EntregasTab } from "./EntregasTab";
 import { EquipesTab } from "./EquipesTab";
@@ -104,22 +104,21 @@ export function ProjetoXviaClient({
     if (receberFoco) router.push(endereco, { scroll: false }); else router.replace(endereco, { scroll: false });
   };
   const irPara = (aba: string) => navegar(destinoDaAba(aba));
+  const frentes = useMemo(() => prepararFrentes(recorte, sprints, hoje), [recorte, sprints, hoje]);
+  const sgd = useMemo(() => gestaoSgd(recorte, hoje), [recorte, hoje]);
   const gestao = useMemo(() => prepararGestao({ itens: recorte, sprints, contrato, etp, financeiro, hoje }), [recorte, sprints, contrato, etp, financeiro, hoje]);
-  const grupoFila = params.get("grupo");
   const acaoConsulta = params.get("acao");
-  const alvoId = pedidoFoco?.alvo?.startsWith("prioridade-") ? Number(pedidoFoco.alvo.replace("prioridade-", "")) : null;
   const contextoGerente = `${descreverFiltros(filtros) || "Projeto inteiro"} · dados de ${dataRetrato}`;
   const niveis: { id: string; label: string; descricao: string; abas: TabItem[] }[] = [
     {
-      id: "secretario", label: "1. Visão do Secretário", descricao: "Conclusão, decisões e próximos passos.",
+      id: "secretario", label: "1. Visão do Secretário", descricao: "Entregas por frente, o que falta e quem resolve.",
       abas: [
-        { id: "relatorio", label: "Relatório do mês", content: <VisaoExecutiva resumo={resumo} contrato={contrato} onNavegar={navegar} /> },
+        { id: "relatorio", label: "Relatório do mês", content: <VisaoExecutiva resumo={resumo} frentes={frentes} sgd={sgd} onNavegar={navegar} /> },
       ],
     },
     {
-      id: "gerente", label: "2. Visão do Gerente", descricao: "O que está parado, quem resolve, cronograma, módulos, gasto por órgão e aceite.",
+      id: "gerente", label: "2. Visão do Gerente", descricao: "Cronograma por módulo, módulos, sprint, gasto por órgão e aceite.",
       abas: [
-        { id: "prioridades", label: "Central de ação", content: <PrioridadesTab key={`${params}-${pedidoFoco?.alvo ?? ""}`} gestao={gestao} frente={filtros.frente} grupo={ehAcaoGestao(grupoFila) ? grupoFila : ""} alvoId={alvoId} contexto={contextoGerente} onNavegar={navegar} /> },
         { id: "cronograma", label: "Cronograma", content: <CronogramaTab itens={recorte} sprints={sprints} hoje={hoje} modulo={filtros.modulo} onModuloChange={(v) => filtrar("modulo", v)} contexto={contextoGerente} onNavegar={navegar} /> },
         { id: "modulos", label: "Módulos", content: <ModulosTab modulos={gestao.modulos} contexto={contextoGerente} filtrar={filtrar} onNavegar={navegar} /> },
         { id: "fiscalizacao", label: "Sprint e acompanhamento", content: <FiscalizacaoTab dados={gestao.sprint} ans={contrato?.ans ?? null} bugs={bugsDoQa(soXvia(recorte))} contexto={contextoGerente} onNavegar={navegar} /> },
@@ -140,7 +139,7 @@ export function ProjetoXviaClient({
   ];
   const nivelAtual = niveis.find((n) => n.id === nivel) ?? niveis[0];
   const abas = nivelAtual.abas;
-  const trocarNivel = (id: string) => navegar({ nivel: id as NivelProjeto, aba: id === "gerente" ? "prioridades" : id === "detalhe" ? "ust" : "relatorio" }, false);
+  const trocarNivel = (id: string) => navegar({ nivel: id as NivelProjeto, aba: id === "gerente" ? "cronograma" : id === "detalhe" ? "ust" : "relatorio" }, false);
 
   return (
     <div className={`${styles.root} flex flex-col flex-1 min-w-0`} data-export={modoExport ?? undefined}>
@@ -160,7 +159,7 @@ export function ProjetoXviaClient({
             <Tabs items={abas} ativa={abas.some((a) => a.id === abaAtiva) ? abaAtiva : abas[0].id} onAtivaChange={(id) => navegar(destinoDaAba(id), false)} />}
         </div>
         <div className={styles.printOnly}><RelatorioMensal {...entrada} onIrPara={irPara} /></div>
-        <div className={styles.resumoPrint}><VisaoExecutiva resumo={resumo} contrato={contrato} onNavegar={navegar} /></div>
+        <div className={styles.resumoPrint}><VisaoExecutiva resumo={resumo} frentes={frentes} sgd={sgd} onNavegar={navegar} /></div>
       </main>
     </div>
   );

@@ -18,7 +18,6 @@ export function AcoesCronograma({ macro: m, onNavegar, conferirLigacoes }: { mac
       <div className={styles.cabecalho}><h3>{l.titulo}: {fmtNum(l.itens.length)}</h3><OrigemBotao origem={origem(l)} /></div>
       <p className={styles.ajuda}>{l.motivo} {l.acao} Os números desta ação consideram a X-VIA.</p>
       {l.itens.length > 0 && <div className={styles.links}>
-        <button type="button" onClick={() => onNavegar({ nivel: "gerente", aba: "prioridades", grupo: l.grupo, filtros: { frente: "X-VIA" }, alvo: "fila-gestao" })}>Tratar na Central de ação</button>
         <button type="button" onClick={() => onNavegar({ nivel: "detalhe", aba: "entregas", acao: l.grupo, filtros: { frente: "X-VIA" } })}>Consultar as entregas</button>
       </div>}
     </li>)}</ul>

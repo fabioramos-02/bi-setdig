@@ -50,8 +50,8 @@ export function RelatorioMensal(props: EntradaResumoXvia & { onIrPara: (aba: str
         <SlaSecao ans={contrato?.ans ?? null} bugs={bugsDoQa(xv)} onIrPara={onIrPara} />
       </SecaoRelatorio>
 
-      <SecaoRelatorio n={7} titulo="Pendências e problemas" acao={<BotaoLink onClick={() => onIrPara("prioridades")}>Ver todas</BotaoLink>}>
-        <p><b>{fmtNum(decisoes.length)}</b> entregas da X-VIA aguardam decisão, estão impedidas ou dependem de outra; <b>{fmtNum(atraso.length)}</b> passaram da sprint ou do prazo. A ação e o responsável no registro estão em Prioridades.</p>
+      <SecaoRelatorio n={7} titulo="Pendências e problemas" acao={<BotaoLink onClick={() => onIrPara("cronograma")}>Ver cronograma</BotaoLink>}>
+        <p><b>{fmtNum(decisoes.length)}</b> entregas da X-VIA aguardam decisão, estão impedidas ou dependem de outra; <b>{fmtNum(atraso.length)}</b> passaram da sprint ou do prazo. O responsável no registro está no cronograma de cada módulo.</p>
       </SecaoRelatorio>
 
       <SecaoRelatorio n={8} titulo="Fiscalização e aceite">
