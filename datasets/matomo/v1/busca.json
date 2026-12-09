@@ -2,13 +2,17 @@
   "dia": [
     {
       "termo": "ipva",
-      "buscas": 1
+      "buscas": 3
+    },
+    {
+      "termo": "itcd",
+      "buscas": 2
     }
   ],
   "semana": [
     {
       "termo": "ipva",
-      "buscas": 21
+      "buscas": 23
     },
     {
       "termo": "procon",
@@ -19,16 +23,16 @@
       "buscas": 5
     },
     {
+      "termo": "itcd",
+      "buscas": 3
+    },
+    {
       "termo": "inscrição estadual",
       "buscas": 2
     },
     {
       "termo": "substituição tributária",
       "buscas": 2
-    },
-    {
-      "termo": "itcd",
-      "buscas": 1
     },
     {
       "termo": "medcloud",
@@ -38,7 +42,7 @@
   "mes": [
     {
       "termo": "ipva",
-      "buscas": 78
+      "buscas": 80
     },
     {
       "termo": "servidor",
@@ -54,7 +58,7 @@
     },
     {
       "termo": "itcd",
-      "buscas": 6
+      "buscas": 8
     },
     {
       "termo": "substituição tributária",
@@ -88,7 +92,7 @@
   "ano": [
     {
       "termo": "ipva",
-      "buscas": 35239
+      "buscas": 35241
     },
     {
       "termo": "inscrição estadual",
@@ -104,7 +108,7 @@
     },
     {
       "termo": "itcd",
-      "buscas": 2289
+      "buscas": 2291
     },
     {
       "termo": "cidadão",

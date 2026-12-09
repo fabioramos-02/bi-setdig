@@ -1,20 +1,220 @@
 {
   "dia": [
     {
-      "slug": "realizar-cursos-de-aperfeicoamento-carga-horaria-acima-de-120-horas150",
-      "titulo": "Realizar cursos de aperfeiçoamento (carga horária acima de 120 horas)",
-      "orgaoSigla": "ESCOLAGOV",
-      "setor": "Diretoria de Formação Avançada e Educação Superior",
-      "categoria": "educacao-e-pesquisa",
-      "visitas": 3
-    },
-    {
       "slug": "emitir-guia-de-licenciamento-anual100",
       "titulo": "Emitir guia de licenciamento anual",
       "orgaoSigla": "DETRAN",
       "setor": "Diretoria de Registro e Controle de Veículos",
       "categoria": "transito-e-transportes",
+      "visitas": 11
+    },
+    {
+      "slug": "certidao-tributaria-estadual-emissao152",
+      "titulo": "Certidão tributária estadual - emissão (certidão negativa de débitos estaduais)",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Unidade de Cobrança e Controle de Créditos Tributários",
+      "categoria": "financas-e-impostos",
+      "visitas": 9
+    },
+    {
+      "slug": "realizar-cursos-de-aperfeicoamento-carga-horaria-acima-de-120-horas150",
+      "titulo": "Realizar cursos de aperfeiçoamento (carga horária acima de 120 horas)",
+      "orgaoSigla": "ESCOLAGOV",
+      "setor": "Diretoria de Formação Avançada e Educação Superior",
+      "categoria": "educacao-e-pesquisa",
+      "visitas": 8
+    },
+    {
+      "slug": "documento-de-arrecadacao-do-estado-de-mato-grosso-do-sul-daems-emissao5",
+      "titulo": "Documento de arrecadação do estado de Mato Grosso do Sul (DAEMS) - emissão",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Coordenadoria de Atendimento e Apoio ao Contribuinte",
+      "categoria": "financas-e-impostos",
+      "visitas": 6
+    },
+    {
+      "slug": "portal-e-fazenda-cadastro135",
+      "titulo": "e-Fazenda - cadastro",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Coordenadoria de Atendimento e Apoio ao Contribuinte",
+      "categoria": "financas-e-impostos",
+      "visitas": 6
+    },
+    {
+      "slug": "termo-de-verificacao-fiscal-tvf-ou-termo-de-apreensao-ta-baixa-ou-alteracao99",
+      "titulo": "Termo de Verificação Fiscal (TVF) ou Termo de Apreensão (TA) - baixa ou alteração",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Coordenadoria de Fiscalização de Mercadorias em Trânsito",
+      "categoria": "financas-e-impostos",
+      "visitas": 6
+    },
+    {
+      "slug": "consulta-tributaria121",
+      "titulo": "Consulta tributária",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Unidade de Consultas e Julgamento",
+      "categoria": "financas-e-impostos",
+      "visitas": 5
+    },
+    {
+      "slug": "solicitacao-de-curso-de-reciclagem-para-condutores-infratores28",
+      "titulo": "Cursar a Reciclagem para Condutor Infrator",
+      "orgaoSigla": "DETRAN",
+      "setor": "Diretoria de Educação de Trânsito",
+      "categoria": "transito-e-transportes",
+      "visitas": 5
+    },
+    {
+      "slug": "emissao-da-carteira-nacional-de-habilitacao174",
+      "titulo": "Pedir Renovação da Carteira Nacional de Habilitação - CNH",
+      "orgaoSigla": "DETRAN",
+      "setor": "Diretoria de Habilitação",
+      "categoria": "transito-e-transportes",
+      "visitas": 4
+    },
+    {
+      "slug": "051-boletim-on-line-de-acidente-de-transito-atendimento-sem-vitimas170",
+      "titulo": "Registrar Boletim de Ocorrencia de Sinistro de Trânsito –  Sem Vítimas",
+      "orgaoSigla": "PMMS",
+      "setor": "Policiamento de trânsito - Proteção de vidas no trânsito das cidades",
+      "categoria": "seguranca",
+      "visitas": 4
+    },
+    {
+      "slug": "solicitar-certidao-de-localizacao-quanto-ao-municipio183",
+      "titulo": "Solicitar certidão de localização quanto ao município",
+      "orgaoSigla": "AGRAER",
+      "setor": "Setor de Cartografia e Geoprocessamento",
+      "categoria": "agropecuaria-e-vida-rural",
       "visitas": 3
+    },
+    {
+      "slug": "participar-de-audiencia-e-consulta-publica-promovida-pela-agems69",
+      "titulo": "Participar de audiência e consulta pública promovida pela AGEMS",
+      "orgaoSigla": "AGEMS",
+      "setor": "Ouvidoria",
+      "categoria": "comunicacao-e-transparencia",
+      "visitas": 3
+    },
+    {
+      "slug": "patronato138",
+      "titulo": "Solicitar Carteira de Visitante do Sistema Prisional",
+      "orgaoSigla": "AGEPEN",
+      "setor": "Patronato Penitenciário",
+      "categoria": "direitos-e-cidadania",
+      "visitas": 3
+    },
+    {
+      "slug": "realizar-programa-ou-cursos-de-capacitacao-continuada91",
+      "titulo": "Realizar programa ou cursos de capacitação continuada",
+      "orgaoSigla": "ESCOLAGOV",
+      "setor": "Diretoria de Desenvolvimento Profissional",
+      "categoria": "educacao-e-pesquisa",
+      "visitas": 3
+    },
+    {
+      "slug": "documento-de-arrecadacao-do-estado-de-mato-grosso-do-sul-daems-retificacao-ou-apostilamento82",
+      "titulo": "Documento de arrecadação do estado de Mato Grosso do Sul (DAEMS) - retificação ou apostilamento",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Coordenadoria de Atendimento e Apoio ao Contribuinte",
+      "categoria": "financas-e-impostos",
+      "visitas": 3
+    },
+    {
+      "slug": "emitir-boleto-para-pagamento-de-ipva-ou-licenciamento-de-veiculos-em-divida-ativa158",
+      "titulo": "Emitir boleto para pagar IPVA ou licenciamento de veículos em Dívida Ativa",
+      "orgaoSigla": "PGE MS",
+      "setor": "Procuradoria de Controle da Dívida Ativa",
+      "categoria": "financas-e-impostos",
+      "visitas": 3
+    },
+    {
+      "slug": "fornecimento-de-medicamentos-da-assistencia-farmaceutica-estadual-componente-especializado188",
+      "titulo": "Solicitação, renovação e retirada de medicamentos do componente especializado - Assistência Farmacêutica Estadual",
+      "orgaoSigla": "SES",
+      "setor": "Coordenadoria da Assistência Farmacêutica",
+      "categoria": "saude-e-cuidado",
+      "visitas": 3
+    },
+    {
+      "slug": "ipva-desvinculacao-de-debitos-anteriores-para-veiculos-adquiridos-em-leilao92",
+      "titulo": "IPVA - leilão - desvinculação de débitos anteriores - particulares",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Unidade de Fiscalização do IPVA",
+      "categoria": "financas-e-impostos",
+      "visitas": 3
+    },
+    {
+      "slug": "cadastro-de-fornecedores36",
+      "titulo": "Aderir ao cadastro de fornecedores",
+      "orgaoSigla": "SAD",
+      "setor": "Cadastro de Fornecedores - E-Fornecedores",
+      "categoria": "administracao-publica",
+      "visitas": 2
+    },
+    {
+      "slug": "cadastrar-estabelecimento-como-comerciante-de-mudas-citricas100",
+      "titulo": "Registrar estabelecimento comerciante de mudas cítricas",
+      "orgaoSigla": "IAGRO",
+      "setor": "Divisão de Defesa Sanitária Vegetal",
+      "categoria": "agropecuaria-e-vida-rural",
+      "visitas": 2
+    },
+    {
+      "slug": "consultar-chamadas-publicas-da-fundect181",
+      "titulo": "Consultar Chamadas Públicas da Fundect",
+      "orgaoSigla": "FUNDECT",
+      "setor": "Diretoria Científica",
+      "categoria": "ciencia-e-tecnologia",
+      "visitas": 2
+    },
+    {
+      "slug": "solicitar-atendimento-no-proconms97",
+      "titulo": "Solicitar atendimento no Procon/MS",
+      "orgaoSigla": "SEAD",
+      "setor": "Secretaria Executiva de Orientação e Defesa do Consumidor",
+      "categoria": "direitos-e-cidadania",
+      "visitas": 2
+    },
+    {
+      "slug": "certidao-tributaria-estadual-emissao-certidao-circunstanciada-de-debitos-estaduais174",
+      "titulo": "Certidão tributária estadual - emissão (certidão circunstanciada de débitos estaduais)",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Unidade de Cobrança e Controle de Créditos Tributários",
+      "categoria": "financas-e-impostos",
+      "visitas": 2
+    },
+    {
+      "slug": "emitir-daems-pagar-emolumentos-e-taxas-a-pge132",
+      "titulo": "Emitir DAEMS – pagar emolumentos e taxas à PGE",
+      "orgaoSigla": "PGE MS",
+      "setor": "Diretoria de Execução Orçamentária, Financeira e Contábil",
+      "categoria": "financas-e-impostos",
+      "visitas": 2
+    },
+    {
+      "slug": "emitir-nota-fiscal-de-consumidor-eletronica170",
+      "titulo": "Nota fiscal de consumidor eletrônica (NFC-e), modelo 65 - credenciamento e CSC",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Unidade de Gestão de Documentos Fiscais Eletrônicos",
+      "categoria": "financas-e-impostos",
+      "visitas": 2
+    },
+    {
+      "slug": "escrituracao-fiscal-digital-efd-entrega44",
+      "titulo": "Escrituração fiscal digital (EFD) - entrega",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Unidade de Gestão de Documentos Fiscais Eletrônicos",
+      "categoria": "financas-e-impostos",
+      "visitas": 2
+    },
+    {
+      "slug": "ambulatorio1",
+      "titulo": "Solicitar consulta médica especializada",
+      "orgaoSigla": "FUNSAU",
+      "setor": "HOSPITAL REGIONAL DE MATO GROSSO DO SUL",
+      "categoria": "saude-e-cuidado",
+      "visitas": 2
     },
     {
       "slug": "solicitar-certidao-de-ocorrencia123",
@@ -25,6 +225,46 @@
       "visitas": 2
     },
     {
+      "slug": "requerer-aposentadoria-reserva-ou-reforma92",
+      "titulo": "Requerer a aposentadoria, reserva ou reforma",
+      "orgaoSigla": "AGEPREV",
+      "setor": "Gerência de Análise de Benefício",
+      "categoria": "trabalho-emprego-e-previdencia",
+      "visitas": 2
+    },
+    {
+      "slug": "inscricao-em-divida-ativa-certidao131",
+      "titulo": "Solicitar Certidão de Regularidade Fiscal",
+      "orgaoSigla": "PGE MS",
+      "setor": "Procuradoria de Controle da Dívida Ativa",
+      "categoria": "comunicacao-e-transparencia",
+      "visitas": 2
+    },
+    {
+      "slug": "solicitar-atestado-de-permanencia-carceraria48",
+      "titulo": "Solicitar atestado de permanência carcerária",
+      "orgaoSigla": "AGEPEN",
+      "setor": "Agência Estadual de Administração do Sistema Penitenciário",
+      "categoria": "direitos-e-cidadania",
+      "visitas": 2
+    },
+    {
+      "slug": "icms-restituicao-de-pagamento-indevido7",
+      "titulo": "ICMS - restituição de pagamento indevido",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Unidade de Análise de Benefícios Fiscais e de Revisão de Restituições",
+      "categoria": "financas-e-impostos",
+      "visitas": 2
+    },
+    {
+      "slug": "intencao-de-registro-de-preco-irp2",
+      "titulo": "Intenção de Registro de Preço (IRP)",
+      "orgaoSigla": "SAD",
+      "setor": "Licitação na Modalidade Leilão",
+      "categoria": "administracao-publica",
+      "visitas": 1
+    },
+    {
       "slug": "solicitar-peticionamento-processual146",
       "titulo": "Solicitar peticionamento processual",
       "orgaoSigla": "ESCOLAGOV",
@@ -33,48 +273,160 @@
       "visitas": 1
     },
     {
-      "slug": "consultar-chamadas-publicas-da-fundect181",
-      "titulo": "Consultar Chamadas Públicas da Fundect",
-      "orgaoSigla": "FUNDECT",
-      "setor": "Diretoria Científica",
-      "categoria": "ciencia-e-tecnologia",
+      "slug": "cadastro-e-utilizacao-do-app-transportador158",
+      "titulo": "Cadastrar no aplicativo transportador",
+      "orgaoSigla": "IAGRO",
+      "setor": "Divisão de Trânsito Agropecuário",
+      "categoria": "agropecuaria-e-vida-rural",
       "visitas": 1
     },
     {
-      "slug": "realizar-programa-ou-cursos-de-capacitacao-continuada91",
-      "titulo": "Realizar programa ou cursos de capacitação continuada",
+      "slug": "habilitacao-de-ficha-sanitaria26",
+      "titulo": "Habilitar ficha sanitária",
+      "orgaoSigla": "IAGRO",
+      "setor": "Divisão de Cadastro",
+      "categoria": "agropecuaria-e-vida-rural",
+      "visitas": 1
+    },
+    {
+      "slug": "requerimento-de-adesao-ao-pecoms-iagro7",
+      "titulo": "Aderir ao PECOMS",
+      "orgaoSigla": "IAGRO",
+      "setor": "Divisão de Execução de Auto de Infração e Multa",
+      "categoria": "agropecuaria-e-vida-rural",
+      "visitas": 1
+    },
+    {
+      "slug": "solicitar-requerimento-para-regularizacao-no-programa-estadual-de-reforma-agraria182",
+      "titulo": "Solicitar regularização de parcelas em assentamentos implantados pelo Estado de MS",
+      "orgaoSigla": "AGRAER",
+      "setor": "Setor de Agrimensura e Assentamentos",
+      "categoria": "agropecuaria-e-vida-rural",
+      "visitas": 1
+    },
+    {
+      "slug": "ouvidoria-de-seguranca-publica120",
+      "titulo": "Ouvidoria de Segurança Pública",
+      "orgaoSigla": "SEJUSP",
+      "setor": "Ouvidoria da Sejusp",
+      "categoria": "comunicacao-e-transparencia",
+      "visitas": 1
+    },
+    {
+      "slug": "registrar-pedido-de-acesso-a-informacao105",
+      "titulo": "Fazer pedido de acesso à informação",
+      "orgaoSigla": "CGE MS",
+      "setor": "Ouvidoria Geral do Estado de Mato Grosso do Sul",
+      "categoria": "comunicacao-e-transparencia",
+      "visitas": 1
+    },
+    {
+      "slug": "expedicao-de-carteira-de-identidade127",
+      "titulo": "Solicitar carteira de identidade",
+      "orgaoSigla": "CGP",
+      "setor": "Instituto de Idenficação",
+      "categoria": "direitos-e-cidadania",
+      "visitas": 1
+    },
+    {
+      "slug": "confirmar-a-autenticidade-de-certificacao-de-curso-ou-programa-de-educacao-continuada158",
+      "titulo": "Confirmar a autenticidade de certificações",
       "orgaoSigla": "ESCOLAGOV",
       "setor": "Diretoria de Desenvolvimento Profissional",
       "categoria": "educacao-e-pesquisa",
       "visitas": 1
     },
     {
-      "slug": "consulta-tributaria121",
-      "titulo": "Consulta tributária",
+      "slug": "emitir-certificado-de-conclusao-do-ensino-medio111",
+      "titulo": "Emitir certificado do ensino médio",
+      "orgaoSigla": "SED MS",
+      "setor": "Coordenadoria de Normatização Educacional",
+      "categoria": "educacao-e-pesquisa",
+      "visitas": 1
+    },
+    {
+      "slug": "pre-matricula-presencial-e-digital194",
+      "titulo": "Solicitar pré-matrícula presencial e digital",
+      "orgaoSigla": "SED MS",
+      "setor": "Central de Matrículas da REE/MS",
+      "categoria": "educacao-e-pesquisa",
+      "visitas": 1
+    },
+    {
+      "slug": "autenticar-livro-digital30",
+      "titulo": "Autenticar livro digital",
+      "orgaoSigla": "JUCEMS",
+      "setor": "Gerência de Registro",
+      "categoria": "empresa-industria-e-comercio",
+      "visitas": 1
+    },
+    {
+      "slug": "avaliar-programas-de-integridade119",
+      "titulo": "Avaliar programas de integridade de pessoas jurídicas de direito privado",
+      "orgaoSigla": "CGE MS",
+      "setor": "Diretoria Geral De Governança e Compliance",
+      "categoria": "empresa-industria-e-comercio",
+      "visitas": 1
+    },
+    {
+      "slug": "pesquisar-viabilidade198",
+      "titulo": "Pesquisar viabilidade",
+      "orgaoSigla": "JUCEMS",
+      "setor": "Gerência de Atendimento e Certidões",
+      "categoria": "empresa-industria-e-comercio",
+      "visitas": 1
+    },
+    {
+      "slug": "auto-de-lancamento-e-de-imposicao-de-multa-alim-impugnacao83",
+      "titulo": "Auto de lançamento e de imposição de multa (ALIM) - impugnação",
       "orgaoSigla": "SEFAZ MS",
       "setor": "Unidade de Consultas e Julgamento",
       "categoria": "financas-e-impostos",
       "visitas": 1
     },
     {
-      "slug": "emitir-boleto-para-pagamento-de-ipva-ou-licenciamento-de-veiculos-em-divida-ativa158",
-      "titulo": "Emitir boleto para pagar IPVA ou licenciamento de veículos em Dívida Ativa",
-      "orgaoSigla": "PGE MS",
-      "setor": "Procuradoria de Controle da Dívida Ativa",
+      "slug": "documentos-fiscais-inutilizacao-por-vencimento-ou-nao-utilizacao50",
+      "titulo": "Documentos fiscais - inutilização por vencimento ou não utilização",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Coordenadoria de Atendimento e Apoio ao Contribuinte",
       "categoria": "financas-e-impostos",
       "visitas": 1
     },
     {
-      "slug": "emitir-daems-pagar-emolumentos-e-taxas-a-pge132",
-      "titulo": "Emitir DAEMS – pagar emolumentos e taxas à PGE",
-      "orgaoSigla": "PGE MS",
-      "setor": "Diretoria de Execução Orçamentária, Financeira e Contábil",
+      "slug": "icms-calculo-para-recolhimento-espontaneo-normal-transporte-equalizacao-e-substituicao-tributaria83",
+      "titulo": "ICMS - cálculo para recolhimento espontâneo (Normal, Transporte, Equalização e Substituição Tributária)",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Coordenadoria de Atendimento e Apoio ao Contribuinte",
+      "categoria": "financas-e-impostos",
+      "visitas": 1
+    },
+    {
+      "slug": "icms-prorrogacao-de-prazo-para-retorno-de-mercadorias-ou-bens-remetidos-ou-recebidos-com-suspensao-ou-nao-incidencia-do-imposto26",
+      "titulo": "ICMS - prorrogação de prazo para retorno de mercadorias ou bens remetidos ou recebidos com suspensão ou não incidência do imposto",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Coordenadoria de Fiscalização do ICMS Indústria, Comércio e Serviços",
+      "categoria": "financas-e-impostos",
+      "visitas": 1
+    },
+    {
+      "slug": "impugnacao-ao-indice-de-participacao-dos-municipios-ipm50",
+      "titulo": "Impugnação ao Índice de Participação dos Municípios - IPM",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Coordenadoria de Apuração dos Índices de Participação dos Municípios",
       "categoria": "financas-e-impostos",
       "visitas": 1
     },
     {
       "slug": "ipva-compensacao-de-pagamento-indevido39",
       "titulo": "IPVA - compensação de pagamento indevido",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Unidade de Fiscalização do IPVA",
+      "categoria": "financas-e-impostos",
+      "visitas": 1
+    },
+    {
+      "slug": "ipva-desvinculacao-de-debitos-anteriores-para-veiculos-adquiridos-em-leilao-exclusivamente-administracoes-publicas-e-leiloeiros-oficiais187",
+      "titulo": "IPVA - leilão - desvinculação de débitos anteriores - Administração Pública e leiloeiros oficiais",
       "orgaoSigla": "SEFAZ MS",
       "setor": "Unidade de Fiscalização do IPVA",
       "categoria": "financas-e-impostos",
@@ -97,11 +449,43 @@
       "visitas": 1
     },
     {
-      "slug": "portal-e-fazenda-cadastro135",
-      "titulo": "e-Fazenda - cadastro",
-      "orgaoSigla": "SEFAZ MS",
-      "setor": "Coordenadoria de Atendimento e Apoio ao Contribuinte",
+      "slug": "pedido-de-parcelamento-eou-pagamento-de-debito-inscrito-em-divida-ativa67",
+      "titulo": "Pagar ou parcelar débito inscrito em Dívida Ativa",
+      "orgaoSigla": "PGE MS",
+      "setor": "Procuradoria de Controle da Dívida Ativa",
       "categoria": "financas-e-impostos",
+      "visitas": 1
+    },
+    {
+      "slug": "regime-especial-concessao-ou-renovacao-de-tratamento-diferenciado-no-cumprimento-de-obrigacoes-tributarias-relativas-ao-icms-na-prestacao-de-servico-de-transporte-e-na-armazenagem-de-etanol-combustivel-pelo-sistema-dutoviario156",
+      "titulo": "Regime especial - concessão ou renovação de tratamento diferenciado no cumprimento de obrigações tributárias relativas ao ICMS na prestação de serviço de transporte e na armazenagem de etanol combustível pelo sistema dutoviário",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Coordenadoria de Fiscalização do ICMS Substituição Tributária",
+      "categoria": "financas-e-impostos",
+      "visitas": 1
+    },
+    {
+      "slug": "revisao-de-divergencias-regularize-ja180",
+      "titulo": "Revisão de informações de Meios de Pagamento - Regularize Já",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Unidade de Análise e Informações Fiscais",
+      "categoria": "financas-e-impostos",
+      "visitas": 1
+    },
+    {
+      "slug": "licenciamento-ambiental36",
+      "titulo": "Licenciamento Ambiental",
+      "orgaoSigla": "IMASUL",
+      "setor": "Gerência de Licenciamento Ambiental",
+      "categoria": "meio-ambiente",
+      "visitas": 1
+    },
+    {
+      "slug": "solicitar-pedido-de-vista-e-copia105",
+      "titulo": "Solicitar cópia de processo ambiental",
+      "orgaoSigla": "IMASUL",
+      "setor": "Gerência da Central de Atendimento",
+      "categoria": "meio-ambiente",
       "visitas": 1
     },
     {
@@ -110,6 +494,70 @@
       "orgaoSigla": "FUNSAU",
       "setor": "HOSPITAL REGIONAL DE MATO GROSSO DO SUL",
       "categoria": "saude-e-cuidado",
+      "visitas": 1
+    },
+    {
+      "slug": "cadastrar-empresas-e-profissionais-que-exercam-atividades-relacionadas-a-prevencao-contra-incendio-panico-e-outros-riscos71",
+      "titulo": "Cadastrar empresas e profissionais que exerçam atividades relacionadas à prevenção contra incêndio, pânico e outros riscos",
+      "orgaoSigla": "CBMMS",
+      "setor": "Diretoria de Atividades Técnicas",
+      "categoria": "seguranca",
+      "visitas": 1
+    },
+    {
+      "slug": "expedicao-de-certidao-de-antecedentes-criminais35",
+      "titulo": "Emitir certidão de antecedentes criminais",
+      "orgaoSigla": "CGP",
+      "setor": "Instituto de Idenficação",
+      "categoria": "seguranca",
+      "visitas": 1
+    },
+    {
+      "slug": "localizar-pessoa-privada-de-liberdade21",
+      "titulo": "Localizar pessoa privada de liberdade",
+      "orgaoSigla": "AGEPEN",
+      "setor": "Ouvidoria",
+      "categoria": "seguranca",
+      "visitas": 1
+    },
+    {
+      "slug": "solicitar-suporte-tecnico-relacionado-a-seguranca-contra-incendio-e-panico5",
+      "titulo": "Solicitar suporte técnico relacionado à segurança contra incêndio e pânico",
+      "orgaoSigla": "CBMMS",
+      "setor": "Diretoria de Atividades Técnicas",
+      "categoria": "seguranca",
+      "visitas": 1
+    },
+    {
+      "slug": "anunciar-vagas-de-emprego-no-sine-sistema-nacional-de-emprego71",
+      "titulo": "Consultar vagas de emprego",
+      "orgaoSigla": "FUNTRAB",
+      "setor": "INTERMEDIAÇÃO DE EMPREGOS",
+      "categoria": "trabalho-emprego-e-previdencia",
+      "visitas": 1
+    },
+    {
+      "slug": "contestacao-administrativa-de-multa-autuacao-e-penalidades159",
+      "titulo": "Contestar multa, autuação ou penalidades",
+      "orgaoSigla": "DETRAN",
+      "setor": "Gerência Especial de Penalidades e Coordenação do RENAINF",
+      "categoria": "transito-e-transportes",
+      "visitas": 1
+    },
+    {
+      "slug": "identificacao-de-condutor-infrator-em-autuacoes-do-detran-ms68",
+      "titulo": "Identificar condutor infrator em autuações",
+      "orgaoSigla": "DETRAN",
+      "setor": "Diretoria de Habilitação",
+      "categoria": "transito-e-transportes",
+      "visitas": 1
+    },
+    {
+      "slug": "solicitacao-de-remarcacao-de-chassi-eou-motor-do-veiculo173",
+      "titulo": "Solicitar remarcação de chassi ou motor do veículo",
+      "orgaoSigla": "DETRAN",
+      "setor": "Diretoria de Registro e Controle de Veículos",
+      "categoria": "transito-e-transportes",
       "visitas": 1
     }
   ],
@@ -120,7 +568,7 @@
       "orgaoSigla": "DETRAN",
       "setor": "Diretoria de Registro e Controle de Veículos",
       "categoria": "transito-e-transportes",
-      "visitas": 54
+      "visitas": 62
     },
     {
       "slug": "certidao-tributaria-estadual-emissao152",
@@ -128,11 +576,19 @@
       "orgaoSigla": "SEFAZ MS",
       "setor": "Unidade de Cobrança e Controle de Créditos Tributários",
       "categoria": "financas-e-impostos",
-      "visitas": 42
+      "visitas": 51
     },
     {
       "slug": "documento-de-arrecadacao-do-estado-de-mato-grosso-do-sul-daems-emissao5",
       "titulo": "Documento de arrecadação do estado de Mato Grosso do Sul (DAEMS) - emissão",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Coordenadoria de Atendimento e Apoio ao Contribuinte",
+      "categoria": "financas-e-impostos",
+      "visitas": 30
+    },
+    {
+      "slug": "portal-e-fazenda-cadastro135",
+      "titulo": "e-Fazenda - cadastro",
       "orgaoSigla": "SEFAZ MS",
       "setor": "Coordenadoria de Atendimento e Apoio ao Contribuinte",
       "categoria": "financas-e-impostos",
@@ -144,15 +600,23 @@
       "orgaoSigla": "AGEPEN",
       "setor": "Patronato Penitenciário",
       "categoria": "direitos-e-cidadania",
-      "visitas": 19
+      "visitas": 22
     },
     {
-      "slug": "portal-e-fazenda-cadastro135",
-      "titulo": "e-Fazenda - cadastro",
-      "orgaoSigla": "SEFAZ MS",
-      "setor": "Coordenadoria de Atendimento e Apoio ao Contribuinte",
-      "categoria": "financas-e-impostos",
-      "visitas": 19
+      "slug": "051-boletim-on-line-de-acidente-de-transito-atendimento-sem-vitimas170",
+      "titulo": "Registrar Boletim de Ocorrencia de Sinistro de Trânsito –  Sem Vítimas",
+      "orgaoSigla": "PMMS",
+      "setor": "Policiamento de trânsito - Proteção de vidas no trânsito das cidades",
+      "categoria": "seguranca",
+      "visitas": 20
+    },
+    {
+      "slug": "realizar-cursos-de-aperfeicoamento-carga-horaria-acima-de-120-horas150",
+      "titulo": "Realizar cursos de aperfeiçoamento (carga horária acima de 120 horas)",
+      "orgaoSigla": "ESCOLAGOV",
+      "setor": "Diretoria de Formação Avançada e Educação Superior",
+      "categoria": "educacao-e-pesquisa",
+      "visitas": 18
     },
     {
       "slug": "ipva-consulta-de-debito54",
@@ -163,20 +627,28 @@
       "visitas": 18
     },
     {
-      "slug": "051-boletim-on-line-de-acidente-de-transito-atendimento-sem-vitimas170",
-      "titulo": "Registrar Boletim de Ocorrencia de Sinistro de Trânsito –  Sem Vítimas",
-      "orgaoSigla": "PMMS",
-      "setor": "Policiamento de trânsito - Proteção de vidas no trânsito das cidades",
-      "categoria": "seguranca",
+      "slug": "termo-de-verificacao-fiscal-tvf-ou-termo-de-apreensao-ta-baixa-ou-alteracao99",
+      "titulo": "Termo de Verificação Fiscal (TVF) ou Termo de Apreensão (TA) - baixa ou alteração",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Coordenadoria de Fiscalização de Mercadorias em Trânsito",
+      "categoria": "financas-e-impostos",
+      "visitas": 17
+    },
+    {
+      "slug": "consulta-tributaria121",
+      "titulo": "Consulta tributária",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Unidade de Consultas e Julgamento",
+      "categoria": "financas-e-impostos",
       "visitas": 16
     },
     {
-      "slug": "realizar-cursos-de-aperfeicoamento-carga-horaria-acima-de-120-horas150",
-      "titulo": "Realizar cursos de aperfeiçoamento (carga horária acima de 120 horas)",
-      "orgaoSigla": "ESCOLAGOV",
-      "setor": "Diretoria de Formação Avançada e Educação Superior",
-      "categoria": "educacao-e-pesquisa",
-      "visitas": 13
+      "slug": "solicitacao-de-curso-de-reciclagem-para-condutores-infratores28",
+      "titulo": "Cursar a Reciclagem para Condutor Infrator",
+      "orgaoSigla": "DETRAN",
+      "setor": "Diretoria de Educação de Trânsito",
+      "categoria": "transito-e-transportes",
+      "visitas": 15
     },
     {
       "slug": "localizar-pessoa-privada-de-liberdade21",
@@ -184,7 +656,7 @@
       "orgaoSigla": "AGEPEN",
       "setor": "Ouvidoria",
       "categoria": "seguranca",
-      "visitas": 13
+      "visitas": 14
     },
     {
       "slug": "ipva-reducao-do-ipva-para-proprietario-ou-possuidor-paraplegico-ou-portador-de-deficiencia-fisica104",
@@ -203,14 +675,6 @@
       "visitas": 12
     },
     {
-      "slug": "consulta-tributaria121",
-      "titulo": "Consulta tributária",
-      "orgaoSigla": "SEFAZ MS",
-      "setor": "Unidade de Consultas e Julgamento",
-      "categoria": "financas-e-impostos",
-      "visitas": 12
-    },
-    {
       "slug": "validar-documentos144",
       "titulo": "Validar documentos",
       "orgaoSigla": "JUCEMS",
@@ -219,10 +683,10 @@
       "visitas": 11
     },
     {
-      "slug": "termo-de-verificacao-fiscal-tvf-ou-termo-de-apreensao-ta-baixa-ou-alteracao99",
-      "titulo": "Termo de Verificação Fiscal (TVF) ou Termo de Apreensão (TA) - baixa ou alteração",
-      "orgaoSigla": "SEFAZ MS",
-      "setor": "Coordenadoria de Fiscalização de Mercadorias em Trânsito",
+      "slug": "emitir-boleto-para-pagamento-de-ipva-ou-licenciamento-de-veiculos-em-divida-ativa158",
+      "titulo": "Emitir boleto para pagar IPVA ou licenciamento de veículos em Dívida Ativa",
+      "orgaoSigla": "PGE MS",
+      "setor": "Procuradoria de Controle da Dívida Ativa",
       "categoria": "financas-e-impostos",
       "visitas": 11
     },
@@ -235,6 +699,14 @@
       "visitas": 11
     },
     {
+      "slug": "participar-de-audiencia-e-consulta-publica-promovida-pela-agems69",
+      "titulo": "Participar de audiência e consulta pública promovida pela AGEMS",
+      "orgaoSigla": "AGEMS",
+      "setor": "Ouvidoria",
+      "categoria": "comunicacao-e-transparencia",
+      "visitas": 10
+    },
+    {
       "slug": "solicitar-certidao-de-ocorrencia123",
       "titulo": "Obter certidão de ocorrência",
       "orgaoSigla": "CBMMS",
@@ -243,19 +715,27 @@
       "visitas": 10
     },
     {
-      "slug": "solicitacao-de-curso-de-reciclagem-para-condutores-infratores28",
-      "titulo": "Cursar a Reciclagem para Condutor Infrator",
-      "orgaoSigla": "DETRAN",
-      "setor": "Diretoria de Educação de Trânsito",
-      "categoria": "transito-e-transportes",
-      "visitas": 10
+      "slug": "certidao-tributaria-estadual-emissao-certidao-circunstanciada-de-debitos-estaduais174",
+      "titulo": "Certidão tributária estadual - emissão (certidão circunstanciada de débitos estaduais)",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Unidade de Cobrança e Controle de Créditos Tributários",
+      "categoria": "financas-e-impostos",
+      "visitas": 9
     },
     {
-      "slug": "emitir-boleto-para-pagamento-de-ipva-ou-licenciamento-de-veiculos-em-divida-ativa158",
-      "titulo": "Emitir boleto para pagar IPVA ou licenciamento de veículos em Dívida Ativa",
-      "orgaoSigla": "PGE MS",
-      "setor": "Procuradoria de Controle da Dívida Ativa",
-      "categoria": "financas-e-impostos",
+      "slug": "contestacao-administrativa-de-multa-autuacao-e-penalidades159",
+      "titulo": "Contestar multa, autuação ou penalidades",
+      "orgaoSigla": "DETRAN",
+      "setor": "Gerência Especial de Penalidades e Coordenação do RENAINF",
+      "categoria": "transito-e-transportes",
+      "visitas": 9
+    },
+    {
+      "slug": "emissao-da-carteira-nacional-de-habilitacao174",
+      "titulo": "Pedir Renovação da Carteira Nacional de Habilitação - CNH",
+      "orgaoSigla": "DETRAN",
+      "setor": "Diretoria de Habilitação",
+      "categoria": "transito-e-transportes",
       "visitas": 9
     },
     {
@@ -267,6 +747,30 @@
       "visitas": 8
     },
     {
+      "slug": "documento-de-arrecadacao-do-estado-de-mato-grosso-do-sul-daems-retificacao-ou-apostilamento82",
+      "titulo": "Documento de arrecadação do estado de Mato Grosso do Sul (DAEMS) - retificação ou apostilamento",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Coordenadoria de Atendimento e Apoio ao Contribuinte",
+      "categoria": "financas-e-impostos",
+      "visitas": 8
+    },
+    {
+      "slug": "escrituracao-fiscal-digital-efd-entrega44",
+      "titulo": "Escrituração fiscal digital (EFD) - entrega",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Unidade de Gestão de Documentos Fiscais Eletrônicos",
+      "categoria": "financas-e-impostos",
+      "visitas": 8
+    },
+    {
+      "slug": "licenciamento-ambiental36",
+      "titulo": "Licenciamento Ambiental",
+      "orgaoSigla": "IMASUL",
+      "setor": "Gerência de Licenciamento Ambiental",
+      "categoria": "meio-ambiente",
+      "visitas": 8
+    },
+    {
       "slug": "delegacia-virtual-devir105",
       "titulo": "Registrar boletim de ocorrências on-line",
       "orgaoSigla": "PCMS",
@@ -275,11 +779,19 @@
       "visitas": 8
     },
     {
-      "slug": "contestacao-administrativa-de-multa-autuacao-e-penalidades159",
-      "titulo": "Contestar multa, autuação ou penalidades",
-      "orgaoSigla": "DETRAN",
-      "setor": "Gerência Especial de Penalidades e Coordenação do RENAINF",
-      "categoria": "transito-e-transportes",
+      "slug": "anunciar-vagas-de-emprego-no-sine-sistema-nacional-de-emprego71",
+      "titulo": "Consultar vagas de emprego",
+      "orgaoSigla": "FUNTRAB",
+      "setor": "INTERMEDIAÇÃO DE EMPREGOS",
+      "categoria": "trabalho-emprego-e-previdencia",
+      "visitas": 8
+    },
+    {
+      "slug": "pesquisar-viabilidade198",
+      "titulo": "Pesquisar viabilidade",
+      "orgaoSigla": "JUCEMS",
+      "setor": "Gerência de Atendimento e Certidões",
+      "categoria": "empresa-industria-e-comercio",
       "visitas": 8
     },
     {
@@ -291,11 +803,19 @@
       "visitas": 8
     },
     {
-      "slug": "participar-de-audiencia-e-consulta-publica-promovida-pela-agems69",
-      "titulo": "Participar de audiência e consulta pública promovida pela AGEMS",
-      "orgaoSigla": "AGEMS",
-      "setor": "Ouvidoria",
-      "categoria": "comunicacao-e-transparencia",
+      "slug": "expedicao-de-carteira-de-identidade127",
+      "titulo": "Solicitar carteira de identidade",
+      "orgaoSigla": "CGP",
+      "setor": "Instituto de Idenficação",
+      "categoria": "direitos-e-cidadania",
+      "visitas": 7
+    },
+    {
+      "slug": "realizar-programa-ou-cursos-de-capacitacao-continuada91",
+      "titulo": "Realizar programa ou cursos de capacitação continuada",
+      "orgaoSigla": "ESCOLAGOV",
+      "setor": "Diretoria de Desenvolvimento Profissional",
+      "categoria": "educacao-e-pesquisa",
       "visitas": 7
     },
     {
@@ -307,26 +827,18 @@
       "visitas": 7
     },
     {
-      "slug": "certidao-tributaria-estadual-emissao-certidao-circunstanciada-de-debitos-estaduais174",
-      "titulo": "Certidão tributária estadual - emissão (certidão circunstanciada de débitos estaduais)",
+      "slug": "documentos-fiscais-inutilizacao-por-vencimento-ou-nao-utilizacao50",
+      "titulo": "Documentos fiscais - inutilização por vencimento ou não utilização",
       "orgaoSigla": "SEFAZ MS",
-      "setor": "Unidade de Cobrança e Controle de Créditos Tributários",
+      "setor": "Coordenadoria de Atendimento e Apoio ao Contribuinte",
       "categoria": "financas-e-impostos",
       "visitas": 7
     },
     {
-      "slug": "licenciamento-ambiental36",
-      "titulo": "Licenciamento Ambiental",
-      "orgaoSigla": "IMASUL",
-      "setor": "Gerência de Licenciamento Ambiental",
-      "categoria": "meio-ambiente",
-      "visitas": 7
-    },
-    {
-      "slug": "anunciar-vagas-de-emprego-no-sine-sistema-nacional-de-emprego71",
-      "titulo": "Consultar vagas de emprego",
-      "orgaoSigla": "FUNTRAB",
-      "setor": "INTERMEDIAÇÃO DE EMPREGOS",
+      "slug": "requerer-aposentadoria-reserva-ou-reforma92",
+      "titulo": "Requerer a aposentadoria, reserva ou reforma",
+      "orgaoSigla": "AGEPREV",
+      "setor": "Gerência de Análise de Benefício",
       "categoria": "trabalho-emprego-e-previdencia",
       "visitas": 7
     },
@@ -347,11 +859,11 @@
       "visitas": 7
     },
     {
-      "slug": "pesquisar-viabilidade198",
-      "titulo": "Pesquisar viabilidade",
-      "orgaoSigla": "JUCEMS",
-      "setor": "Gerência de Atendimento e Certidões",
-      "categoria": "empresa-industria-e-comercio",
+      "slug": "expedicao-de-certidao-de-antecedentes-criminais35",
+      "titulo": "Emitir certidão de antecedentes criminais",
+      "orgaoSigla": "CGP",
+      "setor": "Instituto de Idenficação",
+      "categoria": "seguranca",
       "visitas": 7
     },
     {
@@ -395,10 +907,10 @@
       "visitas": 6
     },
     {
-      "slug": "expedicao-de-carteira-de-identidade127",
-      "titulo": "Solicitar carteira de identidade",
-      "orgaoSigla": "CGP",
-      "setor": "Instituto de Idenficação",
+      "slug": "solicitar-atendimento-no-proconms97",
+      "titulo": "Solicitar atendimento no Procon/MS",
+      "orgaoSigla": "SEAD",
+      "setor": "Secretaria Executiva de Orientação e Defesa do Consumidor",
       "categoria": "direitos-e-cidadania",
       "visitas": 6
     },
@@ -587,18 +1099,10 @@
       "visitas": 6
     },
     {
-      "slug": "documentos-fiscais-inutilizacao-por-vencimento-ou-nao-utilizacao50",
-      "titulo": "Documentos fiscais - inutilização por vencimento ou não utilização",
-      "orgaoSigla": "SEFAZ MS",
-      "setor": "Coordenadoria de Atendimento e Apoio ao Contribuinte",
-      "categoria": "financas-e-impostos",
-      "visitas": 6
-    },
-    {
-      "slug": "escrituracao-fiscal-digital-efd-entrega44",
-      "titulo": "Escrituração fiscal digital (EFD) - entrega",
-      "orgaoSigla": "SEFAZ MS",
-      "setor": "Unidade de Gestão de Documentos Fiscais Eletrônicos",
+      "slug": "emitir-daems-pagar-emolumentos-e-taxas-a-pge132",
+      "titulo": "Emitir DAEMS – pagar emolumentos e taxas à PGE",
+      "orgaoSigla": "PGE MS",
+      "setor": "Diretoria de Execução Orçamentária, Financeira e Contábil",
       "categoria": "financas-e-impostos",
       "visitas": 6
     },
@@ -651,42 +1155,10 @@
       "visitas": 6
     },
     {
-      "slug": "expedicao-de-certidao-de-antecedentes-criminais35",
-      "titulo": "Emitir certidão de antecedentes criminais",
-      "orgaoSigla": "CGP",
-      "setor": "Instituto de Idenficação",
-      "categoria": "seguranca",
-      "visitas": 6
-    },
-    {
-      "slug": "realizar-programa-ou-cursos-de-capacitacao-continuada91",
-      "titulo": "Realizar programa ou cursos de capacitação continuada",
-      "orgaoSigla": "ESCOLAGOV",
-      "setor": "Diretoria de Desenvolvimento Profissional",
-      "categoria": "educacao-e-pesquisa",
-      "visitas": 5
-    },
-    {
       "slug": "contribuicoes-previstas-na-lei-complementar-no-932001-fadefe-e-pro-desenvolve-pedido-de-parcelamento-de-debito-ppd85",
       "titulo": "Contribuições previstas na Lei Complementar nº 93/2001 (FADEFE e PRÓ-DESENVOLVE) - pedido de parcelamento de débito (PPD)",
       "orgaoSigla": "SEFAZ MS",
       "setor": "Coordenadoria de Incentivos Fiscais e Desenvolvimento Econômico",
-      "categoria": "financas-e-impostos",
-      "visitas": 5
-    },
-    {
-      "slug": "documento-de-arrecadacao-do-estado-de-mato-grosso-do-sul-daems-retificacao-ou-apostilamento82",
-      "titulo": "Documento de arrecadação do estado de Mato Grosso do Sul (DAEMS) - retificação ou apostilamento",
-      "orgaoSigla": "SEFAZ MS",
-      "setor": "Coordenadoria de Atendimento e Apoio ao Contribuinte",
-      "categoria": "financas-e-impostos",
-      "visitas": 5
-    },
-    {
-      "slug": "emitir-daems-pagar-emolumentos-e-taxas-a-pge132",
-      "titulo": "Emitir DAEMS – pagar emolumentos e taxas à PGE",
-      "orgaoSigla": "PGE MS",
-      "setor": "Diretoria de Execução Orçamentária, Financeira e Contábil",
       "categoria": "financas-e-impostos",
       "visitas": 5
     },
@@ -707,27 +1179,19 @@
       "visitas": 5
     },
     {
-      "slug": "requerer-aposentadoria-reserva-ou-reforma92",
-      "titulo": "Requerer a aposentadoria, reserva ou reforma",
-      "orgaoSigla": "AGEPREV",
-      "setor": "Gerência de Análise de Benefício",
-      "categoria": "trabalho-emprego-e-previdencia",
-      "visitas": 5
-    },
-    {
-      "slug": "emissao-da-carteira-nacional-de-habilitacao174",
-      "titulo": "Pedir Renovação da Carteira Nacional de Habilitação - CNH",
-      "orgaoSigla": "DETRAN",
-      "setor": "Diretoria de Habilitação",
-      "categoria": "transito-e-transportes",
-      "visitas": 5
-    },
-    {
       "slug": "cadastro-do-comercio-industria-e-servicos-ccis-inscricao-de-cerealista119",
       "titulo": "Cadastro do comércio, indústria e serviços (CCIS) - inscrição de cerealista",
       "orgaoSigla": "SEFAZ MS",
       "setor": "Coordenadoria de Fiscalização do ICMS Agricultura e Pecuária",
       "categoria": "empresa-industria-e-comercio",
+      "visitas": 5
+    },
+    {
+      "slug": "ipva-desvinculacao-de-debitos-anteriores-para-veiculos-adquiridos-em-leilao92",
+      "titulo": "IPVA - leilão - desvinculação de débitos anteriores - particulares",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Unidade de Fiscalização do IPVA",
+      "categoria": "financas-e-impostos",
       "visitas": 5
     },
     {
@@ -755,11 +1219,11 @@
       "visitas": 4
     },
     {
-      "slug": "solicitar-atendimento-no-proconms97",
-      "titulo": "Solicitar atendimento no Procon/MS",
-      "orgaoSigla": "SEAD",
-      "setor": "Secretaria Executiva de Orientação e Defesa do Consumidor",
-      "categoria": "direitos-e-cidadania",
+      "slug": "consultar-chamadas-publicas-da-fundect181",
+      "titulo": "Consultar Chamadas Públicas da Fundect",
+      "orgaoSigla": "FUNDECT",
+      "setor": "Diretoria Científica",
+      "categoria": "ciencia-e-tecnologia",
       "visitas": 4
     },
     {
@@ -883,6 +1347,14 @@
       "visitas": 4
     },
     {
+      "slug": "icms-calculo-para-recolhimento-espontaneo-normal-transporte-equalizacao-e-substituicao-tributaria83",
+      "titulo": "ICMS - cálculo para recolhimento espontâneo (Normal, Transporte, Equalização e Substituição Tributária)",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Coordenadoria de Atendimento e Apoio ao Contribuinte",
+      "categoria": "financas-e-impostos",
+      "visitas": 4
+    },
+    {
       "slug": "ipva-troca-de-veiculo-reducao-p-pessoa-com-deficiencia-pcd39",
       "titulo": "IPVA - troca de veículo - redução para pessoa com deficiência (PcD)",
       "orgaoSigla": "SEFAZ MS",
@@ -915,10 +1387,26 @@
       "visitas": 4
     },
     {
+      "slug": "habilitacao-de-ficha-sanitaria26",
+      "titulo": "Habilitar ficha sanitária",
+      "orgaoSigla": "IAGRO",
+      "setor": "Divisão de Cadastro",
+      "categoria": "agropecuaria-e-vida-rural",
+      "visitas": 4
+    },
+    {
       "slug": "pedido-de-parcelamento-de-debito-ppd-de-ipva-exercicios-anteriores-autoparcelamento38",
       "titulo": "Pedido de parcelamento de débito (PPD) de IPVA - exercícios anteriores (autoparcelamento)",
       "orgaoSigla": "SEFAZ MS",
       "setor": "Unidade de Cobrança e Controle de Créditos Tributários",
+      "categoria": "financas-e-impostos",
+      "visitas": 4
+    },
+    {
+      "slug": "pedido-de-parcelamento-eou-pagamento-de-debito-inscrito-em-divida-ativa67",
+      "titulo": "Pagar ou parcelar débito inscrito em Dívida Ativa",
+      "orgaoSigla": "PGE MS",
+      "setor": "Procuradoria de Controle da Dívida Ativa",
       "categoria": "financas-e-impostos",
       "visitas": 4
     },
@@ -939,11 +1427,11 @@
       "visitas": 3
     },
     {
-      "slug": "consultar-chamadas-publicas-da-fundect181",
-      "titulo": "Consultar Chamadas Públicas da Fundect",
-      "orgaoSigla": "FUNDECT",
-      "setor": "Diretoria Científica",
-      "categoria": "ciencia-e-tecnologia",
+      "slug": "solicitar-certidao-de-localizacao-quanto-ao-municipio183",
+      "titulo": "Solicitar certidão de localização quanto ao município",
+      "orgaoSigla": "AGRAER",
+      "setor": "Setor de Cartografia e Geoprocessamento",
+      "categoria": "agropecuaria-e-vida-rural",
       "visitas": 3
     },
     {
@@ -963,11 +1451,35 @@
       "visitas": 3
     },
     {
+      "slug": "emitir-certificado-de-conclusao-do-ensino-medio111",
+      "titulo": "Emitir certificado do ensino médio",
+      "orgaoSigla": "SED MS",
+      "setor": "Coordenadoria de Normatização Educacional",
+      "categoria": "educacao-e-pesquisa",
+      "visitas": 3
+    },
+    {
       "slug": "identificar-as-instituicoes-de-ensino-que-oferecem-descontos-e-gerar-documentos-para-uso38",
       "titulo": "Obter descontos em instituições de ensino parceiras",
       "orgaoSigla": "ESCOLAGOV",
       "setor": "Diretoria de Expansão Institucional e Planejamento Estratégico",
       "categoria": "educacao-e-pesquisa",
+      "visitas": 3
+    },
+    {
+      "slug": "pre-matricula-presencial-e-digital194",
+      "titulo": "Solicitar pré-matrícula presencial e digital",
+      "orgaoSigla": "SED MS",
+      "setor": "Central de Matrículas da REE/MS",
+      "categoria": "educacao-e-pesquisa",
+      "visitas": 3
+    },
+    {
+      "slug": "auto-de-lancamento-e-de-imposicao-de-multa-alim-impugnacao83",
+      "titulo": "Auto de lançamento e de imposição de multa (ALIM) - impugnação",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Unidade de Consultas e Julgamento",
+      "categoria": "financas-e-impostos",
       "visitas": 3
     },
     {
@@ -1003,10 +1515,10 @@
       "visitas": 3
     },
     {
-      "slug": "icms-calculo-para-recolhimento-espontaneo-normal-transporte-equalizacao-e-substituicao-tributaria83",
-      "titulo": "ICMS - cálculo para recolhimento espontâneo (Normal, Transporte, Equalização e Substituição Tributária)",
+      "slug": "icms-restituicao-de-pagamento-indevido7",
+      "titulo": "ICMS - restituição de pagamento indevido",
       "orgaoSigla": "SEFAZ MS",
-      "setor": "Coordenadoria de Atendimento e Apoio ao Contribuinte",
+      "setor": "Unidade de Análise de Benefícios Fiscais e de Revisão de Restituições",
       "categoria": "financas-e-impostos",
       "visitas": 3
     },
@@ -1019,8 +1531,24 @@
       "visitas": 3
     },
     {
+      "slug": "solicitar-pedido-de-vista-e-copia105",
+      "titulo": "Solicitar cópia de processo ambiental",
+      "orgaoSigla": "IMASUL",
+      "setor": "Gerência da Central de Atendimento",
+      "categoria": "meio-ambiente",
+      "visitas": 3
+    },
+    {
       "slug": "consulta-de-medicamentos-ofertados-pelo-sistema-unico-de-saude-sus72",
       "titulo": "Consultar medicamentos ofertados pelo Sistema Único de Saúde - SUS",
+      "orgaoSigla": "SES",
+      "setor": "Coordenadoria da Assistência Farmacêutica",
+      "categoria": "saude-e-cuidado",
+      "visitas": 3
+    },
+    {
+      "slug": "fornecimento-de-medicamentos-da-assistencia-farmaceutica-estadual-componente-especializado188",
+      "titulo": "Solicitação, renovação e retirada de medicamentos do componente especializado - Assistência Farmacêutica Estadual",
       "orgaoSigla": "SES",
       "setor": "Coordenadoria da Assistência Farmacêutica",
       "categoria": "saude-e-cuidado",
@@ -1043,11 +1571,11 @@
       "visitas": 3
     },
     {
-      "slug": "habilitacao-de-ficha-sanitaria26",
-      "titulo": "Habilitar ficha sanitária",
-      "orgaoSigla": "IAGRO",
-      "setor": "Divisão de Cadastro",
-      "categoria": "agropecuaria-e-vida-rural",
+      "slug": "solicitar-atestado-de-permanencia-carceraria48",
+      "titulo": "Solicitar atestado de permanência carcerária",
+      "orgaoSigla": "AGEPEN",
+      "setor": "Agência Estadual de Administração do Sistema Penitenciário",
+      "categoria": "direitos-e-cidadania",
       "visitas": 3
     },
     {
@@ -1059,12 +1587,12 @@
       "visitas": 3
     },
     {
-      "slug": "pedido-de-parcelamento-eou-pagamento-de-debito-inscrito-em-divida-ativa67",
-      "titulo": "Pagar ou parcelar débito inscrito em Dívida Ativa",
-      "orgaoSigla": "PGE MS",
-      "setor": "Procuradoria de Controle da Dívida Ativa",
-      "categoria": "financas-e-impostos",
-      "visitas": 3
+      "slug": "cadastro-de-fornecedores36",
+      "titulo": "Aderir ao cadastro de fornecedores",
+      "orgaoSigla": "SAD",
+      "setor": "Cadastro de Fornecedores - E-Fornecedores",
+      "categoria": "administracao-publica",
+      "visitas": 2
     },
     {
       "slug": "solicitacao-de-diarias-para-servidores-da-fundect16",
@@ -1072,6 +1600,22 @@
       "orgaoSigla": "FUNDECT",
       "setor": "Unidade Setorial/Seccional de Controle Interno",
       "categoria": "administracao-publica",
+      "visitas": 2
+    },
+    {
+      "slug": "cadastrar-estabelecimento-como-comerciante-de-mudas-citricas100",
+      "titulo": "Registrar estabelecimento comerciante de mudas cítricas",
+      "orgaoSigla": "IAGRO",
+      "setor": "Divisão de Defesa Sanitária Vegetal",
+      "categoria": "agropecuaria-e-vida-rural",
+      "visitas": 2
+    },
+    {
+      "slug": "solicitar-requerimento-para-regularizacao-no-programa-estadual-de-reforma-agraria182",
+      "titulo": "Solicitar regularização de parcelas em assentamentos implantados pelo Estado de MS",
+      "orgaoSigla": "AGRAER",
+      "setor": "Setor de Agrimensura e Assentamentos",
+      "categoria": "agropecuaria-e-vida-rural",
       "visitas": 2
     },
     {
@@ -1107,19 +1651,19 @@
       "visitas": 2
     },
     {
-      "slug": "emitir-certificado-de-conclusao-do-ensino-medio111",
-      "titulo": "Emitir certificado do ensino médio",
-      "orgaoSigla": "SED MS",
-      "setor": "Coordenadoria de Normatização Educacional",
+      "slug": "confirmar-a-autenticidade-de-certificacao-de-curso-ou-programa-de-educacao-continuada158",
+      "titulo": "Confirmar a autenticidade de certificações",
+      "orgaoSigla": "ESCOLAGOV",
+      "setor": "Diretoria de Desenvolvimento Profissional",
       "categoria": "educacao-e-pesquisa",
       "visitas": 2
     },
     {
-      "slug": "pre-matricula-presencial-e-digital194",
-      "titulo": "Solicitar pré-matrícula presencial e digital",
-      "orgaoSigla": "SED MS",
-      "setor": "Central de Matrículas da REE/MS",
-      "categoria": "educacao-e-pesquisa",
+      "slug": "autenticar-livro-digital30",
+      "titulo": "Autenticar livro digital",
+      "orgaoSigla": "JUCEMS",
+      "setor": "Gerência de Registro",
+      "categoria": "empresa-industria-e-comercio",
       "visitas": 2
     },
     {
@@ -1159,14 +1703,6 @@
       "titulo": "Análise das obrigações socioeconômicas pactuadas em Termo de Acordo - Benefício da Lei Complementar nº 93/2001",
       "orgaoSigla": "SEFAZ MS",
       "setor": "Coordenadoria de Incentivos Fiscais e Desenvolvimento Econômico",
-      "categoria": "financas-e-impostos",
-      "visitas": 2
-    },
-    {
-      "slug": "auto-de-lancamento-e-de-imposicao-de-multa-alim-impugnacao83",
-      "titulo": "Auto de lançamento e de imposição de multa (ALIM) - impugnação",
-      "orgaoSigla": "SEFAZ MS",
-      "setor": "Unidade de Consultas e Julgamento",
       "categoria": "financas-e-impostos",
       "visitas": 2
     },
@@ -1275,6 +1811,14 @@
       "visitas": 2
     },
     {
+      "slug": "emitir-nota-fiscal-de-consumidor-eletronica170",
+      "titulo": "Nota fiscal de consumidor eletrônica (NFC-e), modelo 65 - credenciamento e CSC",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Unidade de Gestão de Documentos Fiscais Eletrônicos",
+      "categoria": "financas-e-impostos",
+      "visitas": 2
+    },
+    {
       "slug": "escrituracao-fiscal-digital-efd-baixa-de-notificacao52",
       "titulo": "Escrituração fiscal digital (EFD) - baixa de notificação",
       "orgaoSigla": "SEFAZ MS",
@@ -1315,14 +1859,6 @@
       "visitas": 2
     },
     {
-      "slug": "icms-restituicao-de-pagamento-indevido7",
-      "titulo": "ICMS - restituição de pagamento indevido",
-      "orgaoSigla": "SEFAZ MS",
-      "setor": "Unidade de Análise de Benefícios Fiscais e de Revisão de Restituições",
-      "categoria": "financas-e-impostos",
-      "visitas": 2
-    },
-    {
       "slug": "ipva-compensacao-de-pagamento-indevido39",
       "titulo": "IPVA - compensação de pagamento indevido",
       "orgaoSigla": "SEFAZ MS",
@@ -1347,11 +1883,11 @@
       "visitas": 2
     },
     {
-      "slug": "solicitar-pedido-de-vista-e-copia105",
-      "titulo": "Solicitar cópia de processo ambiental",
-      "orgaoSigla": "IMASUL",
-      "setor": "Gerência da Central de Atendimento",
-      "categoria": "meio-ambiente",
+      "slug": "ambulatorio1",
+      "titulo": "Solicitar consulta médica especializada",
+      "orgaoSigla": "FUNSAU",
+      "setor": "HOSPITAL REGIONAL DE MATO GROSSO DO SUL",
+      "categoria": "saude-e-cuidado",
       "visitas": 2
     },
     {
@@ -1387,6 +1923,22 @@
       "visitas": 2
     },
     {
+      "slug": "cadastro-e-utilizacao-do-app-transportador158",
+      "titulo": "Cadastrar no aplicativo transportador",
+      "orgaoSigla": "IAGRO",
+      "setor": "Divisão de Trânsito Agropecuário",
+      "categoria": "agropecuaria-e-vida-rural",
+      "visitas": 2
+    },
+    {
+      "slug": "inscricao-em-divida-ativa-certidao131",
+      "titulo": "Solicitar Certidão de Regularidade Fiscal",
+      "orgaoSigla": "PGE MS",
+      "setor": "Procuradoria de Controle da Dívida Ativa",
+      "categoria": "comunicacao-e-transparencia",
+      "visitas": 2
+    },
+    {
       "slug": "emissao-de-copia-de-laudos-periciais145",
       "titulo": "Solicitar cópia de laudos periciais",
       "orgaoSigla": "CGP",
@@ -1407,6 +1959,14 @@
       "titulo": "Central de Orientação à Cidadania e Gestão Pública",
       "orgaoSigla": "SEC",
       "setor": "Unidade Setorial/Seccional de Controle Interno",
+      "categoria": "administracao-publica",
+      "visitas": 1
+    },
+    {
+      "slug": "intencao-de-registro-de-preco-irp2",
+      "titulo": "Intenção de Registro de Preço (IRP)",
+      "orgaoSigla": "SAD",
+      "setor": "Licitação na Modalidade Leilão",
       "categoria": "administracao-publica",
       "visitas": 1
     },
@@ -1491,14 +2051,6 @@
       "visitas": 1
     },
     {
-      "slug": "cadastro-e-utilizacao-do-app-transportador158",
-      "titulo": "Cadastrar no aplicativo transportador",
-      "orgaoSigla": "IAGRO",
-      "setor": "Divisão de Trânsito Agropecuário",
-      "categoria": "agropecuaria-e-vida-rural",
-      "visitas": 1
-    },
-    {
       "slug": "credito-rural132",
       "titulo": "Solicitar atendimento técnico para acesso a recursos financeiros disponibilizados por instituições do sistema nacional de crédito rural",
       "orgaoSigla": "AGRAER",
@@ -1519,6 +2071,14 @@
       "titulo": "Aderir ao programa de verticalização da produção agropecuária do estado do MS",
       "orgaoSigla": "AGRAER",
       "setor": "Gerencia de Desenvolvimento Agrário e Extensão Rural",
+      "categoria": "agropecuaria-e-vida-rural",
+      "visitas": 1
+    },
+    {
+      "slug": "requerimento-de-adesao-ao-pecoms-iagro7",
+      "titulo": "Aderir ao PECOMS",
+      "orgaoSigla": "IAGRO",
+      "setor": "Divisão de Execução de Auto de Infração e Multa",
       "categoria": "agropecuaria-e-vida-rural",
       "visitas": 1
     },
@@ -1547,11 +2107,11 @@
       "visitas": 1
     },
     {
-      "slug": "solicitar-requerimento-para-regularizacao-no-programa-estadual-de-reforma-agraria182",
-      "titulo": "Solicitar regularização de parcelas em assentamentos implantados pelo Estado de MS",
-      "orgaoSigla": "AGRAER",
-      "setor": "Setor de Agrimensura e Assentamentos",
-      "categoria": "agropecuaria-e-vida-rural",
+      "slug": "ouvidoria-de-seguranca-publica120",
+      "titulo": "Ouvidoria de Segurança Pública",
+      "orgaoSigla": "SEJUSP",
+      "setor": "Ouvidoria da Sejusp",
+      "categoria": "comunicacao-e-transparencia",
       "visitas": 1
     },
     {
@@ -1559,6 +2119,14 @@
       "titulo": "Registrar denúncia",
       "orgaoSigla": "SEAD",
       "setor": "Unidade Setorial/Seccional de Controle Interno",
+      "categoria": "comunicacao-e-transparencia",
+      "visitas": 1
+    },
+    {
+      "slug": "registrar-pedido-de-acesso-a-informacao105",
+      "titulo": "Fazer pedido de acesso à informação",
+      "orgaoSigla": "CGE MS",
+      "setor": "Ouvidoria Geral do Estado de Mato Grosso do Sul",
       "categoria": "comunicacao-e-transparencia",
       "visitas": 1
     },
@@ -1595,14 +2163,6 @@
       "visitas": 1
     },
     {
-      "slug": "solicitar-atestado-de-permanencia-carceraria48",
-      "titulo": "Solicitar atestado de permanência carcerária",
-      "orgaoSigla": "AGEPEN",
-      "setor": "Agência Estadual de Administração do Sistema Penitenciário",
-      "categoria": "direitos-e-cidadania",
-      "visitas": 1
-    },
-    {
       "slug": "solicitar-carteira-de-identificacao-por-nome-social-cns171",
       "titulo": "Solicitar carteira de identificação por nome social - CNS",
       "orgaoSigla": "SEC",
@@ -1615,14 +2175,6 @@
       "titulo": "Acessar à Carteira de Identificação Estudantil (CDIEMS)",
       "orgaoSigla": "SED MS",
       "setor": "Superintendência de Informação e Tecnologia",
-      "categoria": "educacao-e-pesquisa",
-      "visitas": 1
-    },
-    {
-      "slug": "confirmar-a-autenticidade-de-certificacao-de-curso-ou-programa-de-educacao-continuada158",
-      "titulo": "Confirmar a autenticidade de certificações",
-      "orgaoSigla": "ESCOLAGOV",
-      "setor": "Diretoria de Desenvolvimento Profissional",
       "categoria": "educacao-e-pesquisa",
       "visitas": 1
     },
@@ -1643,10 +2195,10 @@
       "visitas": 1
     },
     {
-      "slug": "autenticar-livro-digital30",
-      "titulo": "Autenticar livro digital",
-      "orgaoSigla": "JUCEMS",
-      "setor": "Gerência de Registro",
+      "slug": "avaliar-programas-de-integridade119",
+      "titulo": "Avaliar programas de integridade de pessoas jurídicas de direito privado",
+      "orgaoSigla": "CGE MS",
+      "setor": "Diretoria Geral De Governança e Compliance",
       "categoria": "empresa-industria-e-comercio",
       "visitas": 1
     },
@@ -1688,30 +2240,6 @@
       "orgaoSigla": "FUNDESPORTE",
       "setor": "PROGRAMA DE FORMAÇÃO E CAPACITAÇÃO EM EDUCAÇÃO FÍSICA, ATIVIDADE FÍSICA PARA A SAÚDE, DESPORTO, PARADESPORTO, ARBITRAGEM E LAZER",
       "categoria": "esporte-e-lazer",
-      "visitas": 1
-    },
-    {
-      "slug": "ipva-desvinculacao-de-debitos-anteriores-para-veiculos-adquiridos-em-leilao-exclusivamente-administracoes-publicas-e-leiloeiros-oficiais187",
-      "titulo": "IPVA - leilão - desvinculação de débitos anteriores - Administração Pública e leiloeiros oficiais",
-      "orgaoSigla": "SEFAZ MS",
-      "setor": "Unidade de Fiscalização do IPVA",
-      "categoria": "financas-e-impostos",
-      "visitas": 1
-    },
-    {
-      "slug": "ipva-desvinculacao-de-debitos-anteriores-para-veiculos-adquiridos-em-leilao92",
-      "titulo": "IPVA - leilão - desvinculação de débitos anteriores - particulares",
-      "orgaoSigla": "SEFAZ MS",
-      "setor": "Unidade de Fiscalização do IPVA",
-      "categoria": "financas-e-impostos",
-      "visitas": 1
-    },
-    {
-      "slug": "ipva-reducao-da-base-de-calculo-do-ipva-para-veiculos-de-frotista18",
-      "titulo": "IPVA - redução da base de cálculo do IPVA para veículos de frotista",
-      "orgaoSigla": "SEFAZ MS",
-      "setor": "Unidade de Fiscalização do IPVA",
-      "categoria": "financas-e-impostos",
       "visitas": 1
     },
     {
@@ -1811,6 +2339,14 @@
       "visitas": 1
     },
     {
+      "slug": "cadastrar-empresas-e-profissionais-que-exercam-atividades-relacionadas-a-prevencao-contra-incendio-panico-e-outros-riscos71",
+      "titulo": "Cadastrar empresas e profissionais que exerçam atividades relacionadas à prevenção contra incêndio, pânico e outros riscos",
+      "orgaoSigla": "CBMMS",
+      "setor": "Diretoria de Atividades Técnicas",
+      "categoria": "seguranca",
+      "visitas": 1
+    },
+    {
       "slug": "solicitar-atendimento-pre-hospitalar87",
       "titulo": "Solicitar atendimento pré-hospitalar",
       "orgaoSigla": "CBMMS",
@@ -1831,6 +2367,14 @@
       "titulo": "Solicitar emissão de Carteira de Identidade Funcional",
       "orgaoSigla": "AGEPEN",
       "setor": "Núcleo de Identidade Funcional",
+      "categoria": "seguranca",
+      "visitas": 1
+    },
+    {
+      "slug": "solicitar-suporte-tecnico-relacionado-a-seguranca-contra-incendio-e-panico5",
+      "titulo": "Solicitar suporte técnico relacionado à segurança contra incêndio e pânico",
+      "orgaoSigla": "CBMMS",
+      "setor": "Diretoria de Atividades Técnicas",
       "categoria": "seguranca",
       "visitas": 1
     },
@@ -1883,6 +2427,14 @@
       "visitas": 1
     },
     {
+      "slug": "identificacao-de-condutor-infrator-em-autuacoes-do-detran-ms68",
+      "titulo": "Identificar condutor infrator em autuações",
+      "orgaoSigla": "DETRAN",
+      "setor": "Diretoria de Habilitação",
+      "categoria": "transito-e-transportes",
+      "visitas": 1
+    },
+    {
       "slug": "permissao-para-a-utilizacao-eou-ocupacao-das-faixas-de-dominio152",
       "titulo": "Pedir Termo de Autorização para implantação de infraestrutura de redes (cabos ou dutos) na faixa de domínio.",
       "orgaoSigla": "AGESUL",
@@ -1893,6 +2445,14 @@
     {
       "slug": "solicitacao-de-baixa-definitiva-de-cadastro-de-veiculo55",
       "titulo": "Solicitar baixa definitiva do veículo",
+      "orgaoSigla": "DETRAN",
+      "setor": "Diretoria de Registro e Controle de Veículos",
+      "categoria": "transito-e-transportes",
+      "visitas": 1
+    },
+    {
+      "slug": "solicitacao-de-remarcacao-de-chassi-eou-motor-do-veiculo173",
+      "titulo": "Solicitar remarcação de chassi ou motor do veículo",
       "orgaoSigla": "DETRAN",
       "setor": "Diretoria de Registro e Controle de Veículos",
       "categoria": "transito-e-transportes",
@@ -1922,7 +2482,7 @@
       "orgaoSigla": "DETRAN",
       "setor": "Diretoria de Registro e Controle de Veículos",
       "categoria": "transito-e-transportes",
-      "visitas": 145
+      "visitas": 153
     },
     {
       "slug": "certidao-tributaria-estadual-emissao152",
@@ -1930,7 +2490,7 @@
       "orgaoSigla": "SEFAZ MS",
       "setor": "Unidade de Cobrança e Controle de Créditos Tributários",
       "categoria": "financas-e-impostos",
-      "visitas": 110
+      "visitas": 119
     },
     {
       "slug": "documento-de-arrecadacao-do-estado-de-mato-grosso-do-sul-daems-emissao5",
@@ -1938,7 +2498,7 @@
       "orgaoSigla": "SEFAZ MS",
       "setor": "Coordenadoria de Atendimento e Apoio ao Contribuinte",
       "categoria": "financas-e-impostos",
-      "visitas": 77
+      "visitas": 83
     },
     {
       "slug": "portal-e-fazenda-cadastro135",
@@ -1946,7 +2506,7 @@
       "orgaoSigla": "SEFAZ MS",
       "setor": "Coordenadoria de Atendimento e Apoio ao Contribuinte",
       "categoria": "financas-e-impostos",
-      "visitas": 72
+      "visitas": 77
     },
     {
       "slug": "ipva-reducao-do-ipva-para-proprietario-ou-possuidor-paraplegico-ou-portador-de-deficiencia-fisica104",
@@ -1962,7 +2522,7 @@
       "orgaoSigla": "AGEPEN",
       "setor": "Patronato Penitenciário",
       "categoria": "direitos-e-cidadania",
-      "visitas": 50
+      "visitas": 53
     },
     {
       "slug": "realizar-cursos-de-aperfeicoamento-carga-horaria-acima-de-120-horas150",
@@ -1970,7 +2530,15 @@
       "orgaoSigla": "ESCOLAGOV",
       "setor": "Diretoria de Formação Avançada e Educação Superior",
       "categoria": "educacao-e-pesquisa",
-      "visitas": 38
+      "visitas": 43
+    },
+    {
+      "slug": "051-boletim-on-line-de-acidente-de-transito-atendimento-sem-vitimas170",
+      "titulo": "Registrar Boletim de Ocorrencia de Sinistro de Trânsito –  Sem Vítimas",
+      "orgaoSigla": "PMMS",
+      "setor": "Policiamento de trânsito - Proteção de vidas no trânsito das cidades",
+      "categoria": "seguranca",
+      "visitas": 41
     },
     {
       "slug": "cadastro-do-comercio-industria-e-servicos-ccis-inscricao-de-contribuinte-localizado-em-outras-unidades-da-federacao-como-responsavel-pelo-recolhimento-do-icms-nas-operacoes-destinadas-a-consumidor-final-icms-difcon53",
@@ -1981,20 +2549,12 @@
       "visitas": 38
     },
     {
-      "slug": "051-boletim-on-line-de-acidente-de-transito-atendimento-sem-vitimas170",
-      "titulo": "Registrar Boletim de Ocorrencia de Sinistro de Trânsito –  Sem Vítimas",
-      "orgaoSigla": "PMMS",
-      "setor": "Policiamento de trânsito - Proteção de vidas no trânsito das cidades",
-      "categoria": "seguranca",
-      "visitas": 37
-    },
-    {
       "slug": "termo-de-verificacao-fiscal-tvf-ou-termo-de-apreensao-ta-baixa-ou-alteracao99",
       "titulo": "Termo de Verificação Fiscal (TVF) ou Termo de Apreensão (TA) - baixa ou alteração",
       "orgaoSigla": "SEFAZ MS",
       "setor": "Coordenadoria de Fiscalização de Mercadorias em Trânsito",
       "categoria": "financas-e-impostos",
-      "visitas": 31
+      "visitas": 37
     },
     {
       "slug": "expedicao-de-carteira-de-identidade127",
@@ -2002,7 +2562,15 @@
       "orgaoSigla": "CGP",
       "setor": "Instituto de Idenficação",
       "categoria": "direitos-e-cidadania",
-      "visitas": 31
+      "visitas": 32
+    },
+    {
+      "slug": "consulta-tributaria121",
+      "titulo": "Consulta tributária",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Unidade de Consultas e Julgamento",
+      "categoria": "financas-e-impostos",
+      "visitas": 32
     },
     {
       "slug": "solicitar-certidao-de-ocorrencia123",
@@ -2013,20 +2581,20 @@
       "visitas": 29
     },
     {
-      "slug": "consulta-tributaria121",
-      "titulo": "Consulta tributária",
-      "orgaoSigla": "SEFAZ MS",
-      "setor": "Unidade de Consultas e Julgamento",
-      "categoria": "financas-e-impostos",
-      "visitas": 28
-    },
-    {
       "slug": "localizar-pessoa-privada-de-liberdade21",
       "titulo": "Localizar pessoa privada de liberdade",
       "orgaoSigla": "AGEPEN",
       "setor": "Ouvidoria",
       "categoria": "seguranca",
-      "visitas": 27
+      "visitas": 28
+    },
+    {
+      "slug": "solicitacao-de-curso-de-reciclagem-para-condutores-infratores28",
+      "titulo": "Cursar a Reciclagem para Condutor Infrator",
+      "orgaoSigla": "DETRAN",
+      "setor": "Diretoria de Educação de Trânsito",
+      "categoria": "transito-e-transportes",
+      "visitas": 26
     },
     {
       "slug": "delegacia-virtual-devir105",
@@ -2034,6 +2602,14 @@
       "orgaoSigla": "PCMS",
       "setor": "Delegacia Virtual",
       "categoria": "seguranca",
+      "visitas": 25
+    },
+    {
+      "slug": "emitir-boleto-para-pagamento-de-ipva-ou-licenciamento-de-veiculos-em-divida-ativa158",
+      "titulo": "Emitir boleto para pagar IPVA ou licenciamento de veículos em Dívida Ativa",
+      "orgaoSigla": "PGE MS",
+      "setor": "Procuradoria de Controle da Dívida Ativa",
+      "categoria": "financas-e-impostos",
       "visitas": 25
     },
     {
@@ -2050,7 +2626,7 @@
       "orgaoSigla": "IMASUL",
       "setor": "Gerência de Licenciamento Ambiental",
       "categoria": "meio-ambiente",
-      "visitas": 23
+      "visitas": 24
     },
     {
       "slug": "contestacao-administrativa-de-multa-autuacao-e-penalidades159",
@@ -2058,15 +2634,7 @@
       "orgaoSigla": "DETRAN",
       "setor": "Gerência Especial de Penalidades e Coordenação do RENAINF",
       "categoria": "transito-e-transportes",
-      "visitas": 23
-    },
-    {
-      "slug": "emitir-boleto-para-pagamento-de-ipva-ou-licenciamento-de-veiculos-em-divida-ativa158",
-      "titulo": "Emitir boleto para pagar IPVA ou licenciamento de veículos em Dívida Ativa",
-      "orgaoSigla": "PGE MS",
-      "setor": "Procuradoria de Controle da Dívida Ativa",
-      "categoria": "financas-e-impostos",
-      "visitas": 23
+      "visitas": 24
     },
     {
       "slug": "autorizacao-especifica-aquisicao-de-milho-e-soja-para-uso-na-racao-animal-com-diferimento-do-icms117",
@@ -2085,14 +2653,6 @@
       "visitas": 22
     },
     {
-      "slug": "solicitacao-de-curso-de-reciclagem-para-condutores-infratores28",
-      "titulo": "Cursar a Reciclagem para Condutor Infrator",
-      "orgaoSigla": "DETRAN",
-      "setor": "Diretoria de Educação de Trânsito",
-      "categoria": "transito-e-transportes",
-      "visitas": 21
-    },
-    {
       "slug": "cadastro-da-agropecuaria-cap-reativacao-da-inscricao-estadual94",
       "titulo": "Cadastro da agropecuária (CAP) - reativação da inscrição estadual",
       "orgaoSigla": "SEFAZ MS",
@@ -2106,6 +2666,22 @@
       "orgaoSigla": "SEFAZ MS",
       "setor": "Unidade de Cadastro Fiscal",
       "categoria": "empresa-industria-e-comercio",
+      "visitas": 21
+    },
+    {
+      "slug": "escrituracao-fiscal-digital-efd-entrega44",
+      "titulo": "Escrituração fiscal digital (EFD) - entrega",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Unidade de Gestão de Documentos Fiscais Eletrônicos",
+      "categoria": "financas-e-impostos",
+      "visitas": 21
+    },
+    {
+      "slug": "expedicao-de-certidao-de-antecedentes-criminais35",
+      "titulo": "Emitir certidão de antecedentes criminais",
+      "orgaoSigla": "CGP",
+      "setor": "Instituto de Idenficação",
+      "categoria": "seguranca",
       "visitas": 21
     },
     {
@@ -2138,14 +2714,6 @@
       "orgaoSigla": "SEFAZ MS",
       "setor": "Unidade de Assessoramento Técnico-Tributário",
       "categoria": "financas-e-impostos",
-      "visitas": 20
-    },
-    {
-      "slug": "expedicao-de-certidao-de-antecedentes-criminais35",
-      "titulo": "Emitir certidão de antecedentes criminais",
-      "orgaoSigla": "CGP",
-      "setor": "Instituto de Idenficação",
-      "categoria": "seguranca",
       "visitas": 20
     },
     {
@@ -2293,6 +2861,14 @@
       "visitas": 19
     },
     {
+      "slug": "documentos-fiscais-inutilizacao-por-vencimento-ou-nao-utilizacao50",
+      "titulo": "Documentos fiscais - inutilização por vencimento ou não utilização",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Coordenadoria de Atendimento e Apoio ao Contribuinte",
+      "categoria": "financas-e-impostos",
+      "visitas": 19
+    },
+    {
       "slug": "guia-de-informacao-e-apuracao-do-icms-beneficios-fiscais-gia-bf-baixa-de-notificacao134",
       "titulo": "Guia de informação e apuração do ICMS benefícios fiscais (GIA-BF) - baixa de notificação",
       "orgaoSigla": "SEFAZ MS",
@@ -2301,11 +2877,11 @@
       "visitas": 19
     },
     {
-      "slug": "escrituracao-fiscal-digital-efd-entrega44",
-      "titulo": "Escrituração fiscal digital (EFD) - entrega",
-      "orgaoSigla": "SEFAZ MS",
-      "setor": "Unidade de Gestão de Documentos Fiscais Eletrônicos",
-      "categoria": "financas-e-impostos",
+      "slug": "pesquisar-viabilidade198",
+      "titulo": "Pesquisar viabilidade",
+      "orgaoSigla": "JUCEMS",
+      "setor": "Gerência de Atendimento e Certidões",
+      "categoria": "empresa-industria-e-comercio",
       "visitas": 19
     },
     {
@@ -2373,14 +2949,6 @@
       "visitas": 18
     },
     {
-      "slug": "documentos-fiscais-inutilizacao-por-vencimento-ou-nao-utilizacao50",
-      "titulo": "Documentos fiscais - inutilização por vencimento ou não utilização",
-      "orgaoSigla": "SEFAZ MS",
-      "setor": "Coordenadoria de Atendimento e Apoio ao Contribuinte",
-      "categoria": "financas-e-impostos",
-      "visitas": 18
-    },
-    {
       "slug": "fale-conosco64",
       "titulo": "Fale Conosco",
       "orgaoSigla": "SEFAZ MS",
@@ -2405,12 +2973,28 @@
       "visitas": 18
     },
     {
-      "slug": "pesquisar-viabilidade198",
-      "titulo": "Pesquisar viabilidade",
-      "orgaoSigla": "JUCEMS",
-      "setor": "Gerência de Atendimento e Certidões",
-      "categoria": "empresa-industria-e-comercio",
+      "slug": "requerer-aposentadoria-reserva-ou-reforma92",
+      "titulo": "Requerer a aposentadoria, reserva ou reforma",
+      "orgaoSigla": "AGEPREV",
+      "setor": "Gerência de Análise de Benefício",
+      "categoria": "trabalho-emprego-e-previdencia",
       "visitas": 18
+    },
+    {
+      "slug": "participar-de-audiencia-e-consulta-publica-promovida-pela-agems69",
+      "titulo": "Participar de audiência e consulta pública promovida pela AGEMS",
+      "orgaoSigla": "AGEMS",
+      "setor": "Ouvidoria",
+      "categoria": "comunicacao-e-transparencia",
+      "visitas": 17
+    },
+    {
+      "slug": "documento-de-arrecadacao-do-estado-de-mato-grosso-do-sul-daems-retificacao-ou-apostilamento82",
+      "titulo": "Documento de arrecadação do estado de Mato Grosso do Sul (DAEMS) - retificação ou apostilamento",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Coordenadoria de Atendimento e Apoio ao Contribuinte",
+      "categoria": "financas-e-impostos",
+      "visitas": 17
     },
     {
       "slug": "guia-para-liberacao-de-mercadoria-estrangeira-sem-comprovacao-do-recolhimento-do-icms-glme-analise-e-concessao-de-visto96",
@@ -2437,19 +3021,27 @@
       "visitas": 17
     },
     {
+      "slug": "emissao-da-carteira-nacional-de-habilitacao174",
+      "titulo": "Pedir Renovação da Carteira Nacional de Habilitação - CNH",
+      "orgaoSigla": "DETRAN",
+      "setor": "Diretoria de Habilitação",
+      "categoria": "transito-e-transportes",
+      "visitas": 17
+    },
+    {
+      "slug": "realizar-programa-ou-cursos-de-capacitacao-continuada91",
+      "titulo": "Realizar programa ou cursos de capacitação continuada",
+      "orgaoSigla": "ESCOLAGOV",
+      "setor": "Diretoria de Desenvolvimento Profissional",
+      "categoria": "educacao-e-pesquisa",
+      "visitas": 16
+    },
+    {
       "slug": "autorizacao-inclusao-de-franqueadora-no-regime-especial-de-transportadora-conveniada-anexo-xii-ao-ricms75",
       "titulo": "Autorização - inclusão de franqueadora no regime especial de transportadora conveniada (Anexo XII ao RICMS) - apenas para transportadoras de MS com regime especial de transportadora conveniada",
       "orgaoSigla": "SEFAZ MS",
       "setor": "Unidade de Regimes Especiais",
       "categoria": "financas-e-impostos",
-      "visitas": 16
-    },
-    {
-      "slug": "requerer-aposentadoria-reserva-ou-reforma92",
-      "titulo": "Requerer a aposentadoria, reserva ou reforma",
-      "orgaoSigla": "AGEPREV",
-      "setor": "Gerência de Análise de Benefício",
-      "categoria": "trabalho-emprego-e-previdencia",
       "visitas": 16
     },
     {
@@ -2466,6 +3058,30 @@
       "orgaoSigla": "PGE MS",
       "setor": "Procuradoria de Controle da Dívida Ativa",
       "categoria": "financas-e-impostos",
+      "visitas": 16
+    },
+    {
+      "slug": "cadastro-de-fornecedores36",
+      "titulo": "Aderir ao cadastro de fornecedores",
+      "orgaoSigla": "SAD",
+      "setor": "Cadastro de Fornecedores - E-Fornecedores",
+      "categoria": "administracao-publica",
+      "visitas": 15
+    },
+    {
+      "slug": "solicitar-atestado-de-permanencia-carceraria48",
+      "titulo": "Solicitar atestado de permanência carcerária",
+      "orgaoSigla": "AGEPEN",
+      "setor": "Agência Estadual de Administração do Sistema Penitenciário",
+      "categoria": "direitos-e-cidadania",
+      "visitas": 15
+    },
+    {
+      "slug": "inscricao-em-divida-ativa-certidao131",
+      "titulo": "Solicitar Certidão de Regularidade Fiscal",
+      "orgaoSigla": "PGE MS",
+      "setor": "Procuradoria de Controle da Dívida Ativa",
+      "categoria": "comunicacao-e-transparencia",
       "visitas": 15
     },
     {
@@ -2477,34 +3093,10 @@
       "visitas": 14
     },
     {
-      "slug": "participar-de-audiencia-e-consulta-publica-promovida-pela-agems69",
-      "titulo": "Participar de audiência e consulta pública promovida pela AGEMS",
-      "orgaoSigla": "AGEMS",
-      "setor": "Ouvidoria",
-      "categoria": "comunicacao-e-transparencia",
-      "visitas": 14
-    },
-    {
-      "slug": "realizar-programa-ou-cursos-de-capacitacao-continuada91",
-      "titulo": "Realizar programa ou cursos de capacitação continuada",
-      "orgaoSigla": "ESCOLAGOV",
-      "setor": "Diretoria de Desenvolvimento Profissional",
-      "categoria": "educacao-e-pesquisa",
-      "visitas": 14
-    },
-    {
       "slug": "autorizacao-controle-de-empresas-interdependentes-art-57-a-da-lei-no-18101997166",
       "titulo": "Autorização - controle de empresas interdependentes (art. 57-A da Lei nº 1.810/1997) - apenas para contribuintes de Mato Grosso do Sul",
       "orgaoSigla": "SEFAZ MS",
       "setor": "Unidade de Regimes Especiais",
-      "categoria": "financas-e-impostos",
-      "visitas": 14
-    },
-    {
-      "slug": "documento-de-arrecadacao-do-estado-de-mato-grosso-do-sul-daems-retificacao-ou-apostilamento82",
-      "titulo": "Documento de arrecadação do estado de Mato Grosso do Sul (DAEMS) - retificação ou apostilamento",
-      "orgaoSigla": "SEFAZ MS",
-      "setor": "Coordenadoria de Atendimento e Apoio ao Contribuinte",
       "categoria": "financas-e-impostos",
       "visitas": 14
     },
@@ -2517,11 +3109,11 @@
       "visitas": 13
     },
     {
-      "slug": "solicitar-atestado-de-permanencia-carceraria48",
-      "titulo": "Solicitar atestado de permanência carcerária",
-      "orgaoSigla": "AGEPEN",
-      "setor": "Agência Estadual de Administração do Sistema Penitenciário",
-      "categoria": "direitos-e-cidadania",
+      "slug": "certidao-tributaria-estadual-emissao-certidao-circunstanciada-de-debitos-estaduais174",
+      "titulo": "Certidão tributária estadual - emissão (certidão circunstanciada de débitos estaduais)",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Unidade de Cobrança e Controle de Créditos Tributários",
+      "categoria": "financas-e-impostos",
       "visitas": 13
     },
     {
@@ -2533,27 +3125,11 @@
       "visitas": 13
     },
     {
-      "slug": "emissao-da-carteira-nacional-de-habilitacao174",
-      "titulo": "Pedir Renovação da Carteira Nacional de Habilitação - CNH",
-      "orgaoSigla": "DETRAN",
-      "setor": "Diretoria de Habilitação",
-      "categoria": "transito-e-transportes",
-      "visitas": 13
-    },
-    {
-      "slug": "cadastro-de-fornecedores36",
-      "titulo": "Aderir ao cadastro de fornecedores",
-      "orgaoSigla": "SAD",
-      "setor": "Cadastro de Fornecedores - E-Fornecedores",
-      "categoria": "administracao-publica",
-      "visitas": 13
-    },
-    {
-      "slug": "inscricao-em-divida-ativa-certidao131",
-      "titulo": "Solicitar Certidão de Regularidade Fiscal",
-      "orgaoSigla": "PGE MS",
-      "setor": "Procuradoria de Controle da Dívida Ativa",
-      "categoria": "comunicacao-e-transparencia",
+      "slug": "anunciar-vagas-de-emprego-no-sine-sistema-nacional-de-emprego71",
+      "titulo": "Consultar vagas de emprego",
+      "orgaoSigla": "FUNTRAB",
+      "setor": "INTERMEDIAÇÃO DE EMPREGOS",
+      "categoria": "trabalho-emprego-e-previdencia",
       "visitas": 13
     },
     {
@@ -2570,6 +3146,14 @@
       "orgaoSigla": "SEFAZ MS",
       "setor": "Coordenadoria de Fiscalização do ICMS Substituição Tributária",
       "categoria": "empresa-industria-e-comercio",
+      "visitas": 12
+    },
+    {
+      "slug": "auto-de-lancamento-e-de-imposicao-de-multa-alim-impugnacao83",
+      "titulo": "Auto de lançamento e de imposição de multa (ALIM) - impugnação",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Unidade de Consultas e Julgamento",
+      "categoria": "financas-e-impostos",
       "visitas": 12
     },
     {
@@ -2597,19 +3181,19 @@
       "visitas": 12
     },
     {
+      "slug": "icms-calculo-para-recolhimento-espontaneo-normal-transporte-equalizacao-e-substituicao-tributaria83",
+      "titulo": "ICMS - cálculo para recolhimento espontâneo (Normal, Transporte, Equalização e Substituição Tributária)",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Coordenadoria de Atendimento e Apoio ao Contribuinte",
+      "categoria": "financas-e-impostos",
+      "visitas": 12
+    },
+    {
       "slug": "informacoes-fiscais-e-cadastrais-solicitacao118",
       "titulo": "Documentação cadastral, cópia de processo ou outra",
       "orgaoSigla": "SEFAZ MS",
       "setor": "Unidade de Assessoramento Técnico-Tributário",
       "categoria": "financas-e-impostos",
-      "visitas": 12
-    },
-    {
-      "slug": "anunciar-vagas-de-emprego-no-sine-sistema-nacional-de-emprego71",
-      "titulo": "Consultar vagas de emprego",
-      "orgaoSigla": "FUNTRAB",
-      "setor": "INTERMEDIAÇÃO DE EMPREGOS",
-      "categoria": "trabalho-emprego-e-previdencia",
       "visitas": 12
     },
     {
@@ -2629,6 +3213,22 @@
       "visitas": 12
     },
     {
+      "slug": "registrar-pedido-de-acesso-a-informacao105",
+      "titulo": "Fazer pedido de acesso à informação",
+      "orgaoSigla": "CGE MS",
+      "setor": "Ouvidoria Geral do Estado de Mato Grosso do Sul",
+      "categoria": "comunicacao-e-transparencia",
+      "visitas": 11
+    },
+    {
+      "slug": "solicitar-atendimento-no-proconms97",
+      "titulo": "Solicitar atendimento no Procon/MS",
+      "orgaoSigla": "SEAD",
+      "setor": "Secretaria Executiva de Orientação e Defesa do Consumidor",
+      "categoria": "direitos-e-cidadania",
+      "visitas": 11
+    },
+    {
       "slug": "autorizacao-para-impressao-de-documentos-fiscais-aidf-quando-nao-concedida-por-meio-eletronico151",
       "titulo": "Autorização para impressão de documentos fiscais (AIDF) - quando não concedida por meio eletrônico",
       "orgaoSigla": "SEFAZ MS",
@@ -2642,14 +3242,6 @@
       "orgaoSigla": "SEFAZ MS",
       "setor": "Unidade de Cadastro Fiscal",
       "categoria": "empresa-industria-e-comercio",
-      "visitas": 11
-    },
-    {
-      "slug": "auto-de-lancamento-e-de-imposicao-de-multa-alim-impugnacao83",
-      "titulo": "Auto de lançamento e de imposição de multa (ALIM) - impugnação",
-      "orgaoSigla": "SEFAZ MS",
-      "setor": "Unidade de Consultas e Julgamento",
-      "categoria": "financas-e-impostos",
       "visitas": 11
     },
     {
@@ -2709,14 +3301,6 @@
       "visitas": 11
     },
     {
-      "slug": "certidao-tributaria-estadual-emissao-certidao-circunstanciada-de-debitos-estaduais174",
-      "titulo": "Certidão tributária estadual - emissão (certidão circunstanciada de débitos estaduais)",
-      "orgaoSigla": "SEFAZ MS",
-      "setor": "Unidade de Cobrança e Controle de Créditos Tributários",
-      "categoria": "financas-e-impostos",
-      "visitas": 11
-    },
-    {
       "slug": "contribuicoes-previstas-na-lei-complementar-no-932001-fadefe-e-pro-desenvolve-pedido-de-parcelamento-de-debito-ppd85",
       "titulo": "Contribuições previstas na Lei Complementar nº 93/2001 (FADEFE e PRÓ-DESENVOLVE) - pedido de parcelamento de débito (PPD)",
       "orgaoSigla": "SEFAZ MS",
@@ -2733,10 +3317,10 @@
       "visitas": 11
     },
     {
-      "slug": "icms-calculo-para-recolhimento-espontaneo-normal-transporte-equalizacao-e-substituicao-tributaria83",
-      "titulo": "ICMS - cálculo para recolhimento espontâneo (Normal, Transporte, Equalização e Substituição Tributária)",
+      "slug": "ipva-desvinculacao-de-debitos-anteriores-para-veiculos-adquiridos-em-leilao92",
+      "titulo": "IPVA - leilão - desvinculação de débitos anteriores - particulares",
       "orgaoSigla": "SEFAZ MS",
-      "setor": "Coordenadoria de Atendimento e Apoio ao Contribuinte",
+      "setor": "Unidade de Fiscalização do IPVA",
       "categoria": "financas-e-impostos",
       "visitas": 11
     },
@@ -2753,14 +3337,6 @@
       "titulo": "Falar com a Glória no WhatsApp",
       "orgaoSigla": "DETRAN",
       "setor": "Diretoria de Tecnologia da Informação",
-      "categoria": "comunicacao-e-transparencia",
-      "visitas": 10
-    },
-    {
-      "slug": "registrar-pedido-de-acesso-a-informacao105",
-      "titulo": "Fazer pedido de acesso à informação",
-      "orgaoSigla": "CGE MS",
-      "setor": "Ouvidoria Geral do Estado de Mato Grosso do Sul",
       "categoria": "comunicacao-e-transparencia",
       "visitas": 10
     },
@@ -2789,11 +3365,11 @@
       "visitas": 10
     },
     {
-      "slug": "solicitar-atendimento-no-proconms97",
-      "titulo": "Solicitar atendimento no Procon/MS",
-      "orgaoSigla": "SEAD",
-      "setor": "Secretaria Executiva de Orientação e Defesa do Consumidor",
-      "categoria": "direitos-e-cidadania",
+      "slug": "consultar-chamadas-publicas-da-fundect181",
+      "titulo": "Consultar Chamadas Públicas da Fundect",
+      "orgaoSigla": "FUNDECT",
+      "setor": "Diretoria Científica",
+      "categoria": "ciencia-e-tecnologia",
       "visitas": 9
     },
     {
@@ -2826,14 +3402,6 @@
       "orgaoSigla": "SAD",
       "setor": "Licitação na Modalidade Leilão",
       "categoria": "administracao-publica",
-      "visitas": 8
-    },
-    {
-      "slug": "consultar-chamadas-publicas-da-fundect181",
-      "titulo": "Consultar Chamadas Públicas da Fundect",
-      "orgaoSigla": "FUNDECT",
-      "setor": "Diretoria Científica",
-      "categoria": "ciencia-e-tecnologia",
       "visitas": 8
     },
     {
@@ -2933,6 +3501,14 @@
       "visitas": 8
     },
     {
+      "slug": "emitir-daems-pagar-emolumentos-e-taxas-a-pge132",
+      "titulo": "Emitir DAEMS – pagar emolumentos e taxas à PGE",
+      "orgaoSigla": "PGE MS",
+      "setor": "Diretoria de Execução Orçamentária, Financeira e Contábil",
+      "categoria": "financas-e-impostos",
+      "visitas": 8
+    },
+    {
       "slug": "escrituracao-fiscal-digital-efd-dispensa-de-entrega75",
       "titulo": "Escrituração fiscal digital (EFD) - dispensa de entrega",
       "orgaoSigla": "SEFAZ MS",
@@ -2953,14 +3529,6 @@
       "titulo": "ICMS - homologação de crédito de equivalência de exportação",
       "orgaoSigla": "SEFAZ MS",
       "setor": "Coordenadoria de Fiscalização do ICMS Agricultura e Pecuária",
-      "categoria": "financas-e-impostos",
-      "visitas": 8
-    },
-    {
-      "slug": "ipva-desvinculacao-de-debitos-anteriores-para-veiculos-adquiridos-em-leilao92",
-      "titulo": "IPVA - leilão - desvinculação de débitos anteriores - particulares",
-      "orgaoSigla": "SEFAZ MS",
-      "setor": "Unidade de Fiscalização do IPVA",
       "categoria": "financas-e-impostos",
       "visitas": 8
     },
@@ -2989,10 +3557,18 @@
       "visitas": 8
     },
     {
-      "slug": "emitir-daems-pagar-emolumentos-e-taxas-a-pge132",
-      "titulo": "Emitir DAEMS – pagar emolumentos e taxas à PGE",
-      "orgaoSigla": "PGE MS",
-      "setor": "Diretoria de Execução Orçamentária, Financeira e Contábil",
+      "slug": "habilitacao-de-ficha-sanitaria26",
+      "titulo": "Habilitar ficha sanitária",
+      "orgaoSigla": "IAGRO",
+      "setor": "Divisão de Cadastro",
+      "categoria": "agropecuaria-e-vida-rural",
+      "visitas": 8
+    },
+    {
+      "slug": "icms-restituicao-de-pagamento-indevido7",
+      "titulo": "ICMS - restituição de pagamento indevido",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Unidade de Análise de Benefícios Fiscais e de Revisão de Restituições",
       "categoria": "financas-e-impostos",
       "visitas": 7
     },
@@ -3010,14 +3586,6 @@
       "orgaoSigla": "SEFAZ MS",
       "setor": "Coordenadoria de Atendimento e Apoio ao Contribuinte",
       "categoria": "financas-e-impostos",
-      "visitas": 7
-    },
-    {
-      "slug": "habilitacao-de-ficha-sanitaria26",
-      "titulo": "Habilitar ficha sanitária",
-      "orgaoSigla": "IAGRO",
-      "setor": "Divisão de Cadastro",
-      "categoria": "agropecuaria-e-vida-rural",
       "visitas": 7
     },
     {
@@ -3053,11 +3621,19 @@
       "visitas": 6
     },
     {
-      "slug": "icms-restituicao-de-pagamento-indevido7",
-      "titulo": "ICMS - restituição de pagamento indevido",
-      "orgaoSigla": "SEFAZ MS",
-      "setor": "Unidade de Análise de Benefícios Fiscais e de Revisão de Restituições",
-      "categoria": "financas-e-impostos",
+      "slug": "solicitar-pedido-de-vista-e-copia105",
+      "titulo": "Solicitar cópia de processo ambiental",
+      "orgaoSigla": "IMASUL",
+      "setor": "Gerência da Central de Atendimento",
+      "categoria": "meio-ambiente",
+      "visitas": 6
+    },
+    {
+      "slug": "fornecimento-de-medicamentos-da-assistencia-farmaceutica-estadual-componente-especializado188",
+      "titulo": "Solicitação, renovação e retirada de medicamentos do componente especializado - Assistência Farmacêutica Estadual",
+      "orgaoSigla": "SES",
+      "setor": "Coordenadoria da Assistência Farmacêutica",
+      "categoria": "saude-e-cuidado",
       "visitas": 6
     },
     {
@@ -3066,6 +3642,14 @@
       "orgaoSigla": "AGEPEN",
       "setor": "Núcleo de Identidade Funcional",
       "categoria": "seguranca",
+      "visitas": 6
+    },
+    {
+      "slug": "cadastro-e-utilizacao-do-app-transportador158",
+      "titulo": "Cadastrar no aplicativo transportador",
+      "orgaoSigla": "IAGRO",
+      "setor": "Divisão de Trânsito Agropecuário",
+      "categoria": "agropecuaria-e-vida-rural",
       "visitas": 6
     },
     {
@@ -3085,10 +3669,10 @@
       "visitas": 5
     },
     {
-      "slug": "cadastro-e-utilizacao-do-app-transportador158",
-      "titulo": "Cadastrar no aplicativo transportador",
-      "orgaoSigla": "IAGRO",
-      "setor": "Divisão de Trânsito Agropecuário",
+      "slug": "solicitar-certidao-de-localizacao-quanto-ao-municipio183",
+      "titulo": "Solicitar certidão de localização quanto ao município",
+      "orgaoSigla": "AGRAER",
+      "setor": "Setor de Cartografia e Geoprocessamento",
       "categoria": "agropecuaria-e-vida-rural",
       "visitas": 5
     },
@@ -3098,6 +3682,14 @@
       "orgaoSigla": "IAGRO",
       "setor": "Divisão de Trânsito Agropecuário",
       "categoria": "agropecuaria-e-vida-rural",
+      "visitas": 5
+    },
+    {
+      "slug": "pre-matricula-presencial-e-digital194",
+      "titulo": "Solicitar pré-matrícula presencial e digital",
+      "orgaoSigla": "SED MS",
+      "setor": "Central de Matrículas da REE/MS",
+      "categoria": "educacao-e-pesquisa",
       "visitas": 5
     },
     {
@@ -3114,14 +3706,6 @@
       "orgaoSigla": "SEFAZ MS",
       "setor": "Unidade de Fiscalização do IPVA",
       "categoria": "financas-e-impostos",
-      "visitas": 5
-    },
-    {
-      "slug": "solicitar-pedido-de-vista-e-copia105",
-      "titulo": "Solicitar cópia de processo ambiental",
-      "orgaoSigla": "IMASUL",
-      "setor": "Gerência da Central de Atendimento",
-      "categoria": "meio-ambiente",
       "visitas": 5
     },
     {
@@ -3181,10 +3765,10 @@
       "visitas": 4
     },
     {
-      "slug": "pre-matricula-presencial-e-digital194",
-      "titulo": "Solicitar pré-matrícula presencial e digital",
+      "slug": "emitir-certificado-de-conclusao-do-ensino-medio111",
+      "titulo": "Emitir certificado do ensino médio",
       "orgaoSigla": "SED MS",
-      "setor": "Central de Matrículas da REE/MS",
+      "setor": "Coordenadoria de Normatização Educacional",
       "categoria": "educacao-e-pesquisa",
       "visitas": 4
     },
@@ -3277,11 +3861,27 @@
       "visitas": 4
     },
     {
+      "slug": "ambulatorio1",
+      "titulo": "Solicitar consulta médica especializada",
+      "orgaoSigla": "FUNSAU",
+      "setor": "HOSPITAL REGIONAL DE MATO GROSSO DO SUL",
+      "categoria": "saude-e-cuidado",
+      "visitas": 4
+    },
+    {
       "slug": "pronto-atendimento-medico-pam52",
       "titulo": "Solicitar atendimento de urgência e emergência",
       "orgaoSigla": "FUNSAU",
       "setor": "HOSPITAL REGIONAL DE MATO GROSSO DO SUL",
       "categoria": "saude-e-cuidado",
+      "visitas": 4
+    },
+    {
+      "slug": "cadastrar-empresas-e-profissionais-que-exercam-atividades-relacionadas-a-prevencao-contra-incendio-panico-e-outros-riscos71",
+      "titulo": "Cadastrar empresas e profissionais que exerçam atividades relacionadas à prevenção contra incêndio, pânico e outros riscos",
+      "orgaoSigla": "CBMMS",
+      "setor": "Diretoria de Atividades Técnicas",
+      "categoria": "seguranca",
       "visitas": 4
     },
     {
@@ -3357,11 +3957,19 @@
       "visitas": 3
     },
     {
-      "slug": "emitir-certificado-de-conclusao-do-ensino-medio111",
-      "titulo": "Emitir certificado do ensino médio",
-      "orgaoSigla": "SED MS",
-      "setor": "Coordenadoria de Normatização Educacional",
+      "slug": "confirmar-a-autenticidade-de-certificacao-de-curso-ou-programa-de-educacao-continuada158",
+      "titulo": "Confirmar a autenticidade de certificações",
+      "orgaoSigla": "ESCOLAGOV",
+      "setor": "Diretoria de Desenvolvimento Profissional",
       "categoria": "educacao-e-pesquisa",
+      "visitas": 3
+    },
+    {
+      "slug": "autenticar-livro-digital30",
+      "titulo": "Autenticar livro digital",
+      "orgaoSigla": "JUCEMS",
+      "setor": "Gerência de Registro",
+      "categoria": "empresa-industria-e-comercio",
       "visitas": 3
     },
     {
@@ -3397,24 +4005,8 @@
       "visitas": 3
     },
     {
-      "slug": "fornecimento-de-medicamentos-da-assistencia-farmaceutica-estadual-componente-especializado188",
-      "titulo": "Solicitação, renovação e retirada de medicamentos do componente especializado - Assistência Farmacêutica Estadual",
-      "orgaoSigla": "SES",
-      "setor": "Coordenadoria da Assistência Farmacêutica",
-      "categoria": "saude-e-cuidado",
-      "visitas": 3
-    },
-    {
       "slug": "analisar-processos-de-seguranca-contra-incendio-e-panico-pscip16",
       "titulo": "Analisar processos de segurança contra incêndio e pânico PSCIP",
-      "orgaoSigla": "CBMMS",
-      "setor": "Diretoria de Atividades Técnicas",
-      "categoria": "seguranca",
-      "visitas": 3
-    },
-    {
-      "slug": "cadastrar-empresas-e-profissionais-que-exercam-atividades-relacionadas-a-prevencao-contra-incendio-panico-e-outros-riscos71",
-      "titulo": "Cadastrar empresas e profissionais que exerçam atividades relacionadas à prevenção contra incêndio, pânico e outros riscos",
       "orgaoSigla": "CBMMS",
       "setor": "Diretoria de Atividades Técnicas",
       "categoria": "seguranca",
@@ -3425,6 +4017,14 @@
       "titulo": "Solicitar combate a incêndios urbanos e rurais",
       "orgaoSigla": "CBMMS",
       "setor": "Centro de Proteção Ambiental",
+      "categoria": "seguranca",
+      "visitas": 3
+    },
+    {
+      "slug": "solicitar-suporte-tecnico-relacionado-a-seguranca-contra-incendio-e-panico5",
+      "titulo": "Solicitar suporte técnico relacionado à segurança contra incêndio e pânico",
+      "orgaoSigla": "CBMMS",
+      "setor": "Diretoria de Atividades Técnicas",
       "categoria": "seguranca",
       "visitas": 3
     },
@@ -3477,6 +4077,14 @@
       "visitas": 3
     },
     {
+      "slug": "avaliar-programas-de-integridade119",
+      "titulo": "Avaliar programas de integridade de pessoas jurídicas de direito privado",
+      "orgaoSigla": "CGE MS",
+      "setor": "Diretoria Geral De Governança e Compliance",
+      "categoria": "empresa-industria-e-comercio",
+      "visitas": 3
+    },
+    {
       "slug": "servico-de-imagem-e-diagnostico28",
       "titulo": "Solicitar serviço de imagem e diagnóstico",
       "orgaoSigla": "FUNSAU",
@@ -3525,6 +4133,14 @@
       "visitas": 2
     },
     {
+      "slug": "cadastrar-estabelecimento-como-comerciante-de-mudas-citricas100",
+      "titulo": "Registrar estabelecimento comerciante de mudas cítricas",
+      "orgaoSigla": "IAGRO",
+      "setor": "Divisão de Defesa Sanitária Vegetal",
+      "categoria": "agropecuaria-e-vida-rural",
+      "visitas": 2
+    },
+    {
       "slug": "credito-rural132",
       "titulo": "Solicitar atendimento técnico para acesso a recursos financeiros disponibilizados por instituições do sistema nacional de crédito rural",
       "orgaoSigla": "AGRAER",
@@ -3549,10 +4165,10 @@
       "visitas": 2
     },
     {
-      "slug": "solicitar-certidao-de-localizacao-quanto-ao-municipio183",
-      "titulo": "Solicitar certidão de localização quanto ao município",
+      "slug": "solicitar-requerimento-para-regularizacao-no-programa-estadual-de-reforma-agraria182",
+      "titulo": "Solicitar regularização de parcelas em assentamentos implantados pelo Estado de MS",
       "orgaoSigla": "AGRAER",
-      "setor": "Setor de Cartografia e Geoprocessamento",
+      "setor": "Setor de Agrimensura e Assentamentos",
       "categoria": "agropecuaria-e-vida-rural",
       "visitas": 2
     },
@@ -3573,14 +4189,6 @@
       "visitas": 2
     },
     {
-      "slug": "confirmar-a-autenticidade-de-certificacao-de-curso-ou-programa-de-educacao-continuada158",
-      "titulo": "Confirmar a autenticidade de certificações",
-      "orgaoSigla": "ESCOLAGOV",
-      "setor": "Diretoria de Desenvolvimento Profissional",
-      "categoria": "educacao-e-pesquisa",
-      "visitas": 2
-    },
-    {
       "slug": "solicitar-consulta-e-emprestimo-de-publicacoes-periodicos-livros-e-obras-raras-do-acervo-da-biblioteca-estadual14",
       "titulo": "Solicitar consulta e empréstimo de publicações, periódicos, livros e obras raras do acervo da biblioteca estadual",
       "orgaoSigla": "FCMS",
@@ -3593,14 +4201,6 @@
       "titulo": "Atestado de inexistência para fins de diferimento do ICMS diferencial de alíquotas e de importação na aquisição de máquinas e equipamentos industriais - Termo de Acordo",
       "orgaoSigla": "SEFAZ MS",
       "setor": "Coordenadoria de Incentivos Fiscais e Desenvolvimento Econômico",
-      "categoria": "empresa-industria-e-comercio",
-      "visitas": 2
-    },
-    {
-      "slug": "autenticar-livro-digital30",
-      "titulo": "Autenticar livro digital",
-      "orgaoSigla": "JUCEMS",
-      "setor": "Gerência de Registro",
       "categoria": "empresa-industria-e-comercio",
       "visitas": 2
     },
@@ -3666,14 +4266,6 @@
       "orgaoSigla": "IMASUL",
       "setor": "Gerência da Central de Atendimento",
       "categoria": "meio-ambiente",
-      "visitas": 2
-    },
-    {
-      "slug": "ambulatorio1",
-      "titulo": "Solicitar consulta médica especializada",
-      "orgaoSigla": "FUNSAU",
-      "setor": "HOSPITAL REGIONAL DE MATO GROSSO DO SUL",
-      "categoria": "saude-e-cuidado",
       "visitas": 2
     },
     {
@@ -3757,14 +4349,6 @@
       "visitas": 2
     },
     {
-      "slug": "solicitar-suporte-tecnico-relacionado-a-seguranca-contra-incendio-e-panico5",
-      "titulo": "Solicitar suporte técnico relacionado à segurança contra incêndio e pânico",
-      "orgaoSigla": "CBMMS",
-      "setor": "Diretoria de Atividades Técnicas",
-      "categoria": "seguranca",
-      "visitas": 2
-    },
-    {
       "slug": "solicitacao-de-copia-de-documentos-processos-ou-outra-relativa-a-beneficios-fiscais51",
       "titulo": "Solicitação de cópia de documentos, processos ou outra relativa a benefícios fiscais",
       "orgaoSigla": "SEFAZ MS",
@@ -3789,6 +4373,14 @@
       "visitas": 2
     },
     {
+      "slug": "solicitacao-de-remarcacao-de-chassi-eou-motor-do-veiculo173",
+      "titulo": "Solicitar remarcação de chassi ou motor do veículo",
+      "orgaoSigla": "DETRAN",
+      "setor": "Diretoria de Registro e Controle de Veículos",
+      "categoria": "transito-e-transportes",
+      "visitas": 2
+    },
+    {
       "slug": "cadastrar-marca-de-rebanho2",
       "titulo": "Cadastrar marca de rebanho",
       "orgaoSigla": "IAGRO",
@@ -3805,11 +4397,11 @@
       "visitas": 2
     },
     {
-      "slug": "avaliar-programas-de-integridade119",
-      "titulo": "Avaliar programas de integridade de pessoas jurídicas de direito privado",
-      "orgaoSigla": "CGE MS",
-      "setor": "Diretoria Geral De Governança e Compliance",
-      "categoria": "empresa-industria-e-comercio",
+      "slug": "ouvidoria-de-seguranca-publica120",
+      "titulo": "Ouvidoria de Segurança Pública",
+      "orgaoSigla": "SEJUSP",
+      "setor": "Ouvidoria da Sejusp",
+      "categoria": "comunicacao-e-transparencia",
       "visitas": 2
     },
     {
@@ -3857,6 +4449,14 @@
       "titulo": "Solicitar emissão de certidão de atendimento de emergência",
       "orgaoSigla": "SEJUSP",
       "setor": "Centro Integrado de Operações de Segurança",
+      "categoria": "administracao-publica",
+      "visitas": 1
+    },
+    {
+      "slug": "intencao-de-registro-de-preco-irp2",
+      "titulo": "Intenção de Registro de Preço (IRP)",
+      "orgaoSigla": "SAD",
+      "setor": "Licitação na Modalidade Leilão",
       "categoria": "administracao-publica",
       "visitas": 1
     },
@@ -4037,6 +4637,14 @@
       "visitas": 1
     },
     {
+      "slug": "requerimento-de-adesao-ao-pecoms-iagro7",
+      "titulo": "Aderir ao PECOMS",
+      "orgaoSigla": "IAGRO",
+      "setor": "Divisão de Execução de Auto de Infração e Multa",
+      "categoria": "agropecuaria-e-vida-rural",
+      "visitas": 1
+    },
+    {
       "slug": "ressarcimento-de-valores40",
       "titulo": "Solicitar ressarcimento de valor pelo Iagro",
       "orgaoSigla": "IAGRO",
@@ -4069,14 +4677,6 @@
       "visitas": 1
     },
     {
-      "slug": "solicitar-requerimento-para-regularizacao-no-programa-estadual-de-reforma-agraria182",
-      "titulo": "Solicitar regularização de parcelas em assentamentos implantados pelo Estado de MS",
-      "orgaoSigla": "AGRAER",
-      "setor": "Setor de Agrimensura e Assentamentos",
-      "categoria": "agropecuaria-e-vida-rural",
-      "visitas": 1
-    },
-    {
       "slug": "solicitar-pre-cadastro-no-programa-crianca-na-creche36",
       "titulo": "Solicitar pré-cadastro no Programa Criança na Creche",
       "orgaoSigla": "SEAD",
@@ -4105,14 +4705,6 @@
       "titulo": "Solicitar cópia de processo administrativo de débito inscrito em Dívida Ativa",
       "orgaoSigla": "PGE MS",
       "setor": "Procuradoria de Controle da Dívida Ativa",
-      "categoria": "comunicacao-e-transparencia",
-      "visitas": 1
-    },
-    {
-      "slug": "ouvidoria-de-seguranca-publica120",
-      "titulo": "Ouvidoria de Segurança Pública",
-      "orgaoSigla": "SEJUSP",
-      "setor": "Ouvidoria da Sejusp",
       "categoria": "comunicacao-e-transparencia",
       "visitas": 1
     },
@@ -4589,6 +5181,14 @@
       "visitas": 1
     },
     {
+      "slug": "identificacao-de-condutor-infrator-em-autuacoes-do-detran-ms68",
+      "titulo": "Identificar condutor infrator em autuações",
+      "orgaoSigla": "DETRAN",
+      "setor": "Diretoria de Habilitação",
+      "categoria": "transito-e-transportes",
+      "visitas": 1
+    },
+    {
       "slug": "licenca-de-fretamento-continuo-lfc87",
       "titulo": "Emitir licença de fretamento contínuo de transporte intermunicipal de passageiros",
       "orgaoSigla": "AGEMS",
@@ -4607,14 +5207,6 @@
     {
       "slug": "solicitacao-de-mudanca-de-categoria-aluguel-para-particular-ou-vice-versa119",
       "titulo": "Solicitar mudança de categoria",
-      "orgaoSigla": "DETRAN",
-      "setor": "Diretoria de Registro e Controle de Veículos",
-      "categoria": "transito-e-transportes",
-      "visitas": 1
-    },
-    {
-      "slug": "solicitacao-de-remarcacao-de-chassi-eou-motor-do-veiculo173",
-      "titulo": "Solicitar remarcação de chassi ou motor do veículo",
       "orgaoSigla": "DETRAN",
       "setor": "Diretoria de Registro e Controle de Veículos",
       "categoria": "transito-e-transportes",
@@ -4676,7 +5268,7 @@
       "orgaoSigla": "DETRAN",
       "setor": "Diretoria de Registro e Controle de Veículos",
       "categoria": "transito-e-transportes",
-      "visitas": 197187
+      "visitas": 197195
     },
     {
       "slug": "expedicao-de-carteira-de-identidade127",
@@ -4684,7 +5276,7 @@
       "orgaoSigla": "CGP",
       "setor": "Instituto de Idenficação",
       "categoria": "direitos-e-cidadania",
-      "visitas": 152031
+      "visitas": 152032
     },
     {
       "slug": "ipva-consulta-de-debito54",
@@ -4700,7 +5292,7 @@
       "orgaoSigla": "SEFAZ MS",
       "setor": "Coordenadoria de Atendimento e Apoio ao Contribuinte",
       "categoria": "financas-e-impostos",
-      "visitas": 82906
+      "visitas": 82911
     },
     {
       "slug": "expedicao-de-certidao-de-antecedentes-criminais35",
@@ -4708,7 +5300,7 @@
       "orgaoSigla": "CGP",
       "setor": "Instituto de Idenficação",
       "categoria": "seguranca",
-      "visitas": 71749
+      "visitas": 71750
     },
     {
       "slug": "certidao-tributaria-estadual-emissao152",
@@ -4716,7 +5308,7 @@
       "orgaoSigla": "SEFAZ MS",
       "setor": "Unidade de Cobrança e Controle de Créditos Tributários",
       "categoria": "financas-e-impostos",
-      "visitas": 54563
+      "visitas": 54572
     },
     {
       "slug": "delegacia-virtual-devir105",
@@ -4748,7 +5340,7 @@
       "orgaoSigla": "AGEPEN",
       "setor": "Patronato Penitenciário",
       "categoria": "direitos-e-cidadania",
-      "visitas": 39165
+      "visitas": 39168
     },
     {
       "slug": "emissao-da-carteira-nacional-de-habilitacao174",
@@ -4756,7 +5348,7 @@
       "orgaoSigla": "DETRAN",
       "setor": "Diretoria de Habilitação",
       "categoria": "transito-e-transportes",
-      "visitas": 37449
+      "visitas": 37453
     },
     {
       "slug": "emissao-de-crlv-e-licenciamento-digital13",
@@ -4772,7 +5364,7 @@
       "orgaoSigla": "JUCEMS",
       "setor": "Gerência de Atendimento e Certidões",
       "categoria": "empresa-industria-e-comercio",
-      "visitas": 35615
+      "visitas": 35616
     },
     {
       "slug": "documento-de-arrecadacao-do-estado-de-mato-grosso-do-sul-daems-emissao5",
@@ -4780,7 +5372,7 @@
       "orgaoSigla": "SEFAZ MS",
       "setor": "Coordenadoria de Atendimento e Apoio ao Contribuinte",
       "categoria": "financas-e-impostos",
-      "visitas": 30695
+      "visitas": 30701
     },
     {
       "slug": "emitir-certificado-de-conclusao-do-ensino-medio111",
@@ -4788,7 +5380,7 @@
       "orgaoSigla": "SED MS",
       "setor": "Coordenadoria de Normatização Educacional",
       "categoria": "educacao-e-pesquisa",
-      "visitas": 28781
+      "visitas": 28782
     },
     {
       "slug": "contestacao-administrativa-de-multa-autuacao-e-penalidades159",
@@ -4796,7 +5388,7 @@
       "orgaoSigla": "DETRAN",
       "setor": "Gerência Especial de Penalidades e Coordenação do RENAINF",
       "categoria": "transito-e-transportes",
-      "visitas": 28423
+      "visitas": 28424
     },
     {
       "slug": "falar-com-a-gloria167",
@@ -4828,7 +5420,7 @@
       "orgaoSigla": "PMMS",
       "setor": "Policiamento de trânsito - Proteção de vidas no trânsito das cidades",
       "categoria": "seguranca",
-      "visitas": 19912
+      "visitas": 19916
     },
     {
       "slug": "termo-de-verificacao-fiscal-tvf-ou-termo-de-apreensao-ta-baixa-ou-alteracao99",
@@ -4836,7 +5428,7 @@
       "orgaoSigla": "SEFAZ MS",
       "setor": "Coordenadoria de Fiscalização de Mercadorias em Trânsito",
       "categoria": "financas-e-impostos",
-      "visitas": 18994
+      "visitas": 19000
     },
     {
       "slug": "participar-do-programa-cnh-ms-social138",
@@ -4852,7 +5444,7 @@
       "orgaoSigla": "FUNTRAB",
       "setor": "INTERMEDIAÇÃO DE EMPREGOS",
       "categoria": "trabalho-emprego-e-previdencia",
-      "visitas": 18663
+      "visitas": 18664
     },
     {
       "slug": "solicitar-atendimento-no-proconms97",
@@ -4860,7 +5452,7 @@
       "orgaoSigla": "SEAD",
       "setor": "Secretaria Executiva de Orientação e Defesa do Consumidor",
       "categoria": "direitos-e-cidadania",
-      "visitas": 17721
+      "visitas": 17723
     },
     {
       "slug": "credito-rural132",
@@ -4884,7 +5476,7 @@
       "orgaoSigla": "PGE MS",
       "setor": "Procuradoria de Controle da Dívida Ativa",
       "categoria": "financas-e-impostos",
-      "visitas": 13709
+      "visitas": 13710
     },
     {
       "slug": "emissao-de-autorizacoes-ambientais-para-a-pesca-amadora116",
@@ -4900,7 +5492,7 @@
       "orgaoSigla": "AGEPEN",
       "setor": "Ouvidoria",
       "categoria": "seguranca",
-      "visitas": 13410
+      "visitas": 13411
     },
     {
       "slug": "nota-fiscal-eletronica-nf-e-credenciamento81",
@@ -4972,7 +5564,7 @@
       "orgaoSigla": "SEFAZ MS",
       "setor": "Unidade de Cobrança e Controle de Créditos Tributários",
       "categoria": "financas-e-impostos",
-      "visitas": 9503
+      "visitas": 9505
     },
     {
       "slug": "consulta-tributaria121",
@@ -4980,7 +5572,7 @@
       "orgaoSigla": "SEFAZ MS",
       "setor": "Unidade de Consultas e Julgamento",
       "categoria": "financas-e-impostos",
-      "visitas": 9481
+      "visitas": 9485
     },
     {
       "slug": "emitir-boleto-para-pagamento-de-ipva-ou-licenciamento-de-veiculos-em-divida-ativa158",
@@ -4988,7 +5580,7 @@
       "orgaoSigla": "PGE MS",
       "setor": "Procuradoria de Controle da Dívida Ativa",
       "categoria": "financas-e-impostos",
-      "visitas": 9321
+      "visitas": 9323
     },
     {
       "slug": "processo-seletivo-permanente-notas-do-enem-vagas-remanescentes60",
@@ -5012,7 +5604,7 @@
       "orgaoSigla": "DETRAN",
       "setor": "Diretoria de Educação de Trânsito",
       "categoria": "transito-e-transportes",
-      "visitas": 8607
+      "visitas": 8612
     },
     {
       "slug": "verificacao-de-vida-escolar-e-autenticidade-de-documentos-escolares-de-estudantes-do-sistema-de-ensino-de-mato-grosso-do-sul26",
@@ -5044,7 +5636,7 @@
       "orgaoSigla": "IMASUL",
       "setor": "Gerência de Licenciamento Ambiental",
       "categoria": "meio-ambiente",
-      "visitas": 7678
+      "visitas": 7679
     },
     {
       "slug": "oferta-do-ensino-fundamental194",
@@ -5068,7 +5660,7 @@
       "orgaoSigla": "SED MS",
       "setor": "Central de Matrículas da REE/MS",
       "categoria": "educacao-e-pesquisa",
-      "visitas": 7567
+      "visitas": 7568
     },
     {
       "slug": "solicitar-agendamento-de-examereexame-teorico-tecnico-condutor-infrator182",
@@ -5116,7 +5708,7 @@
       "orgaoSigla": "CGE MS",
       "setor": "Ouvidoria Geral do Estado de Mato Grosso do Sul",
       "categoria": "comunicacao-e-transparencia",
-      "visitas": 5918
+      "visitas": 5919
     },
     {
       "slug": "requerer-certidao-de-tempo-de-contribuicao-eou-declaracao-de-tempo-de-contribuicao98",
@@ -5140,7 +5732,7 @@
       "orgaoSigla": "IAGRO",
       "setor": "Divisão de Cadastro",
       "categoria": "agropecuaria-e-vida-rural",
-      "visitas": 5520
+      "visitas": 5521
     },
     {
       "slug": "atendimento-via-whatsapp25",
@@ -5164,7 +5756,7 @@
       "orgaoSigla": "SAD",
       "setor": "Cadastro de Fornecedores - E-Fornecedores",
       "categoria": "administracao-publica",
-      "visitas": 5002
+      "visitas": 5004
     },
     {
       "slug": "energia-social-conta-de-luz-zero78",
@@ -5212,7 +5804,7 @@
       "orgaoSigla": "PGE MS",
       "setor": "Diretoria de Execução Orçamentária, Financeira e Contábil",
       "categoria": "financas-e-impostos",
-      "visitas": 4709
+      "visitas": 4710
     },
     {
       "slug": "solicitacao-de-primeiro-registro-de-veiculo121",
@@ -5292,7 +5884,7 @@
       "orgaoSigla": "PGE MS",
       "setor": "Procuradoria de Controle da Dívida Ativa",
       "categoria": "comunicacao-e-transparencia",
-      "visitas": 3714
+      "visitas": 3716
     },
     {
       "slug": "solicitar-atestado-de-permanencia-carceraria48",
@@ -5300,7 +5892,7 @@
       "orgaoSigla": "AGEPEN",
       "setor": "Agência Estadual de Administração do Sistema Penitenciário",
       "categoria": "direitos-e-cidadania",
-      "visitas": 3661
+      "visitas": 3663
     },
     {
       "slug": "0333-proe-divisao-de-ingresso-discente-dindproe-sisu-sistema-de-selecao-unificada42",
@@ -5364,7 +5956,7 @@
       "orgaoSigla": "SES",
       "setor": "Coordenadoria da Assistência Farmacêutica",
       "categoria": "saude-e-cuidado",
-      "visitas": 2940
+      "visitas": 2943
     },
     {
       "slug": "cadastro-do-comercio-industria-e-servicos-ccis-alteracao-de-dados-cadastrais96",
@@ -5556,7 +6148,7 @@
       "orgaoSigla": "DETRAN",
       "setor": "Diretoria de Habilitação",
       "categoria": "transito-e-transportes",
-      "visitas": 2178
+      "visitas": 2179
     },
     {
       "slug": "nota-fiscal-avulsa-eletronica-nfa-e-emissao185",
@@ -5676,7 +6268,7 @@
       "orgaoSigla": "ESCOLAGOV",
       "setor": "Diretoria de Formação Avançada e Educação Superior",
       "categoria": "educacao-e-pesquisa",
-      "visitas": 1774
+      "visitas": 1779
     },
     {
       "slug": "declaracao-de-compras-para-aquisicoes-interestaduais-de-materiais-de-construcao-por-consumidor-final-nao-contribuinte-do-icms-ou-por-empresas-do-ramo-da-construcao-civil12",
@@ -5732,7 +6324,7 @@
       "orgaoSigla": "SEFAZ MS",
       "setor": "Unidade de Consultas e Julgamento",
       "categoria": "financas-e-impostos",
-      "visitas": 1626
+      "visitas": 1627
     },
     {
       "slug": "solicitar-pre-cadastro-no-programa-crianca-na-creche36",
@@ -5796,7 +6388,7 @@
       "orgaoSigla": "IMASUL",
       "setor": "Gerência da Central de Atendimento",
       "categoria": "meio-ambiente",
-      "visitas": 1514
+      "visitas": 1515
     },
     {
       "slug": "comunicacao-de-venda-de-veiculo85",
@@ -5812,7 +6404,7 @@
       "orgaoSigla": "SEFAZ MS",
       "setor": "Coordenadoria de Atendimento e Apoio ao Contribuinte",
       "categoria": "financas-e-impostos",
-      "visitas": 1495
+      "visitas": 1498
     },
     {
       "slug": "escrituracao-fiscal-digital-efd-entrega44",
@@ -5820,7 +6412,7 @@
       "orgaoSigla": "SEFAZ MS",
       "setor": "Unidade de Gestão de Documentos Fiscais Eletrônicos",
       "categoria": "financas-e-impostos",
-      "visitas": 1492
+      "visitas": 1494
     },
     {
       "slug": "auto-de-lancamento-e-de-imposicao-de-multa-alim-mod-1-solicitacao-de-lavratura97",
@@ -6063,20 +6655,20 @@
       "visitas": 1105
     },
     {
+      "slug": "ipva-desvinculacao-de-debitos-anteriores-para-veiculos-adquiridos-em-leilao92",
+      "titulo": "IPVA - leilão - desvinculação de débitos anteriores - particulares",
+      "orgaoSigla": "SEFAZ MS",
+      "setor": "Unidade de Fiscalização do IPVA",
+      "categoria": "financas-e-impostos",
+      "visitas": 1070
+    },
+    {
       "slug": "logistica-reversa168",
       "titulo": "Requerer acesso ao sistema de logística reversa de embalagens em geral",
       "orgaoSigla": "IMASUL",
       "setor": "Gerência de Desenvolvimento e Modernização",
       "categoria": "empresa-industria-e-comercio",
       "visitas": 1070
-    },
-    {
-      "slug": "ipva-desvinculacao-de-debitos-anteriores-para-veiculos-adquiridos-em-leilao92",
-      "titulo": "IPVA - leilão - desvinculação de débitos anteriores - particulares",
-      "orgaoSigla": "SEFAZ MS",
-      "setor": "Unidade de Fiscalização do IPVA",
-      "categoria": "financas-e-impostos",
-      "visitas": 1067
     },
     {
       "slug": "cadastro-do-comercio-industria-e-servicos-ccis-inscricao-de-cerealista119",
@@ -6172,7 +6764,7 @@
       "orgaoSigla": "ESCOLAGOV",
       "setor": "Diretoria de Desenvolvimento Profissional",
       "categoria": "educacao-e-pesquisa",
-      "visitas": 976
+      "visitas": 978
     },
     {
       "slug": "consultar-receita-medica-digital136",
@@ -6220,7 +6812,7 @@
       "orgaoSigla": "FUNSAU",
       "setor": "HOSPITAL REGIONAL DE MATO GROSSO DO SUL",
       "categoria": "saude-e-cuidado",
-      "visitas": 926
+      "visitas": 928
     },
     {
       "slug": "solicitar-2a-via-certificados-diplomas-historico-escolar-e-declaracoes53",
@@ -6324,7 +6916,7 @@
       "orgaoSigla": "AGRAER",
       "setor": "Setor de Cartografia e Geoprocessamento",
       "categoria": "agropecuaria-e-vida-rural",
-      "visitas": 818
+      "visitas": 821
     },
     {
       "slug": "solicitar-consulta-e-emprestimo-de-publicacoes-periodicos-livros-e-obras-raras-do-acervo-da-biblioteca-estadual14",
@@ -6356,7 +6948,7 @@
       "orgaoSigla": "CBMMS",
       "setor": "Diretoria de Atividades Técnicas",
       "categoria": "seguranca",
-      "visitas": 804
+      "visitas": 805
     },
     {
       "slug": "consulta-solicitacoes-processo-livro-ou-servico106",
@@ -6492,7 +7084,7 @@
       "orgaoSigla": "SEFAZ MS",
       "setor": "Coordenadoria de Atendimento e Apoio ao Contribuinte",
       "categoria": "financas-e-impostos",
-      "visitas": 657
+      "visitas": 658
     },
     {
       "slug": "itcd-solicitacao-de-restituicaocompensacao-de-itcd-indevido142",
@@ -6692,7 +7284,7 @@
       "orgaoSigla": "SEJUSP",
       "setor": "Ouvidoria da Sejusp",
       "categoria": "comunicacao-e-transparencia",
-      "visitas": 548
+      "visitas": 549
     },
     {
       "slug": "ouvidoria50",
@@ -7023,6 +7615,14 @@
       "visitas": 421
     },
     {
+      "slug": "participar-de-audiencia-e-consulta-publica-promovida-pela-agems69",
+      "titulo": "Participar de audiência e consulta pública promovida pela AGEMS",
+      "orgaoSigla": "AGEMS",
+      "setor": "Ouvidoria",
+      "categoria": "comunicacao-e-transparencia",
+      "visitas": 418
+    },
+    {
       "slug": "manifesto-eletronico-de-documentos-fiscais-mdf-e-modelo-58-pedido-de-cancelamento-extemporaneo5",
       "titulo": "Manifesto eletrônico de documentos fiscais (MDF-e), modelo 58 - cancelamento extemporâneo",
       "orgaoSigla": "SEFAZ MS",
@@ -7045,14 +7645,6 @@
       "setor": "Unidade Setorial/Seccional de Controle Interno",
       "categoria": "comunicacao-e-transparencia",
       "visitas": 416
-    },
-    {
-      "slug": "participar-de-audiencia-e-consulta-publica-promovida-pela-agems69",
-      "titulo": "Participar de audiência e consulta pública promovida pela AGEMS",
-      "orgaoSigla": "AGEMS",
-      "setor": "Ouvidoria",
-      "categoria": "comunicacao-e-transparencia",
-      "visitas": 415
     },
     {
       "slug": "programa-de-avancos-na-pecuaria-de-mato-grosso-do-sul-proape-sub-programa-precoce-ms89",
@@ -7191,20 +7783,20 @@
       "visitas": 377
     },
     {
+      "slug": "autenticar-livro-digital30",
+      "titulo": "Autenticar livro digital",
+      "orgaoSigla": "JUCEMS",
+      "setor": "Gerência de Registro",
+      "categoria": "empresa-industria-e-comercio",
+      "visitas": 375
+    },
+    {
       "slug": "comprovacao-de-destinacao-de-parte-do-irpj-ao-fundo-estadual-para-a-infancia-e-a-adolescencia-feinadms-ou-ao-fundo-estadual-dos-direitos-da-pessoa-idosa-fedpims-na-forma-da-lei-complementar-n-932001-cidec169",
       "titulo": "Comprovação de destinação de parte do IRPJ ao Fundo Estadual para a Infância e a Adolescência (FEINAD/MS) ou ao Fundo Estadual dos Direitos da Pessoa Idosa (FEDPI/MS)",
       "orgaoSigla": "SEFAZ MS",
       "setor": "Coordenadoria de Incentivos Fiscais e Desenvolvimento Econômico",
       "categoria": "financas-e-impostos",
       "visitas": 375
-    },
-    {
-      "slug": "autenticar-livro-digital30",
-      "titulo": "Autenticar livro digital",
-      "orgaoSigla": "JUCEMS",
-      "setor": "Gerência de Registro",
-      "categoria": "empresa-industria-e-comercio",
-      "visitas": 374
     },
     {
       "slug": "disque-direitos-humanos69",
@@ -7276,7 +7868,7 @@
       "orgaoSigla": "ESCOLAGOV",
       "setor": "Diretoria de Desenvolvimento Profissional",
       "categoria": "educacao-e-pesquisa",
-      "visitas": 352
+      "visitas": 353
     },
     {
       "slug": "ofertar-educacao-de-jovens-e-adultos35",
@@ -7308,7 +7900,7 @@
       "orgaoSigla": "FUNDECT",
       "setor": "Diretoria Científica",
       "categoria": "ciencia-e-tecnologia",
-      "visitas": 346
+      "visitas": 347
     },
     {
       "slug": "cadastro-e-utilizacao-do-app-transportador158",
@@ -7652,7 +8244,7 @@
       "orgaoSigla": "AGEPREV",
       "setor": "Gerência de Análise de Benefício",
       "categoria": "trabalho-emprego-e-previdencia",
-      "visitas": 267
+      "visitas": 269
     },
     {
       "slug": "registrar-denuncia92",
@@ -7863,19 +8455,19 @@
       "visitas": 218
     },
     {
-      "slug": "programa-detran-vai-a-escola9",
-      "titulo": "Solicitar programa Detran vai à escola",
-      "orgaoSigla": "DETRAN",
-      "setor": "Diretoria de Educação de Trânsito",
-      "categoria": "transito-e-transportes",
-      "visitas": 215
-    },
-    {
       "slug": "solicitar-suporte-tecnico-relacionado-a-seguranca-contra-incendio-e-panico5",
       "titulo": "Solicitar suporte técnico relacionado à segurança contra incêndio e pânico",
       "orgaoSigla": "CBMMS",
       "setor": "Diretoria de Atividades Técnicas",
       "categoria": "seguranca",
+      "visitas": 216
+    },
+    {
+      "slug": "programa-detran-vai-a-escola9",
+      "titulo": "Solicitar programa Detran vai à escola",
+      "orgaoSigla": "DETRAN",
+      "setor": "Diretoria de Educação de Trânsito",
+      "categoria": "transito-e-transportes",
       "visitas": 215
     },
     {
@@ -8228,7 +8820,7 @@
       "orgaoSigla": "CGE MS",
       "setor": "Diretoria Geral De Governança e Compliance",
       "categoria": "empresa-industria-e-comercio",
-      "visitas": 163
+      "visitas": 164
     },
     {
       "slug": "homologacao-e-orientacao-tecnica-quanto-ao-cadastro-de-prestadores-de-servicos-turisticos-no-cadastur24",
@@ -8319,6 +8911,14 @@
       "visitas": 145
     },
     {
+      "slug": "solicitar-requerimento-para-regularizacao-no-programa-estadual-de-reforma-agraria182",
+      "titulo": "Solicitar regularização de parcelas em assentamentos implantados pelo Estado de MS",
+      "orgaoSigla": "AGRAER",
+      "setor": "Setor de Agrimensura e Assentamentos",
+      "categoria": "agropecuaria-e-vida-rural",
+      "visitas": 144
+    },
+    {
       "slug": "servico-de-protocolo-integrado147",
       "titulo": "Serviço de protocolo integrado",
       "orgaoSigla": "UEMS",
@@ -8331,14 +8931,6 @@
       "titulo": "Solicitar inclusão no programa Peixe Vida",
       "orgaoSigla": "SEMADESC",
       "setor": "Secretaria-Executiva de Desenvolvimento Econômico Sustentável",
-      "categoria": "agropecuaria-e-vida-rural",
-      "visitas": 143
-    },
-    {
-      "slug": "solicitar-requerimento-para-regularizacao-no-programa-estadual-de-reforma-agraria182",
-      "titulo": "Solicitar regularização de parcelas em assentamentos implantados pelo Estado de MS",
-      "orgaoSigla": "AGRAER",
-      "setor": "Setor de Agrimensura e Assentamentos",
       "categoria": "agropecuaria-e-vida-rural",
       "visitas": 143
     },

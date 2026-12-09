@@ -2,7 +2,7 @@
   {
     "titulo": "REUNIÃO",
     "tipo": "numero",
-    "total": 261
+    "total": 262
   },
   {
     "titulo": "EPIC",
@@ -17,17 +17,17 @@
   {
     "titulo": "PBI",
     "tipo": "numero",
-    "total": 421
+    "total": 422
   },
   {
     "titulo": "TASK",
     "tipo": "numero",
-    "total": 1922
+    "total": 1936
   },
   {
     "titulo": "APLICATIVO",
     "tipo": "numero",
-    "total": 37
+    "total": 39
   },
   {
     "titulo": "DESPRIORIZADO",
@@ -105,15 +105,15 @@
   {
     "titulo": "PACOTES DE ENTREGA",
     "tipo": "grafico",
-    "total": 421,
+    "total": 422,
     "grupos": [
       {
         "rotulo": "Em Produção",
-        "qtd": 222
+        "qtd": 225
       },
       {
         "rotulo": "A fazer",
-        "qtd": 82
+        "qtd": 80
       },
       {
         "rotulo": "Área de Negócios",
