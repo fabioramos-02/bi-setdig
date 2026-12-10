@@ -101,15 +101,6 @@ Telas: caminho da página no BI (ex. `/analytics/portal-ms`).
   a aba Ecossistema deduz o órgão da sigla no nome do sistema (`orgaoDoNome` em `lib/ecossistema.ts`).
   A lista nomeada pode ficar atrás do total do banco.
 
-## formflow
-
-- **O que é:** lista antiga dos formulários publicados no FormFlow.
-- **Origem:** JSON editado à mão (14 títulos, 27/08/2026).
-- **Situação:** **sem uso desde 10/12/2026.** Os formulários passaram a sair do inventário de `cartas` (com link da carta
-  e do formulário). Pasta e entrada no `catalog.json` podem ser removidas.
-- **Datasets:** `formularios`.
-- **Telas:** nenhuma.
-
 ## tfs
 
 - **O que é:** backlog do projeto X-VIA (itens, sprints, quadro do time) e os números do contrato (UST, financeiro,

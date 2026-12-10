@@ -320,8 +320,7 @@ export function getSistemasComAssinador(): SistemaComAssinador[] {
 
 // Formulários digitais no FormFlow — derivados do inventário de cartas (desde
 // 10/12/2026): carta ativa cujo `urlExterno` leva a /workspace/formularios/.
-// Traz o link da carta e do formulário e acompanha o inventário sozinho. A
-// lista curada antiga (datasets/formflow/v1/formularios.json) ficou sem uso.
+// Traz o link da carta e do formulário e acompanha o inventário sozinho.
 // Estático por natureza (catálogo), sem recorte de período.
 export type FormularioFormFlow = {
   titulo: string;
