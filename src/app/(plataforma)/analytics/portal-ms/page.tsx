@@ -24,6 +24,7 @@ import {
   getSistemasComAssinador,
   getFormulariosFormFlow,
   getMatomoEventosNavegacaoPerfil,
+  getDatasetUpdatedAt,
 } from "@/lib/data";
 
 export const metadata: Metadata = {
@@ -51,6 +52,12 @@ export default function AnalyticsPortalMsPage() {
   const sistemasComAssinador = getSistemasComAssinador();
   const formulariosFormFlow = getFormulariosFormFlow();
   const eventosPerfil = getMatomoEventosNavegacaoPerfil();
+  // Data da última atualização de cada catálogo da aba Ecossistema Digital.
+  const atualizacoesEcossistema = {
+    sistemas: getDatasetUpdatedAt("portal-unico", "aplicacoes-oauth-relacao"),
+    assinador: getDatasetUpdatedAt("portal-unico", "sistemas-assinador"),
+    formularios: getDatasetUpdatedAt("cartas", "inventario-relacao"),
+  };
 
   if (diarias.length === 0) {
     return (
@@ -95,6 +102,7 @@ export default function AnalyticsPortalMsPage() {
       sistemasComAssinador={sistemasComAssinador}
       formulariosFormFlow={formulariosFormFlow}
       eventosPerfil={eventosPerfil}
+      atualizacoesEcossistema={atualizacoesEcossistema}
     />
   );
 }

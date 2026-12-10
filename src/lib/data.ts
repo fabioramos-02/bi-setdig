@@ -7,6 +7,7 @@ import type { EtpUst, Financeiro, TfsContrato, TfsItem, TfsSprint, TfsStakeholde
 import type { WidgetPainel } from "./tfs-painel";
 import type { OperationalPlan, RankingUfs } from "./plano-iospd";
 import type { DadosRede, LoginEds, OrgaoRede, PontoFocal, Presenca, Ptd, SmartPass } from "./rede";
+import { formulariosDasCartas } from "./ecossistema";
 
 /**
  * Único ponto de leitura de datasets/ (ver docs/architecture/data-flow.md).
@@ -317,12 +318,20 @@ export function getSistemasComAssinador(): SistemaComAssinador[] {
   return readDataset<SistemaComAssinador[]>("portal-unico", "v1", "sistemas-assinador") ?? [];
 }
 
-// Formulários digitais no FormFlow — lista estática (curada manualmente,
-// atualização por PR). Sem métrica de uso por ora; só o catálogo.
-export type FormularioFormFlow = { titulo: string };
+// Formulários digitais no FormFlow — derivados do inventário de cartas (desde
+// 10/12/2026): carta ativa cujo `urlExterno` leva a /workspace/formularios/.
+// Traz o link da carta e do formulário e acompanha o inventário sozinho. A
+// lista curada antiga (datasets/formflow/v1/formularios.json) ficou sem uso.
+// Estático por natureza (catálogo), sem recorte de período.
+export type FormularioFormFlow = {
+  titulo: string;
+  orgaoSigla: string;
+  linkCarta: string | null;
+  linkFormulario: string;
+};
 
 export function getFormulariosFormFlow(): FormularioFormFlow[] {
-  return readDataset<FormularioFormFlow[]>("formflow", "v1", "formularios") ?? [];
+  return formulariosDasCartas(getCartasInventarioRelacao());
 }
 
 // --- Catálogo de serviços do app MS Digital (nativo × web) ---

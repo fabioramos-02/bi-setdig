@@ -11,7 +11,7 @@ import { PerfilCidadaoTab } from "./PerfilCidadaoTab";
 import { ServicosPorPerfilTab } from "./ServicosPorPerfilTab";
 import { FluxoNavegacaoTab } from "./FluxoNavegacaoTab";
 import { VisaoGeralTab } from "./VisaoGeralTab";
-import { EcossistemaTab } from "./EcossistemaTab";
+import { EcossistemaTab, type AtualizacoesEcossistema } from "./EcossistemaTab";
 import { BuscaTab } from "./BuscaTab";
 import { PaginasTab } from "./PaginasTab";
 import { aplicarFiltroPeriodo, chavePeriodoFixo, resumoDoPeriodo, intervaloDoBucket, ehPeriodoCorrente, rotuloPeriodoResolvido } from "@/lib/period-filter";
@@ -27,6 +27,7 @@ import { calcularSaude, calcularContextoAnual, calcularNavegacao, gerarRecomenda
 import { calcularServicoTop, calcularOrgaoTop, recomendacaoConcentracao, pctSemOrgao, fraseNavegacaoPorPerfil } from "@/lib/servicos-portal";
 import { municipiosSemAcesso } from "@/lib/municipios-ms";
 import { construirContexto } from "@/lib/pagina-tipo";
+import { contagemPorAmbiente, siglasConhecidas } from "@/lib/ecossistema";
 import type {
   VisitaDiaria,
   BreakdownPorPeriodo,
@@ -46,7 +47,6 @@ import type {
   PortalUnicoCadastros,
   PortalUnicoAplicacoesOauth,
   PortalUnicoAplicacaoRelacao,
-  AmbienteAplicacao,
   SistemaComAssinador,
   FormularioFormFlow,
   NavegacaoPerfilEventos,
@@ -93,6 +93,7 @@ export function PortalMsClient({
   sistemasComAssinador,
   formulariosFormFlow,
   eventosPerfil,
+  atualizacoesEcossistema,
 }: {
   diarias: VisitaDiaria[];
   navegadores: BreakdownPorPeriodo<Navegador>;
@@ -117,6 +118,7 @@ export function PortalMsClient({
   sistemasComAssinador: SistemaComAssinador[];
   formulariosFormFlow: FormularioFormFlow[];
   eventosPerfil: Record<PeriodoFixo, NavegacaoPerfilEventos>;
+  atualizacoesEcossistema: AtualizacoesEcossistema;
 }) {
   // Contexto do classificador semântico (ADR-012) — montado 1x a partir do
   // inventário estático, reusado por PaginasTab e VisaoGeralTab.
@@ -229,11 +231,9 @@ export function PortalMsClient({
     recomendacaoConcentracao: concentracao,
   });
 
-  const contagemAmbientes = useMemo(() => {
-    const c: Record<AmbienteAplicacao, number> = { prod: 0, hom: 0, dev: 0 };
-    for (const a of portalUnicoAplicacoesRelacao) c[a.ambiente]++;
-    return c;
-  }, [portalUnicoAplicacoesRelacao]);
+  const contagemAmbientes = useMemo(() => contagemPorAmbiente(portalUnicoAplicacoesRelacao), [portalUnicoAplicacoesRelacao]);
+  const siglasOrgaos = useMemo(() => siglasConhecidas(inventarioCartas), [inventarioCartas]);
+  const cartasDigitais = useMemo(() => inventarioCartas.filter((c) => c.ativo && c.digital).length, [inventarioCartas]);
 
   const abas: TabItem[] = [
     {
@@ -338,6 +338,9 @@ export function PortalMsClient({
           contagemAmbientes={contagemAmbientes}
           sistemasAssinador={sistemasComAssinador}
           formularios={formulariosFormFlow}
+          siglasOrgaos={siglasOrgaos}
+          cartasDigitais={cartasDigitais}
+          atualizacoes={atualizacoesEcossistema}
         />
       ),
     },

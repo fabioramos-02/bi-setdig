@@ -185,7 +185,8 @@ body {
   .card-link:hover > div { transform: none; }
 }
 
-/* Faixas do painel Rede (acordeão): esconde o marcador nativo e gira a seta ao abrir. */
+/* Acordeões (faixas do painel Rede, catálogos do Ecossistema Digital): esconde o
+   marcador nativo e gira a seta ao abrir. */
 .faixa-rede > summary::-webkit-details-marker { display: none; }
 .faixa-rede__seta { transition: transform 150ms; }
 .faixa-rede[open] .faixa-rede__seta { transform: rotate(180deg); }
