@@ -1,11 +1,12 @@
 "use client";
 
+import { useState } from "react";
 import { StoryCard } from "@/components/dashboard/StoryCard";
 import { MetricCard } from "@/components/dashboard/MetricCard";
 import { SelectPesquisavel } from "@/components/dashboard/SelectPesquisavel";
 import { RankingBarChart } from "@/components/charts/RankingBarChart";
 import { DONO_DESCONHECIDO, perfilOrgao, type DadosInventario } from "@/lib/inventario-sistemas";
-import { Bloco, ListaSistemas, corTexto } from "./Comuns";
+import { Bloco, LIMITE_LISTA, ListaSistemas, VerTodos, corTexto } from "./Comuns";
 
 /** Por órgão: o usuário escolhe o órgão e vê três perspectivas que não se
  * confundem — o que é dele, o que ele usa dos outros e quem usa o que é dele. */
@@ -24,6 +25,9 @@ export function PorOrgaoTab({
     .filter((o) => o.sigla !== DONO_DESCONHECIDO)
     .map((o) => ({ value: o.sigla, label: o.sigla }));
   const p = perfilOrgao(orgao, dados);
+  // "Ver todos" de quem usa os sistemas: volta a fechar ao trocar de órgão.
+  const [quemUsaAberto, setQuemUsaAberto] = useState<string | null>(null);
+  const verTodosQuemUsa = quemUsaAberto === orgao;
   const n = (v: number) => v.toLocaleString("pt-BR");
 
   return (
@@ -54,9 +58,10 @@ export function PorOrgaoTab({
         <MetricCard label="Órgãos que usam os sistemas dele" value={p.quemUsaSeus.length} sub="alcance das soluções do órgão" />
       </div>
 
-      <div className="grid gap-4 md:grid-cols-2 2xl:grid-cols-3">
+      <div className="grid gap-4 items-start md:grid-cols-2 2xl:grid-cols-3">
         <Bloco titulo="Quais sistemas pertencem ao órgão?" explica="Sistemas em que este órgão é o responsável. Abaixo de cada um, quantos outros órgãos também o usam.">
           <ListaSistemas
+            key={`proprios-${orgao}`}
             sistemas={p.proprios}
             onAbrir={onAbrir}
             detalhe={(s) => (s.nOrgaosQueUsam === 0 ? "só o órgão usa" : s.nOrgaosQueUsam === 1 ? "1 outro órgão usa" : `${s.nOrgaosQueUsam} outros órgãos usam`)}
@@ -70,6 +75,7 @@ export function PorOrgaoTab({
             </div>
           )}
           <ListaSistemas
+            key={`outros-${orgao}`}
             sistemas={p.usaDeOutros}
             onAbrir={onAbrir}
             detalhe={(s) => s.orgaoResponsavel}
@@ -78,11 +84,26 @@ export function PorOrgaoTab({
         </Bloco>
         <Bloco titulo="Quem usa os sistemas deste órgão?" explica="Órgãos que declararam usar ao menos um sistema deste órgão. A barra mostra quantos sistemas dele cada um usa. Clique para ver aquele órgão.">
           {p.quemUsaSeus.length > 0 ? (
-            <RankingBarChart
-              compact
-              itens={p.quemUsaSeus.map((q) => ({ label: q.sigla, valor: q.sistemas }))}
-              onSelect={(it) => onOrgao(it.label)}
-            />
+            <>
+              <div className={verTodosQuemUsa ? undefined : "print:hidden"}>
+                <RankingBarChart
+                  compact
+                  itens={(verTodosQuemUsa ? p.quemUsaSeus : p.quemUsaSeus.slice(0, LIMITE_LISTA)).map((q) => ({ label: q.sigla, valor: q.sistemas }))}
+                  onSelect={(it) => onOrgao(it.label)}
+                />
+              </div>
+              {!verTodosQuemUsa && p.quemUsaSeus.length > LIMITE_LISTA && (
+                <div className="hidden print:block">
+                  <RankingBarChart compact itens={p.quemUsaSeus.map((q) => ({ label: q.sigla, valor: q.sistemas }))} />
+                </div>
+              )}
+              <VerTodos
+                total={p.quemUsaSeus.length}
+                aberto={verTodosQuemUsa}
+                onAlternar={() => setQuemUsaAberto(verTodosQuemUsa ? null : orgao)}
+                rotulo="órgãos"
+              />
+            </>
           ) : (
             <p className="bi-body-small" style={{ color: corTexto.secundario }}>Nenhum outro órgão declarou usar os sistemas deste órgão.</p>
           )}

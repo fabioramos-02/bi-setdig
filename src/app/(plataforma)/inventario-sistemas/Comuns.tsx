@@ -1,3 +1,6 @@
+"use client";
+
+import { useState } from "react";
 import { rotuloSistema, type Sistema } from "@/lib/inventario-sistemas";
 
 /** Peças pequenas reaproveitadas pelas abas do inventário. Sem cálculo. */
@@ -8,7 +11,27 @@ export const corTexto = {
   apoio: "var(--ds-color-text-muted)",
 };
 
-/** Lista de sistemas clicável (abre a ficha). Rola quando passa de ~10 itens. */
+/** Quantos itens uma lista mostra antes do "Ver todos". */
+export const LIMITE_LISTA = 8;
+
+/** Botão "Ver todos (N)" / "Mostrar menos". Some na impressão (o relatório sai completo). */
+export function VerTodos({ total, aberto, onAlternar, rotulo }: { total: number; aberto: boolean; onAlternar: () => void; rotulo: string }) {
+  if (total <= LIMITE_LISTA) return null;
+  return (
+    <button
+      type="button"
+      onClick={onAlternar}
+      aria-expanded={aberto}
+      className="bi-label mt-2 self-start px-2 py-1 rounded underline-offset-2 hover:underline print:hidden"
+      style={{ color: "var(--ds-color-primary-600)" }}
+    >
+      {aberto ? "Mostrar menos" : `Ver todos os ${total} ${rotulo}`}
+    </button>
+  );
+}
+
+/** Lista de sistemas clicável (abre a ficha). Mostra os primeiros e um "Ver todos";
+ *  sem rolagem interna, para o card não ficar com barra dentro e vazio embaixo. */
 export function ListaSistemas({
   sistemas,
   onAbrir,
@@ -20,25 +43,29 @@ export function ListaSistemas({
   detalhe?: (s: Sistema) => string;
   vazio: string;
 }) {
+  const [aberto, setAberto] = useState(false);
   if (sistemas.length === 0)
     return <p className="bi-body-small" style={{ color: corTexto.secundario }}>{vazio}</p>;
   return (
-    <ul className="flex flex-col max-h-96 overflow-y-auto -mx-2" aria-label="Sistemas">
-      {sistemas.map((s) => (
-        <li key={s.id}>
-          <button
-            type="button"
-            onClick={() => onAbrir(s.id)}
-            className="w-full text-left px-2 py-2 rounded hover:bg-[var(--ds-color-background-muted)] flex flex-col"
-          >
-            <span className="bi-body-small min-w-0 break-words" style={{ color: corTexto.primario }}>{rotuloSistema(s)}</span>
-            {detalhe && (
-              <span className="bi-caption" style={{ color: corTexto.apoio }}>{detalhe(s)}</span>
-            )}
-          </button>
-        </li>
-      ))}
-    </ul>
+    <>
+      <ul className="flex flex-col -mx-2" aria-label="Sistemas">
+        {sistemas.map((s, i) => (
+          <li key={s.id} className={!aberto && i >= LIMITE_LISTA ? "hidden print:block" : undefined}>
+            <button
+              type="button"
+              onClick={() => onAbrir(s.id)}
+              className="w-full text-left px-2 py-2 rounded hover:bg-[var(--ds-color-background-muted)] flex flex-col"
+            >
+              <span className="bi-body-small min-w-0 break-words" style={{ color: corTexto.primario }}>{rotuloSistema(s)}</span>
+              {detalhe && (
+                <span className="bi-caption" style={{ color: corTexto.apoio }}>{detalhe(s)}</span>
+              )}
+            </button>
+          </li>
+        ))}
+      </ul>
+      <VerTodos total={sistemas.length} aberto={aberto} onAlternar={() => setAberto((a) => !a)} rotulo="sistemas" />
+    </>
   );
 }
 
