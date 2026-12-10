@@ -76,6 +76,7 @@ Todo indicador aparece sempre com uma referência (total, histórico ou meta)
 
 ## Referências técnicas
 
+- De onde vem cada dado do BI (todas as fontes): [`fontes-de-dados.md`](fontes-de-dados.md)
 - Classificação de página: [`src/lib/pagina-tipo.ts`](../src/lib/pagina-tipo.ts)
 - Cadastro de cartas de serviço (fonte do nome/órgão): `datasets/cartas/v1/inventario-relacao.json`
 - Decisão arquitetural completa: [`docs/architecture/ADR-012-camada-semantica.md`](architecture/ADR-012-camada-semantica.md)

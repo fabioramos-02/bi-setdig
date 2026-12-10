@@ -82,6 +82,17 @@ sempre em `lib/`, nunca no `.tsx` (convencoes.md). Cor/tipografia só via `var(-
   do breakdown precisa do aviso visível (`AvisoSnapshotAproximado`), não só
   a nota genérica da Sidebar — ela não cobre o dataset específico.
 
+## Fontes de dados
+
+De onde vem cada dado, quem mantém, como atualiza e o que ele não diz: [`docs/fontes-de-dados.md`](docs/fontes-de-dados.md)
+(fonte única; `datasets/README.md` e o dicionário só apontam para lá).
+
+- Dataset novo, fonte nova, pasta nova em `datasets/` ou mudança de origem → atualizar `docs/fontes-de-dados.md` no
+  mesmo commit. O teste `src/lib/fontes-de-dados.test.ts` (`npm test`) falha se faltar.
+- Tela nova com dado diz de onde ele vem e de quando é, em linguagem simples (ex.: "Lista atualizada em 27/08/2026"),
+  sem nome de ferramenta.
+- O que não deu para confirmar no código fica escrito "não confirmado" no documento, nunca suposto.
+
 ## Data Storytelling & Linguagem Cidadã
 
 Todo componente novo de gráfico/métrica/insight segue isso — não é só polimento,
