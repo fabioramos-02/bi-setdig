@@ -4,7 +4,7 @@
 
 | Fonte | Arquivo | Como chega | Atualização |
 |---|---|---|---|
-| TFS — backlog XVIA | `datasets/tfs/v1/itens.json`, `sprints.json`, `painel-time.json` | `python data-platform/run.py --domain tfs` (rede do Governo/VPN; `TFS_PAT`) | manual |
+| TFS — backlog XVIA | itens, sprints e quadro do time, ao vivo (`src/lib/server/tfs-live.ts`) | consulta a cada visita, cache de 15 min (rede do Governo; `TFS_PAT`, ADR-019) | ao vivo |
 | Contrato (TR) | `contrato.json` | manual, do TR pós-parecer | quando o contrato muda |
 | ETP | `etp-ust.json` | manual, memória de cálculo pp. 68–71 | fixo |
 | Catálogos de UST | `catalogo-ust.json` (Governo), `catalogo-ust-xvia.json` | manual, da tabela de atividades do SCP | quando o catálogo muda |

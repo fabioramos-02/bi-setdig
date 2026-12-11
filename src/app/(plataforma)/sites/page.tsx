@@ -1,13 +1,13 @@
 import { redirect } from "next/navigation";
 import { ContentTopBar } from "@/components/ds/ContentTopBar";
 import { EmptyCard } from "@/components/ds/EmptyCard";
-import { getMatomoSites } from "@/lib/data";
+import { sitesOuVazio } from "@/lib/server/matomo-live";
 
 /** Sem listagem própria — o select "Site" na Sidebar (SidebarSiteSelect) é a
  * navegação entre sites. /sites cai direto no Portal de Serviços MS (o principal);
- * se não existir no dataset, cai no primeiro (ordem alfabética). */
-export default function SitesPage() {
-  const sites = getMatomoSites();
+ * se não existir na lista, cai no primeiro (ordem alfabética). */
+export default async function SitesPage() {
+  const sites = await sitesOuVazio();
   if (sites.length === 0) {
     return (
       <div className="flex flex-col flex-1">

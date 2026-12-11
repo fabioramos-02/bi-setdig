@@ -10,23 +10,26 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 # Portal de BI — SETDIG
 
-Plataforma de analytics gov (Next.js + Design System MS). Dados vêm de JSONs em
-`datasets/` lidos em build-time — **zero API em runtime** (ADR-001). Pipeline em
-`data-platform/` (Python) gera esses JSONs. Ver `README.md`, `datasets/README.md`,
-`data-platform/README.md` e os ADRs em `docs/architecture/`.
+Plataforma de analytics gov (Next.js + Design System MS). Matomo, GA4, TFS e os
+bancos (cartas, MS Digital, Portal Único) são consultados **ao vivo** pelo servidor,
+com 15 min de cache só em memória (ADR-019, `lib/server/*-live.ts`). Planilhas e
+listas mantidas à mão ficam em JSON em `datasets/`, geradas por `data-platform/build_*.py`.
+**Nada grava dado em disco nem faz commit automático.** Ver `README.md`,
+`docs/fontes-de-dados.md` e os ADRs em `docs/architecture/`.
 
 ## Como estruturamos o front
 
 ```
 app/(plataforma)/
   layout.tsx                    shell: Sidebar (drawer no mobile) + conteúdo + PeriodoProvider
-  <dominio>/page.tsx            server: lê datasets via lib/data.ts, passa props ao client
+  <dominio>/page.tsx            server (force-dynamic): busca ao vivo (lib/server) + JSON (lib/data.ts), passa props ao client
   <dominio>/<Dominio>Client.tsx client: estado (período/abas), monta as tabs
   <dominio>/<Aba>Tab.tsx        uma aba por arquivo (≤250 linhas, SRP)
 components/ds/                  wrappers do DS-MS (Sidebar, ContentTopBar, EmptyCard…)
 components/dashboard/           composição (StoryCard, MetricCard, DashboardSection, Tabs…)
 components/charts/              wrappers Recharts/mapa temados por var(--ds-*)
 lib/data.ts                     ÚNICO ponto de leitura de datasets/ (+ tipos)
+lib/server/*-live.ts            consultas ao vivo (matomo, ga4, tfs, bancos), cada uma via emCache (cache.ts)
 lib/*.ts                        cálculo/insights (insights, cross-canal, catalogo-app, period-filter)
 ```
 
@@ -38,43 +41,44 @@ sempre em `lib/`, nunca no `.tsx` (convencoes.md). Cor/tipografia só via `var(-
 - **Mobile-first (ADR-009):** estilo base = ~375px; `sm:`/`md:`/`lg:` só adicionam.
   Item flex com gráfico/tabela precisa de `min-w-0`. Checar em 375px antes de subir.
 - **Período (ADR-007 + ADR-010):** breakdowns são `Record<"dia"|"semana"|"mes"|"ano", T[]>`
-  — só 4 chaves, sempre o período *corrente* de quando o pipeline rodou. Filtro
+  — só 4 chaves, sempre o período *corrente* (até hoje), montado ao vivo na
+  página por `porPeriodoFixo` (`lib/server/matomo-live.ts`). Filtro
   vive na Sidebar (`usePeriodo`/`chavePeriodoFixo`). Pra granularidade OU data
   de referência que não seja a corrente ("Intervalo" ou dia/semana/mês/ano
   passado), o Client busca ao vivo (`ehPeriodoCorrente`/`intervaloDoBucket` em
   `lib/period-filter.ts` → `/api/analytics/*`, ADR-010) — ~1-2s, com skeleton
   (`ChartLoading`) e aviso (`AvisoSnapshotAproximado`, `status: StatusIntervalo`)
   enquanto carrega. Ver `lib/server/perfil-live.ts` (recalcula visitas ao vivo
-  reusando o catálogo estático do snapshot) e `lib/servico-app-classifier.ts`
+  reusando o catálogo de perfis `catalogo-perfis.json`) e `lib/servico-app-classifier.ts`
   (reclassifica screen_view do GA4 em categoria/serviço-folha contra
   `catalogo-servicos.json`, usado em MS Digital › Funcionalidades e ›
   Categorias do app — essa última deixou de ser 100% estática: o catálogo
   categoria/serviço/URL continua fixo, mas os números de acesso reagem ao
   período).
-- **Fontes manuais (só na rede do Governo/VPN):** `cartas`, `qualidade`, `msdigital_db`,
-  `portal_unico_db` e `tfs` estão em `FONTES_VPN` (`data-platform/run.py`). O CI (`refresh-datasets.yml`,
-  `--sem-vpn`) pula essas; elas rodam à mão na rede da SETDIG (`python run.py --domain <fonte>`) e os JSON
-  são commitados. O TFS on-prem devolve 302 para o login quando chamado de fora (runner do GitHub), mesmo
-  com PAT válido — por isso saiu do CI em 10/11/2026. No CI ficam só Matomo, GA4 e sites, com os secrets
-  `MATOMO_TOKEN` e `GOOGLE_*` cadastrados no repositório.
+- **Fontes ao vivo só respondem na rede do Governo:** Matomo, TFS (devolve 302 para o login de fora,
+  mesmo com PAT válido) e os bancos. Por isso o BI roda na nuvem do Governo. Cada fonte tem um
+  `xxxOuVazio()`/`.catch` na página: fonte fora do ar = aviso na tela dela (`EmptyCard`), nunca a página
+  inteira quebrada. Variáveis em `.env.example`; nunca nome genérico (`PORT`, `USER`, `HOST`) — o servidor já
+  tem essas variáveis e elas apontariam para o lugar errado (aconteceu: `PORT=3001` do próprio Next).
 - **DS-SIS unlayered vence Tailwind:** regra de tag do DS (ex. `h3`) sobrescreve
   utilities; cravar tipografia com `style` inline quando precisar.
-- **Versão de dataset (ADR-004):** mudança de shape que quebra → nova pasta `vN`.
+- **Versão de dataset (ADR-004):** vale para os JSON que sobraram em `datasets/` (planilhas e listas à mão):
+  mudança de shape que quebra → nova pasta `vN`.
 - **Nunca deixar gráfico/dado mockado ou estático num domínio com filtro de
   período.** Já aconteceu: `paginas-mais-acessadas` e `busca` ficaram presas
   num snapshot fixo (`period="month"` hardcoded no pipeline) enquanto o resto
   da aba reagia ao filtro — silencioso, só o usuário percebeu no uso real.
-  Antes de dar por pronto um dataset/aba novo em domínio com `PeriodoProvider`,
-  confirmar as 4 camadas batem: (1) `run.py` itera `PERIODOS_FIXOS`/`GA4_PERIODOS`,
-  não período fixo isolado; (2) JSON publicado tem as 4 chaves
-  `dia/semana/mes/ano`, não lista/objeto único; (3) tipo em `lib/data.ts` é
+  Antes de dar por pronto um relatório/aba novo em domínio com `PeriodoProvider`,
+  confirmar as 4 camadas batem: (1) a consulta ao vivo recebe `inicio`/`fim`,
+  não período fixo isolado; (2) a página monta as 4 chaves `dia/semana/mes/ano`
+  (`porPeriodoFixo` + `porCampo`), não lista/objeto único; (3) o tipo é
   `BreakdownPorPeriodo<T>`, não `T[]` solto; (4) o Client indexa
   `dataset[periodoAtual]` antes de repassar à Tab — nunca repassa o breakdown
   inteiro nem o array cru. Exceção só quando o dado é catálogo/estático por
   natureza (ex. `catalogo-servicos`, inventário de cartas) — aí documentar o
-  porquê no comentário do getter, igual já feito nesses dois casos.
-- **Quando a aproximação é inevitável (fetch ao vivo ainda carregando, ou
-  falhou e caiu no snapshot), 2 obrigações, não 1:** (a) o texto/label tem
+  porquê no comentário, igual já feito nesses dois casos.
+- **Quando a aproximação é inevitável (busca do intervalo ainda carregando, ou
+  falhou e caiu no período corrente), 2 obrigações, não 1:** (a) o texto/label tem
   que usar o período que o dado *realmente é* (`periodoAtual`), nunca o que
   o usuário selecionou (`estado.tipo`) — já aconteceu de `BuscaTab`/
   `PaginasTab` dizerem "no intervalo" pra um número que era do mês, o que
@@ -194,12 +198,11 @@ métrica, pouco para gestão".)
   = o cidadão navega ou entra e sai?), ou sai do painel. Volume só é KPI
   quando o tamanho em si é a resposta (visitas, visitantes).
 - **Nunca URL ou identificador técnico em destaque.** Rota de sistema (ex.
-  retorno de login) sai no transform via lista de exclusão espelhada
-  py↔ts (`EXCLUIR_URLS` em `transform/matomo.py` e
-  `lib/server/matomo-transform.ts`); caminho em destaque vira nome legível
+  retorno de login) sai no transform via lista de exclusão
+  (`EXCLUIR_URLS` em `lib/server/matomo-transform.ts`); caminho em destaque vira nome legível
   ("Página inicial", não "/").
 - **Percentual sempre sobre o total real.** Dado truncado (top-N): ou o
-  pipeline publica o total junto (ex. `busca-total.json`), ou o rótulo declara
+  relatório traz o total junto (ex. `buscaTotal` em `relatorioPortalMs`), ou o rótulo declara
   a base ("entre os 20 termos mais procurados") — nunca % sobre lista
   truncada sem aviso.
 

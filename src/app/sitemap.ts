@@ -1,9 +1,12 @@
 import type { MetadataRoute } from "next";
-import { getCensoTodos, getMatomoSites } from "@/lib/data";
+import { getCensoTodos } from "@/lib/data";
+import { sitesOuVazio } from "@/lib/server/matomo-live";
+
+export const dynamic = "force-dynamic";
 
 const baseUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://bi-setdig.vercel.app";
 
-export default function sitemap(): MetadataRoute.Sitemap {
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const now = new Date();
 
   const home = {
@@ -34,7 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  const sites = getMatomoSites().map((s) => ({
+  const sites = (await sitesOuVazio()).map((s) => ({
     url: `${baseUrl}/sites/${s.idsite}`,
     lastModified: now,
     changeFrequency: "weekly" as const,

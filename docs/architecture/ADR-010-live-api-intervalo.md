@@ -1,5 +1,7 @@
 # ADR-010 — Exceção ao ADR-001: busca ao vivo só pra "Intervalo de datas"
 
+> **Ampliado pelo [ADR-019](ADR-019-dados-ao-vivo.md) em 11/12/2026:** os 4 períodos fixos também passaram a vir ao vivo.
+
 ## Contexto
 
 ADR-007 documentava que "Intervalo de datas" cai no snapshot do mês "com

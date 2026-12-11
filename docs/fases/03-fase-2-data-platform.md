@@ -36,7 +36,7 @@ python data-platform/run.py
   não justifica motor genérico ainda; reavaliar quando o número de regras
   crescer, ver ladder do ponytail).
 - `publish/writer.py`: escreve `datasets/<fonte>/v1/<dataset>.json`, faz
-  upsert em `datasets/catalog.json`, grava `datasets/logs/<timestamp>.json`,
+  upsert em `datasets/catalog.json` e
   aborta se o dataset passar de 2MB (meta de `convencoes.md`).
 - `schemas/{matomo-visitas-resumo,ga4-visao-geral}.schema.json`: contrato dos
   2 datasets publicados.

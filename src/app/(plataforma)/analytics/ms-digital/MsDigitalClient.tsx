@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import type { StatusIntervalo } from "@/components/dashboard/AvisoSnapshotAproximado";
 import { AvisoVisitasIncompletas } from "@/components/dashboard/AvisoVisitasIncompletas";
 import { ContentTopBar } from "@/components/ds/ContentTopBar";
+import { EmptyCard } from "@/components/ds/EmptyCard";
 import { ExportarRelatorioButton } from "@/components/dashboard/ExportarRelatorioButton";
 import { RelatorioCapa } from "@/components/dashboard/RelatorioCapa";
 import { Tabs, type TabItem } from "@/components/dashboard/Tabs";
@@ -94,6 +95,7 @@ export function MsDigitalClient({
   snapshotFrequenciaEm,
   geografiaGa4,
   portalUnicoCadastros,
+  appDisponivel,
 }: {
   visaoGeral: BreakdownPorPeriodo<GA4Overview>;
   plataforma: BreakdownPorPeriodo<Plataforma>;
@@ -119,6 +121,8 @@ export function MsDigitalClient({
   frequenciaAcesso: FrequenciaAcesso | null;
   snapshotFrequenciaEm: string | null;
   portalUnicoCadastros: PortalUnicoCadastros | null;
+  /** false = o servidor não conseguiu o uso do app; só as abas que dependem dele mostram o aviso. */
+  appDisponivel: boolean;
 }) {
   const [abaAtiva, setAbaAtiva] = useState("visao-geral");
   const { estado, min, max } = usePeriodo();
@@ -229,11 +233,18 @@ export function MsDigitalClient({
     portalDispositivos: portalDispositivos[periodo],
   });
 
+  // Uso do app fora do ar no servidor e sem dado ao vivo deste período: as abas que dependem
+  // dele avisam; catálogo e contas (outras fontes) continuam na tela.
+  const semApp = !appDisponivel && !(precisaLive && liveValido);
+  const avisoSemApp = <EmptyCard message="Não foi possível buscar o uso do aplicativo agora. Tente de novo em alguns minutos." />;
+
   const abas: TabItem[] = [
     {
       id: "visao-geral",
       label: "1. Visão Geral",
-      content: (
+      content: semApp ? (
+        avisoSemApp
+      ) : (
         <VisaoGeralTab
           totalUsers={totalUsers}
           totalSessions={totalSessions}
@@ -251,7 +262,9 @@ export function MsDigitalClient({
     {
       id: "funcionalidades",
       label: "2. Funcionalidades",
-      content: (
+      content: semApp ? (
+        avisoSemApp
+      ) : (
         <FuncionalidadesTab
           servicosFolha={classificado.servicosFolha}
           categorias={classificado.categorias}
@@ -268,7 +281,9 @@ export function MsDigitalClient({
     {
       id: "perfil",
       label: "3. Perfil Técnico",
-      content: (
+      content: semApp ? (
+        avisoSemApp
+      ) : (
         <PerfilTab
           plataforma={plat}
           horarios={hor}
@@ -282,7 +297,9 @@ export function MsDigitalClient({
     {
       id: "jornada",
       label: "4. Jornada do Usuário",
-      content: (
+      content: semApp ? (
+        avisoSemApp
+      ) : (
         <JornadaTab
           funil={fun}
           insightFunil={insightFunil}
@@ -302,7 +319,7 @@ export function MsDigitalClient({
     {
       id: "app-portal",
       label: "5. App × Portal",
-      content: <CrossCanalTab comparacao={comparacao} status={statusGa4} />,
+      content: semApp ? avisoSemApp : <CrossCanalTab comparacao={comparacao} status={statusGa4} />,
     },
     {
       id: "categorias",
@@ -322,7 +339,7 @@ export function MsDigitalClient({
     {
       id: "migracao",
       label: "7. Prioridade de migração",
-      content: <MigracaoTab ranking={migracao} insight={insightMigracao} rotuloPeriodo={rotuloPeriodo} status={statusGa4} />,
+      content: semApp ? avisoSemApp : <MigracaoTab ranking={migracao} insight={insightMigracao} rotuloPeriodo={rotuloPeriodo} status={statusGa4} />,
     },
   ];
 

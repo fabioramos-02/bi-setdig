@@ -14,7 +14,7 @@ const MATOMO_TOKEN = process.env.MATOMO_TOKEN ?? "";
 
 async function callRaw<T = unknown>(
   method: string,
-  period: "range" | "day" | "week" | "month",
+  period: "range" | "day" | "week" | "month" | "year",
   date: string,
   extra?: Record<string, string | number>,
   siteId?: string,
@@ -56,7 +56,38 @@ async function callRaw<T = unknown>(
 }
 
 function call<T = unknown>(method: string, dataInicio: string, dataFim: string, extra?: Record<string, string | number>, siteId?: string): Promise<T> {
-  return callRaw<T>(method, "range", `${dataInicio},${dataFim}`, extra, siteId);
+  const nativa = periodoNativo(dataInicio, dataFim, hojeMS());
+  return nativa
+    ? callRaw<T>(method, nativa, dataInicio, extra, siteId)
+    : callRaw<T>(method, "range", `${dataInicio},${dataFim}`, extra, siteId);
+}
+
+/** Data de hoje (YYYY-MM-DD) no fuso de MS. */
+export function hojeMS(): string {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "America/Campo_Grande" }).format(new Date());
+}
+
+const somaDias = (d: string, n: number) => {
+  const dt = new Date(d + "T00:00:00Z");
+  dt.setUTCDate(dt.getUTCDate() + n);
+  return dt.toISOString().slice(0, 10);
+};
+
+/** Intervalo que é exatamente um dia, semana (seg-dom), mês ou ano — inteiro ou
+ * o corrente até hoje — vira o período nativo do Matomo: já vem pré-calculado
+ * lá (rápido) e evita o HTTP 500 do period=range em intervalos grandes. */
+export function periodoNativo(inicio: string, fim: string, hoje: string): "day" | "week" | "month" | "year" | null {
+  if (inicio === fim) return "day";
+  const ate = (fimCheio: string) => fim === fimCheio || (fim === hoje && fim < fimCheio);
+  if (new Date(inicio + "T00:00:00Z").getUTCDay() === 1 && ate(somaDias(inicio, 6))) return "week";
+  if (inicio.endsWith("-01") && ate(fimDoMes(inicio))) return "month";
+  if (inicio.endsWith("-01-01") && ate(`${inicio.slice(0, 4)}-12-31`)) return "year";
+  return null;
+}
+
+function fimDoMes(d: string): string {
+  const ultimo = new Date(Date.UTC(+d.slice(0, 4), +d.slice(5, 7), 0)).getUTCDate();
+  return `${d.slice(0, 7)}-${String(ultimo).padStart(2, "0")}`;
 }
 
 /** period=day com date="inicio,fim" — Matomo retorna dict keyed by date em vez
@@ -141,5 +172,20 @@ export function getPageUrlsPorPeriodo(inicio: string, fim: string, period: "week
     `${inicio},${fim}`,
     { filter_limit: limit, flat: 1, expanded: 0 },
     siteId,
+  );
+}
+
+/** Eventos agregados por nome, filtrados por segmento (ex. categoria + ação). */
+export function getEventNames(inicio: string, fim: string, segment: string, limit = 500, siteId?: string) {
+  return call<{ label?: string; nb_events?: number }[]>("Events.getName", inicio, fim, { filter_limit: limit, flat: 1, segment }, siteId);
+}
+
+/** Sites que o token consegue ver (SitesManager). Período é ignorado pelo método. */
+export function getSites(limit = 200) {
+  return callRaw<{ idsite?: string | number; name?: string; main_url?: string }[]>(
+    "SitesManager.getSitesWithMinimumAccess",
+    "day",
+    "today",
+    { permission: "view", filter_limit: limit },
   );
 }

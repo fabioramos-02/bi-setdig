@@ -3,11 +3,10 @@ import path from "node:path";
 import type { OrgaoCenso } from "./censo";
 import type { EtapasCarta } from "./censo-n4";
 import type { DadosInventario, Indicacao, MetaInventario, OrgaoInventario, Pendencia, Sistema } from "./inventario-sistemas";
-import type { EtpUst, Financeiro, TfsContrato, TfsItem, TfsSprint, TfsStakeholder } from "./tfs";
-import type { WidgetPainel } from "./tfs-painel";
+import type { EtpUst, Financeiro, TfsContrato, TfsStakeholder } from "./tfs";
+import type { CatalogoUst } from "./server/tfs-transform";
 import type { OperationalPlan, RankingUfs } from "./plano-iospd";
 import type { DadosRede, LoginEds, OrgaoRede, PontoFocal, Presenca, Ptd, SmartPass } from "./rede";
-import { formulariosDasCartas } from "./ecossistema";
 
 /**
  * Único ponto de leitura de datasets/ (ver docs/architecture/data-flow.md).
@@ -34,50 +33,19 @@ export type GA4Overview = {
   screenPageViews: number;
 };
 
-export function getMatomoVisitasResumo(): VisitasResumo[] | null {
-  return readDataset<VisitasResumo[]>("matomo", "v1", "visitas-resumo");
-}
-
 export type Plataforma = { operatingSystem: string; activeUsers: number };
 export type Servico = { servico: string; acessos: number };
 export type EventoFunil = { evento: string; usuarios: number };
 export type HorarioGa4 = { hora: string; sessoes: number };
-
-// GA4 v2: breakdown por período fixo (dia/semana/mes/ano), igual ao Matomo —
-// o filtro do MS Digital agora recorta os KPIs por período (ver run.py::GA4_PERIODOS
-// e ADR-007). BreakdownPorPeriodo/BREAKDOWN_VAZIO definidos abaixo (usados no corpo
-// da função, avaliados só na chamada — sem TDZ).
-export function getGa4VisaoGeral(): BreakdownPorPeriodo<GA4Overview> {
-  return readDataset<BreakdownPorPeriodo<GA4Overview>>("ga4", "v2", "visao-geral") ?? BREAKDOWN_VAZIO;
-}
-export function getGa4Plataforma(): BreakdownPorPeriodo<Plataforma> {
-  return readDataset<BreakdownPorPeriodo<Plataforma>>("ga4", "v2", "plataforma") ?? BREAKDOWN_VAZIO;
-}
-export function getGa4Servicos(): BreakdownPorPeriodo<Servico> {
-  return readDataset<BreakdownPorPeriodo<Servico>>("ga4", "v2", "servicos") ?? BREAKDOWN_VAZIO;
-}
-export function getGa4Funil(): BreakdownPorPeriodo<EventoFunil> {
-  return readDataset<BreakdownPorPeriodo<EventoFunil>>("ga4", "v2", "funil") ?? BREAKDOWN_VAZIO;
-}
-export function getGa4Horarios(): BreakdownPorPeriodo<HorarioGa4> {
-  return readDataset<BreakdownPorPeriodo<HorarioGa4>>("ga4", "v2", "horarios") ?? BREAKDOWN_VAZIO;
-}
 
 // --- Eventos de Navegação por Perfil ---
 export type CliqueAba = { perfil: string; cliques: number };
 export type CliqueServico = { perfil: string; servico: string; cliques: number };
 export type NavegacaoPerfilEventos = { cliquesAba: CliqueAba[]; cliquesServico: CliqueServico[] };
 
-export function getMatomoEventosNavegacaoPerfil(): Record<PeriodoFixo, NavegacaoPerfilEventos> {
-  return readDataset<Record<PeriodoFixo, NavegacaoPerfilEventos>>("matomo", "v1", "eventos-perfil-navegacao") ?? ({} as Record<PeriodoFixo, NavegacaoPerfilEventos>);
-}
-
 /** Cidades onde o app foi aberto (dimension `city` do GA4). Reusa tipo Cidade
  *  ({cidade, visitas}) do ChoroplethMap — "visitas" aqui é usuários ativos.
  *  Complementar ao mapa de cadastros da aba Contas (BD). */
-export function getGa4Geografia(): BreakdownPorPeriodo<Cidade> {
-  return readDataset<BreakdownPorPeriodo<Cidade>>("ga4", "v2", "geografia") ?? BREAKDOWN_VAZIO;
-}
 
 /** Cadência de retorno ao app — DAU/WAU/MAU + cohort D1/D7/D30.
  *  Snapshot (janelas fixas 1/7/28 dias — não reage ao filtro de período). */
@@ -97,10 +65,6 @@ export type FrequenciaAcesso = {
   retencaoD7Pct: number;
   retencaoD30Pct: number;
 };
-export function getGa4FrequenciaAcesso(): FrequenciaAcesso | null {
-  const rows = readDataset<FrequenciaAcesso[]>("ga4", "v2", "frequencia-acesso");
-  return rows?.[0] ?? null;
-}
 
 export type Cidade = { cidade: string; visitas: number };
 export type Navegador = { navegador: string; visitas: number };
@@ -114,38 +78,12 @@ export type VisitaDiaria = { data: string; visitas: number; visitantesUnicos: nu
 export type PeriodoFixo = "dia" | "semana" | "mes" | "ano";
 export type BreakdownPorPeriodo<T> = Record<PeriodoFixo, T[]>;
 
-const BREAKDOWN_VAZIO: BreakdownPorPeriodo<never> = { dia: [], semana: [], mes: [], ano: [] };
-
-export function getMatomoGeografia(): BreakdownPorPeriodo<Cidade> {
-  return readDataset<BreakdownPorPeriodo<Cidade>>("matomo", "v1", "geografia") ?? BREAKDOWN_VAZIO;
-}
-export function getMatomoNavegadores(): BreakdownPorPeriodo<Navegador> {
-  return readDataset<BreakdownPorPeriodo<Navegador>>("matomo", "v1", "navegadores") ?? BREAKDOWN_VAZIO;
-}
-export function getMatomoDispositivos(): BreakdownPorPeriodo<Dispositivo> {
-  return readDataset<BreakdownPorPeriodo<Dispositivo>>("matomo", "v1", "dispositivos") ?? BREAKDOWN_VAZIO;
-}
-export function getMatomoHorarios(): BreakdownPorPeriodo<Horario> {
-  return readDataset<BreakdownPorPeriodo<Horario>>("matomo", "v1", "horarios") ?? BREAKDOWN_VAZIO;
-}
-export function getMatomoPaginas(): BreakdownPorPeriodo<Pagina> {
-  return readDataset<BreakdownPorPeriodo<Pagina>>("matomo", "v1", "paginas-mais-acessadas") ?? BREAKDOWN_VAZIO;
-}
-export function getMatomoVisitasDiarias(): VisitaDiaria[] {
-  return readDataset<VisitaDiaria[]>("matomo", "v1", "visitas-diarias") ?? [];
-}
 
 export type TermoBusca = { termo: string; buscas: number };
-export function getMatomoBusca(): BreakdownPorPeriodo<TermoBusca> {
-  return readDataset<BreakdownPorPeriodo<TermoBusca>>("matomo", "v1", "busca") ?? BREAKDOWN_VAZIO;
-}
 
 /** Total de buscas por período ANTES do corte pro top-20 de busca.json —
  * aditivo (ADR-004), `null` até o pipeline publicar (build não quebra: o
  * chamador cai no % calculado sobre a lista truncada, com rótulo honesto). */
-export function getMatomoBuscaTotal(): Record<PeriodoFixo, number> | null {
-  return readDataset<Record<PeriodoFixo, number>>("matomo", "v1", "busca-total");
-}
 
 // --- Censo Digital:  ---
 export type PerfilResumo = {
@@ -180,29 +118,15 @@ export type PerfilFiltroPeriodo = {
   servicosPorPerfil: Record<string, PerfilServicoCard[]>;
 };
 
-const RESUMO_VAZIO: PerfilResumo = {
-  homeVisitors: 0,
-  atribuiveis: 0,
-  proxyRatePct: 0,
-  usoRealPct: 0,
-  umACada: 0,
-  limiarPct: 0,
+/** Serviços em destaque em cada aba de perfil do Portal Único. Catálogo mantido à
+ * mão (não varia por período); as visitas vêm ao vivo (lib/server/perfil-live.ts). */
+export type CatalogoPerfis = {
+  limiarPct: number;
+  perfis: Record<string, string>;
+  servicosPorPerfil: Record<string, Omit<PerfilServicoCard, "visitas">[]>;
 };
-const PERIODO_PERFIL_VAZIO: PerfilFiltroPeriodo = {
-  resumo: RESUMO_VAZIO,
-  distribuicao: [],
-  topServicos: [],
-  servicosPorPerfil: {},
-};
-const PERFIL_VAZIO: Record<PeriodoFixo, PerfilFiltroPeriodo> = {
-  dia: PERIODO_PERFIL_VAZIO,
-  semana: PERIODO_PERFIL_VAZIO,
-  mes: PERIODO_PERFIL_VAZIO,
-  ano: PERIODO_PERFIL_VAZIO,
-};
-
-export function getMatomoPerfilFiltro(): Record<PeriodoFixo, PerfilFiltroPeriodo> {
-  return readDataset<Record<PeriodoFixo, PerfilFiltroPeriodo>>("matomo", "v1", "perfil-filtro") ?? PERFIL_VAZIO;
+export function getCatalogoPerfis(): CatalogoPerfis {
+  return readDataset<CatalogoPerfis>("portal-unico", "v1", "catalogo-perfis") ?? { limiarPct: 0, perfis: {}, servicosPorPerfil: {} };
 }
 
 // Serviços REAIS mais acessados do portal (todas as páginas de serviço, não só as
@@ -211,46 +135,23 @@ export function getMatomoPerfilFiltro(): Record<PeriodoFixo, PerfilFiltroPeriodo
 // inventário no momento em que o pipeline rodou — campo aditivo, sem quebrar v1.
 export type ServicoAcessado = { servico: string; orgaoSigla?: string | null; path: string; visitas: number };
 
-export function getMatomoServicosMaisAcessados(): BreakdownPorPeriodo<ServicoAcessado> {
-  return readDataset<BreakdownPorPeriodo<ServicoAcessado>>("matomo", "v1", "servicos-mais-acessados") ?? BREAKDOWN_VAZIO;
-}
-
 // Demanda real por órgão (visitas às cartas de serviço do inventário) — por
 // período (ADR-007, ADR-012).
 export type DemandaOrgao = { orgaoSigla: string; orgao: string; visitas: number; pct: number };
-
-export function getMatomoDemandaPorOrgao(): BreakdownPorPeriodo<DemandaOrgao> {
-  return readDataset<BreakdownPorPeriodo<DemandaOrgao>>("matomo", "v1", "demanda-por-orgao") ?? BREAKDOWN_VAZIO;
-}
 
 // Acessos de TODAS as cartas com visita, por período (ADR-007) — base do
 // /servicos no período corrente e quando a busca ao vivo falha (o site
 // publicado não alcança o servidor de estatísticas, que só responde na rede interna).
 export type AcessoCarta = { slug: string; titulo: string; orgaoSigla: string; setor: string | null; categoria: string; visitas: number };
 
-export function getMatomoAcessosCartas(): BreakdownPorPeriodo<AcessoCarta> {
-  return readDataset<BreakdownPorPeriodo<AcessoCarta>>("matomo", "v1", "acessos-cartas") ?? BREAKDOWN_VAZIO;
-}
-
-/** Acessos por carta em período FECHADO (01/01 a 21/10/2026), anterior à falha
- * na contagem de visitas — estático de propósito, não reage ao filtro. */
-export function getMatomoAcessosAteQueda(): { slug: string; visitas: number }[] {
-  return readDataset<{ slug: string; visitas: number }[]>("matomo", "v1", "acessos-cartas-ate-2026-10-21") ?? [];
-}
 
 // --- Fluxo de navegação — 2 relatórios leves (não N+1), porta de
 // matomo-analytics-dashboard/views/portal/tab4_jornada.py. Breakdown real por
 // período (ADR-007). ("Padrão Comportamental" via Transitions foi removido do
 // pipeline — endpoint instável, period=ano custava 12 chamadas sequenciais.) ---
 export type PaginaEntrada = { pagina: string; entradas: number };
-export function getMatomoPortasEntrada(): BreakdownPorPeriodo<PaginaEntrada> {
-  return readDataset<BreakdownPorPeriodo<PaginaEntrada>>("matomo", "v1", "portas-entrada") ?? BREAKDOWN_VAZIO;
-}
 
 export type DominioSaida = { dominio: string; saidas: number };
-export function getMatomoFugaHub(): BreakdownPorPeriodo<DominioSaida> {
-  return readDataset<BreakdownPorPeriodo<DominioSaida>>("matomo", "v1", "fuga-hub") ?? BREAKDOWN_VAZIO;
-}
 
 // DTO de retorno da rota `/api/analytics/cartas/acessos` — cliques
 // EXATOS por carta via Transitions.getTransitionsForAction na URL do portal
@@ -283,20 +184,12 @@ export type AcessoBotaoCarta = {
 // dataset ainda não foi publicado (VPN indisponível na última rodada).
 export type PortalUnicoCadastros = { total: number; referencia: string };
 
-export function getPortalUnicoCadastros(): PortalUnicoCadastros | null {
-  const dado = readDataset<PortalUnicoCadastros[]>("portal-unico", "v1", "cadastros");
-  return dado && dado.length > 0 ? dado[0] : null;
-}
 
 // Sistemas integrados ao login único do Portal Único (Gov.BR / SSO).
 // COUNT(*) de `oauth2_provider_application` no controlador_prd — mesmo
 // padrão histórico absoluto de `PortalUnicoCadastros`. `null` sem VPN.
 export type PortalUnicoAplicacoesOauth = { total: number; referencia: string };
 
-export function getPortalUnicoAplicacoesOauth(): PortalUnicoAplicacoesOauth | null {
-  const dado = readDataset<PortalUnicoAplicacoesOauth[]>("portal-unico", "v1", "aplicacoes-oauth");
-  return dado && dado.length > 0 ? dado[0] : null;
-}
 
 // Relação nomeada dos sistemas integrados — nomes dos apps + ambiente
 // classificado por heurística de nomenclatura (HOM/HOMOLOGAÇÃO/PREPRODUCAO
@@ -314,9 +207,6 @@ export function getPortalUnicoAplicacoesRelacao(): PortalUnicoAplicacaoRelacao[]
 // Publicado por run_portal_unico_db. Dedupe por appId no server.
 export type SistemaComAssinador = { appId: number; nome: string; callback: string };
 
-export function getSistemasComAssinador(): SistemaComAssinador[] {
-  return readDataset<SistemaComAssinador[]>("portal-unico", "v1", "sistemas-assinador") ?? [];
-}
 
 // Formulários digitais no FormFlow — derivados do inventário de cartas (desde
 // 10/12/2026): carta ativa cujo `urlExterno` leva a /workspace/formularios/.
@@ -329,9 +219,6 @@ export type FormularioFormFlow = {
   linkFormulario: string;
 };
 
-export function getFormulariosFormFlow(): FormularioFormFlow[] {
-  return formulariosDasCartas(getCartasInventarioRelacao());
-}
 
 // --- Catálogo de serviços do app MS Digital (nativo × web) ---
 // Fonte: planilha manual, gerada por data-platform/build_catalogo.py. Estático
@@ -378,31 +265,6 @@ export type FaixaAcessoPorTipo = {
   total: number;
 };
 
-export function getMsdigitalContasResumo(): ContasResumo | null {
-  const rows = readDataset<ContasResumo[]>("msdigital-db", "v1", "contas-resumo");
-  return rows?.[0] ?? null;
-}
-export function getMsdigitalContasPorAno(): ContaPorAno[] {
-  return readDataset<ContaPorAno[]>("msdigital-db", "v1", "contas-por-ano") ?? [];
-}
-export function getMsdigitalContasPorFaixaEtaria(): ContaPorFaixaEtaria[] {
-  return readDataset<ContaPorFaixaEtaria[]>("msdigital-db", "v1", "contas-por-faixa-etaria") ?? [];
-}
-export function getMsdigitalContasPorCidade(): ContaPorCidade[] {
-  return readDataset<ContaPorCidade[]>("msdigital-db", "v1", "contas-por-cidade") ?? [];
-}
-export function getMsdigitalFaixasDeAcesso(): FaixaAcesso[] {
-  return readDataset<FaixaAcesso[]>("msdigital-db", "v1", "faixas-de-acesso") ?? [];
-}
-export function getMsdigitalContasCriadasPorDia(): ContaCriadaDia[] {
-  return readDataset<ContaCriadaDia[]>("msdigital-db", "v1", "contas-criadas-por-dia") ?? [];
-}
-export function getMsdigitalTipoLogin(): TipoLogin[] {
-  return readDataset<TipoLogin[]>("msdigital-db", "v1", "tipo-login") ?? [];
-}
-export function getMsdigitalFaixasDeAcessoPorTipo(): FaixaAcessoPorTipo[] {
-  return readDataset<FaixaAcessoPorTipo[]>("msdigital-db", "v1", "faixas-de-acesso-por-tipo") ?? [];
-}
 
 /** Timestamp ISO da última publicação de um dataset (datasets/catalog.json).
  *  ponytail: catalog.json vive na raiz de datasets/, não em source/version/ */
@@ -421,10 +283,6 @@ export function getDatasetUpdatedAt(source: string, dataset: string): string | n
 // Relação de sites monitorados no Matomo (SitesManager). Estático — a lista
 // muda pouco; sem recorte por período (não é métrica). Alimenta o menu "Sites".
 export type Site = { idsite: number; nome: string; url: string };
-
-export function getMatomoSites(): Site[] {
-  return readDataset<Site[]>("matomo", "v1", "sites") ?? [];
-}
 
 // --- Serviços: inventário de cartas (ADR-005) ---
 // Inventário estático (cadastro). A DEMANDA (visitas) reage ao período e é
@@ -482,19 +340,6 @@ export type CartaRelacao = {
   updatedAt: string | null;
 };
 
-export function getCartasInventarioResumo(): InventarioResumo | null {
-  const rows = readDataset<InventarioResumo[]>("cartas", "v1", "inventario-resumo");
-  return rows?.[0] ?? null;
-}
-export function getCartasInventarioPorOrgao(): InventarioOrgao[] {
-  return readDataset<InventarioOrgao[]>("cartas", "v1", "inventario-por-orgao") ?? [];
-}
-export function getCartasInventarioPorCategoria(): InventarioCategoria[] {
-  return readDataset<InventarioCategoria[]>("cartas", "v1", "inventario-por-categoria") ?? [];
-}
-export function getCartasInventarioRelacao(): CartaRelacao[] {
-  return readDataset<CartaRelacao[]>("cartas", "v1", "inventario-relacao") ?? [];
-}
 
 // Histórico aprovado das cartas ativas (gerenciamento_historicoservico) — só
 // cartas alteradas e cartas revisadas distintas. O volume bruto de alterações
@@ -509,12 +354,6 @@ export type AtualizacaoAno = {
  * r = 1 se houve revisão nesse dia, 0 caso contrário. O front recorta pelo período do filtro.
  * ponytail: ~1 MB para todo o histórico; se passar de 2 MB, agregar por mês. */
 export type AtualizacaoDia = { d: string; s: number; o: string; r: number };
-export function getCartasAtualizacoesPorAno(): AtualizacaoAno[] {
-  return readDataset<AtualizacaoAno[]>("cartas", "v1", "atualizacoes-por-ano") ?? [];
-}
-export function getCartasAtualizacoesDiarias(): AtualizacaoDia[] {
-  return readDataset<AtualizacaoDia[]>("cartas", "v1", "atualizacoes-diarias") ?? [];
-}
 
 // --- Avaliação da Carta: erros e percepção do cidadão (ADR-005) ---
 // Estado/série histórica (não analytics de acesso ao vivo) — mesma exceção de
@@ -556,23 +395,6 @@ export type PercepcaoOrgao = PercepcaoResumo & {
   orgaoSigla: string;
 };
 
-export function getCartasErrosResumo(): ErroResumo | null {
-  const rows = readDataset<ErroResumo[]>("cartas", "v1", "erros-resumo");
-  return rows?.[0] ?? null;
-}
-export function getCartasErrosPorOrgao(): ErroOrgao[] {
-  return readDataset<ErroOrgao[]>("cartas", "v1", "erros-por-orgao") ?? [];
-}
-export function getCartasErrosEvolucaoMensal(): ErroEvolucaoMensal[] {
-  return readDataset<ErroEvolucaoMensal[]>("cartas", "v1", "erros-evolucao-mensal") ?? [];
-}
-export function getCartasPercepcaoResumo(): PercepcaoResumo | null {
-  const rows = readDataset<PercepcaoResumo[]>("cartas", "v1", "percepcao-resumo");
-  return rows?.[0] ?? null;
-}
-export function getCartasPercepcaoPorOrgao(): PercepcaoOrgao[] {
-  return readDataset<PercepcaoOrgao[]>("cartas", "v1", "percepcao-por-orgao") ?? [];
-}
 
 // --- Censo de serviços digitais ---
 // Estático por natureza: é o retrato autodeclarado por cada órgão numa rodada
@@ -622,20 +444,15 @@ export type ErroRelacao = {
   updatedAt: string;
 };
 
-export function getCartasErrosRelacao(): ErroRelacao[] {
-  return readDataset<ErroRelacao[]>("cartas", "v1", "erros-relacao") ?? [];
-}
 
 // --- Projeto X-VIA (backlog do TFS) ---
 // Sem filtro de período, por natureza: o backlog é o estado de hoje (o que
-// está aberto, parado, em produção), não analytics de acesso. Extraído da API
-// do TFS por data-platform/extract/tfs.py (ADR-014); contrato, catálogo de UST
-// e stakeholders são manuais. Tipos e cálculo em lib/tfs.ts.
-export function getTfsItens(): TfsItem[] {
-  return readDataset<TfsItem[]>("tfs", "v1", "itens") ?? [];
-}
-export function getTfsSprints(): TfsSprint[] {
-  return readDataset<TfsSprint[]>("tfs", "v1", "sprints") ?? [];
+// está aberto, parado, em produção), não analytics de acesso. Itens, sprints e
+// painel vêm ao vivo da API do TFS (lib/server/tfs-live.ts); contrato, catálogo
+// de UST e stakeholders são manuais. Tipos e cálculo em lib/tfs.ts.
+/** Catálogos de UST (Governo do Estado primeiro, depois X-VIA), colados à mão do SCP. */
+export function getTfsCatalogosUst(): CatalogoUst[] {
+  return [readDataset<CatalogoUst>("tfs", "v1", "catalogo-ust"), readDataset<CatalogoUst>("tfs", "v1", "catalogo-ust-xvia")].filter((c) => c !== null);
 }
 export function getTfsStakeholders(): TfsStakeholder[] {
   return readDataset<TfsStakeholder[]>("tfs", "v1", "stakeholders") ?? [];
@@ -649,11 +466,6 @@ export function getTfsEtpUst(): EtpUst | null {
 /** OS → medição → NF → pagamento (manual, só X-VIA). Ausente = tudo "Não informado". */
 export function getTfsFinanceiro(): Financeiro | null {
   return readDataset<Financeiro>("tfs", "v1", "financeiro");
-}
-/** Cards e gráficos do dashboard do time no TFS, recalculados pela consulta de
- * cada um. Vazio = ainda não extraído. Leitura em lib/tfs-painel.ts. */
-export function getTfsPainelTime(): WidgetPainel[] {
-  return readDataset<WidgetPainel[]>("tfs", "v1", "painel-time") ?? [];
 }
 
 // --- Plano de Ações IOSPD 2027 (antes no site plano-iospd-2027-ms) ---

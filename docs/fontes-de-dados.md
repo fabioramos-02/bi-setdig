@@ -1,19 +1,17 @@
 # Fontes de dados do BI SETDIG
 
-**Fonte única** para responder "de onde vem esse número?". Cada pasta de `datasets/` tem uma seção aqui: o que é,
+**Fonte única** para responder "de onde vem esse número?". Cada fonte e cada pasta de `datasets/` tem uma seção aqui: o que é,
 de onde sai, quem mantém, como atualiza, que telas usa e o que o dado **não** diz. O `catalog.json` guarda a data
 de cada publicação; este documento guarda o contexto. O teste `src/lib/fontes-de-dados.test.ts` falha se uma fonte
 ou um dataset do `catalog.json`, ou uma pasta de `datasets/`, ficar sem menção aqui.
 
 **Regra (AGENTS.md):** dataset novo, fonte nova ou mudança de origem → atualizar esta página no mesmo commit.
 
-Legenda de atualização:
+Legenda de atualização (ADR-019, desde 12/2026):
 
-- **Automática na rede** — tarefa agendada no PC da SETDIG (`data-platform/refresh_tfs.py`, "BI SETDIG - refresh TFS"),
-  que roda `run.py --domain ...`, commita e a Vercel republica.
-- **Automática no GitHub** — `.github/workflows/refresh-datasets.yml` (`run.py --sem-vpn`), todo dia.
-- **À mão na rede** — só responde na rede do Governo ou VPN (`FONTES_VPN` em `data-platform/run.py`):
-  `python data-platform/run.py --domain <domínio>` e commit dos JSON.
+- **Ao vivo** — o servidor do BI consulta a fonte a cada visita e guarda a resposta 15 minutos só na memória
+  (`src/lib/server/cache.ts`). Nada vai para disco nem para o Git. Fonte fora do ar = a tela avisa e as outras seguem.
+  Matomo, TFS e bancos só respondem na rede do Governo: o BI roda na nuvem do Governo. Variáveis em `.env.example`.
 - **Planilha ou arquivo** — script `data-platform/build_*.py` lê um xlsx mantido por alguém; roda quando a planilha muda.
 - **Editado à mão** — JSON mantido direto no repo.
 
@@ -24,40 +22,38 @@ Telas: caminho da página no BI (ex. `/analytics/portal-ms`).
 ## matomo
 
 - **O que é:** visitas ao portal ms.gov.br e aos sites do Estado (páginas, buscas, serviços, aparelhos, cidades, horário).
-- **Origem:** ferramenta de medição de visitas do Estado (`webanalytics.ms.gov.br`). Extrator `data-platform/extract/matomo.py`.
-- **Quem mantém:** SETDIG (extração). Dono da configuração da medição: não confirmado.
-- **Atualização:** automática na rede, diária (domínios `matomo`, `matomo_perfil`, `matomo_perfil_filtro`,
-  `matomo_eventos_perfil`, `matomo_jornada`, `sites`). Saiu do GitHub em 23/11/2026 (só responde na rede interna).
-- **Datasets:** `visitas-diarias`, `visitas-resumo`, `navegadores`, `dispositivos`, `horarios`, `geografia`,
-  `paginas-mais-acessadas`, `busca`, `busca-total`, `perfil-filtro`, `servicos-mais-acessados`, `demanda-por-orgao`,
-  `acessos-cartas`, `eventos-perfil-navegacao`, `portas-entrada`, `fuga-hub`, `fluxo-navegacao`, `sites`;
-  `acessos-cartas-ate-2026-10-21` (rodado uma vez por `build_acessos_ate_queda.py`).
+- **Origem:** ferramenta de medição de visitas do Estado (`webanalytics.ms.gov.br`). Cliente
+  `src/lib/server/matomo-client.ts`; relatórios em `matomo-live.ts` (`MATOMO_TOKEN`).
+- **Quem mantém:** SETDIG. Dono da configuração da medição: não confirmado.
+- **Atualização:** ao vivo. Sem arquivo em `datasets/`. Os acessos às cartas de 01/01 a 21/10/2026 (antes da falha na
+  contagem, usados no cruzamento com o censo em `/servicos`) também vêm ao vivo, com teto de 5000 páginas
+  (`acessosAteQueda`): o Matomo dá erro com páginas sem limite num intervalo tão longo; perde só cartas quase sem acesso.
 - **Telas:** `/analytics/portal-ms`, `/sites`, `/servicos` (acessos às cartas), `/analytics/ms-digital` (comparação de canais).
 - **Limitações:** desde 22/10/2026 a contagem só funciona dentro da rede do Governo ou VPN, então quase todo acesso do
-  cidadão fica de fora (TFS #1384498; aviso no topo do Portal Único). Breakdowns são do período corrente de quando
-  rodou (ADR-007); outro período é buscado ao vivo (ADR-010).
+  cidadão fica de fora (TFS #1384498; aviso no topo do Portal Único). A primeira visita depois de 15 minutos espera
+  as consultas (alguns segundos).
 
 ## ga4
 
 - **O que é:** uso do app MS Digital (telas, serviços, funil, horário, cidades, frequência).
-- **Origem:** Google Analytics do app. Extrator `data-platform/extract/ga4.py` (OAuth com refresh token).
-- **Quem mantém:** SETDIG (extração). Dono da medição no app: não confirmado.
-- **Atualização:** automática no GitHub, diária (domínios `ga4`, `ga4_perfil`).
-- **Datasets:** `visao-geral`, `plataforma`, `servicos`, `funil`, `horarios`, `geografia`, `frequencia-acesso`.
+- **Origem:** Google Analytics do app. Cliente `src/lib/server/ga4-client.ts` (OAuth com refresh token, `GOOGLE_*`);
+  relatórios em `ga4-live.ts`.
+- **Quem mantém:** SETDIG. Dono da medição no app: não confirmado.
+- **Atualização:** ao vivo. Sem arquivo em `datasets/`.
 - **Telas:** `/analytics/ms-digital`.
 - **Limitações:** a tela do app é classificada em serviço contra o catálogo `app` (`lib/servico-app-classifier.ts`);
-  o que não casa aparece como não identificado.
+  o que não casa aparece como não identificado. O Google limita pedidos simultâneos: no máximo 5 por vez.
 
 ## msdigital-db
 
 - **O que é:** contas do MS Digital (criadas por dia, idade, cidade, tipo de login, frequência de acesso).
-- **Origem:** banco SQL Server do cadastro do MS Digital. Extrator `data-platform/extract/msdigital_db.py`.
-- **Quem mantém:** SETDIG (extração). Dono do banco: não confirmado.
-- **Atualização:** à mão na rede (`--domain msdigital_db`).
-- **Datasets:** `contas-resumo`, `contas-por-ano`, `contas-criadas-por-dia`, `contas-por-faixa-etaria`,
-  `contas-por-cidade`, `faixas-de-acesso`, `faixas-de-acesso-por-tipo`, `tipo-login`, `uso-retencao`.
+- **Origem:** banco SQL Server do cadastro do MS Digital (`MSDIGITAL_*`). Consulta e contas em
+  `src/lib/server/bancos-live.ts` e `bancos-transform.ts`; nomes dos municípios em `data-platform/reference/ibge_ms.json`.
+- **Quem mantém:** SETDIG. Dono do banco: não confirmado.
+- **Atualização:** ao vivo. Sem arquivo em `datasets/`.
 - **Telas:** `/analytics/ms-digital`.
-- **Limitações:** total histórico, não reage ao filtro de período.
+- **Limitações:** total histórico, não reage ao filtro de período. Lê ~380 mil contas por consulta (cerca de 3 s).
+  O CPF não sai do banco.
 
 ## app
 
@@ -74,15 +70,13 @@ Telas: caminho da página no BI (ex. `/analytics/portal-ms`).
 
 - **O que é:** inventário das cartas de serviço do portal (órgão, categoria, digital, link do sistema), histórico de
   revisões e os erros e avaliações que o cidadão registra na carta.
-- **Origem:** banco Postgres do Portal/Admin (`admin_prd`). Extratores `data-platform/extract/cartas.py` (inventário e
-  atualizações) e `extract/qualidade.py` (erros e percepção).
-- **Quem mantém:** órgãos cadastram as cartas; SETDIG extrai.
-- **Atualização:** à mão na rede (`--domain cartas`, `--domain qualidade`).
-- **Datasets:** `inventario-resumo`, `inventario-por-orgao`, `inventario-por-categoria`, `inventario-relacao`,
-  `atualizacoes-por-ano`, `atualizacoes-diarias`, `erros-resumo`, `erros-por-orgao`, `erros-evolucao-mensal`,
-  `erros-relacao`, `percepcao-resumo`, `percepcao-por-orgao`.
+- **Origem:** banco Postgres do Portal/Admin (`admin_prd`, `CARTAS_*`). Consulta e contas em
+  `src/lib/server/bancos-live.ts` e `bancos-transform.ts` (inventário, atualizações, erros e percepção).
+  `data-platform/extract/cartas.py` só lê as etapas para o `build_etapas_n4.py` (censo).
+- **Quem mantém:** órgãos cadastram as cartas; SETDIG lê.
+- **Atualização:** ao vivo. Sem arquivo em `datasets/`.
 - **Telas:** `/servicos`, `/avaliacao-carta`, `/analytics/portal-ms` (nome e órgão das páginas, ADR-012; formulários
-  digitais na aba Ecossistema Digital), página inicial.
+  digitais na aba Ecossistema Digital), menu lateral (órgãos do filtro da avaliação).
 - **Limitações:** texto livre do cidadão é truncado; quem reportou nunca é extraído (dado pessoal).
   Formulários digitais = carta ativa cujo `urlExterno` leva a `ms.gov.br/workspace/formularios/` (`lib/ecossistema.ts`).
 
@@ -90,30 +84,33 @@ Telas: caminho da página no BI (ex. `/analytics/portal-ms`).
 
 - **O que é:** login único do Estado (Gov.BR): cidadãos que já entraram, sistemas que usam o login e sistemas que usam
   a assinatura Gov.BR.
-- **Origem:** banco Postgres `controlador_prd` (autenticação do Portal Único). Extrator
-  `data-platform/extract/portal_unico_db.py`. `aplicacoes-oauth-relacao` é uma lista editada à mão (nome do sistema +
-  ambiente deduzido do nome: HOM/HOMOLOGAÇÃO/PREPRODUCAO → homologação, TESTE → teste, resto → produção).
-- **Quem mantém:** SETDIG (extração e lista nomeada).
-- **Atualização:** à mão na rede (`--domain portal_unico_db`); a lista nomeada, editada à mão.
-- **Datasets:** `cadastros`, `aplicacoes-oauth`, `sistemas-assinador`, `aplicacoes-oauth-relacao`.
+- **Origem:** banco Postgres `controlador_prd` (autenticação do Portal Único, `CONTROLADOR_*`), lido ao vivo em
+  `src/lib/server/bancos-live.ts` (cidadãos que já entraram, total de sistemas, sistemas com assinatura).
+  `aplicacoes-oauth-relacao` é uma lista editada à mão (nome do sistema + ambiente deduzido do nome:
+  HOM/HOMOLOGAÇÃO/PREPRODUCAO → homologação, TESTE → teste, resto → produção). `catalogo-perfis` é editado à mão:
+  perfis (Cidadão, Servidor, Empresa, Gestão Pública) e os serviços de cada um; o número de acessos vem ao vivo.
+- **Quem mantém:** SETDIG (lista nomeada e catálogo de perfis).
+- **Atualização:** ao vivo; a lista nomeada e o catálogo de perfis, editados à mão.
+- **Datasets:** `aplicacoes-oauth-relacao`, `catalogo-perfis` (fora do `catalog.json`).
 - **Telas:** `/analytics/portal-ms` (Visão Geral e Ecossistema Digital), `/analytics/ms-digital`.
 - **Limitações:** "cidadão que usa" = quem fez ao menos um login (ADR-013). Não há campo de órgão no cadastro de sistemas:
   a aba Ecossistema deduz o órgão da sigla no nome do sistema (`orgaoDoNome` em `lib/ecossistema.ts`).
-  A lista nomeada pode ficar atrás do total do banco.
+  A lista nomeada pode ficar atrás do total do banco. A contagem de cidadãos leva cerca de 20 s no banco.
 
 ## tfs
 
 - **O que é:** backlog do projeto X-VIA (itens, sprints, quadro do time) e os números do contrato (UST, financeiro,
   órgãos e pontos focais).
-- **Origem:** TFS on-prem (`tfs.sgi.ms.gov.br`, consultas em `Shared Queries/BI SETDIG`), extrator
-  `data-platform/extract/tfs.py` (ADR-014). Catálogos de UST, contrato, financeiro e ETP: JSON editados à mão a partir do
-  contrato, do TR e do ETP; `stakeholders` gerado do vault por `scripts/stakeholders_do_vault.py`.
+- **Origem:** TFS on-prem (`tfs.sgi.ms.gov.br`, consultas em `Shared Queries/BI SETDIG`), lido ao vivo em
+  `src/lib/server/tfs-live.ts` com `TFS_PAT` (regras em `tfs-transform.ts`, ADR-014). As consultas salvas são criadas
+  por `data-platform/scripts/criar_queries_tfs.py`. Catálogos de UST, contrato, financeiro e ETP: JSON editados à mão
+  a partir do contrato, do TR e do ETP; `stakeholders` gerado do vault por `scripts/stakeholders_do_vault.py`.
 - **Quem mantém:** SGD/SETDIG (backlog e contrato).
-- **Atualização:** automática na rede, diária (`itens`, `sprints`, `painel-time`); os demais, editados à mão.
-- **Datasets:** `itens`, `sprints`, `painel-time`, `catalogo-ust`, `catalogo-ust-xvia`, `contrato`, `financeiro`,
-  `etp-ust`, `stakeholders`.
+- **Atualização:** backlog, sprints e quadro do time ao vivo; os demais, editados à mão.
+- **Datasets:** `catalogo-ust`, `catalogo-ust-xvia`, `contrato`, `financeiro`, `etp-ust`, `stakeholders`.
 - **Telas:** `/projeto-xvia`.
-- **Limitações:** o TFS só responde na rede do Governo (no GitHub devolve tela de login).
+- **Limitações:** o TFS só responde na rede do Governo (de fora devolve tela de login). A tela `projeto-xvia/secretario.json`,
+  lida pelo `painel.py` do repo `lancar-demandas-xvia`, também é calculada ao vivo.
 
 ## censo
 

@@ -39,7 +39,3 @@ __pycache__/
 data-platform/outputs/
 
 .vercel
-data-platform/logs-refresh-tfs.txt
-
-# log por execução do pipeline (publish/writer.py) — ruído, fica só local
-datasets/logs/

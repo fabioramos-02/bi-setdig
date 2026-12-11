@@ -50,7 +50,11 @@ export function OrgaosSetoresTab({
     <div className="flex flex-col gap-6">
       <AvisoSnapshotAproximado
         status={status}
-        mensagemFallback="Não foi possível buscar os acessos do período escolhido agora. Mostrando os acessos do período atual, da última atualização diária."
+        mensagemFallback={
+          live
+            ? "Não foi possível buscar os acessos do período escolhido agora. Mostrando os acessos do período atual."
+            : "Não foi possível buscar os acessos agora. Tente de novo em alguns minutos."
+        }
       />
 
       <AcessosCensoSecao linhas={acessosCenso.linhas} porCarta={acessosCenso.porCarta} />

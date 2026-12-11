@@ -3,22 +3,19 @@
  * exato (ADR-010), server-only — usado só pelo Route Handler de portal-ms.
  *
  * Diferente de matomo-transform.ts (que porta as regras de agregação), aqui NÃO
- * reduplicamos o catálogo de serviços do portal (HIGHLIGHTED_SERVICES /
- * _SERVICE_META / labels — ~90 linhas de dados mantidos à mão em
- * transform/perfil.py). O catálogo é ESTÁVEL (não varia por período): só as
- * visitas mudam. Então recebemos o snapshot estático (perfil-filtro.mes) como
- * TEMPLATE de estrutura e só reescrevemos os números de visita a partir do
- * índice ao vivo de Actions.getPageUrls. Fonte de verdade do catálogo continua
- * única (o pipeline Python); aqui só re-pontuamos.
+ * reduplicamos o catálogo de serviços do portal: ele é ESTÁVEL (não varia por
+ * período) e mora em datasets/portal-unico/v1/catalogo-perfis.json, mantido à
+ * mão. Aqui só pontuamos as visitas a partir do índice ao vivo de
+ * Actions.getPageUrls.
  */
-import type { CartaRelacao, PerfilFiltroPeriodo, PerfilServico, ServicoAcessado } from "../data.ts";
+import type { CartaRelacao, CatalogoPerfis, PerfilFiltroPeriodo, PerfilServico, ServicoAcessado } from "../data.ts";
 import { construirContexto, classificarPagina } from "../pagina-tipo.ts";
 
 type MatomoRow = { label?: string; url?: string; nb_visits?: number; nb_hits?: number };
 
 // Fração estimada das visitas a serviços que vêm da home — porta de
 // transform/perfil.py::HOME_REFERRAL_FRACTION (amostra pequena de 2025). É a
-// única constante duplicada; ADOPTION_THRESHOLD/limiarPct vem do template.
+// única constante duplicada; ADOPTION_THRESHOLD/limiarPct vem do catálogo.
 const HOME_REFERRAL_FRACTION = 0.015;
 
 /** Caminho limpo e comparável — porta de perfil.py::_normalize. */
@@ -45,21 +42,18 @@ const round4 = (x: number) => Math.round(x * 10000) / 10000;
 const pct = (parte: number, total: number) => (total > 0 ? round4((parte / total) * 100) : 0);
 
 /**
- * Reescreve as visitas do template (snapshot mês) com o índice do intervalo e
- * recalcula resumo/distribuição/topServicos — porta de perfil.py::build_periodo,
- * mas iterando o catálogo já materializado no template em vez das dicts.
+ * Pontua o catálogo de perfis com o índice do período e calcula
+ * resumo/distribuição/topServicos — porta de perfil.py::build_periodo.
  */
-export function perfilFiltroLive(rows: MatomoRow[], template: PerfilFiltroPeriodo): PerfilFiltroPeriodo {
+export function perfilFiltroLive(rows: MatomoRow[], catalogo: CatalogoPerfis): PerfilFiltroPeriodo {
   const index = buildIndex(rows);
   const visitasDe = (path: string) => index.get(normalizePath(path)) ?? 0;
   const home = index.get("/") ?? 0;
 
-  // perfil -> rótulo (derivado do template, sem duplicar PROFILE_LABEL).
-  const perfilLabel = new Map<string, string>();
-  for (const s of template.topServicos) perfilLabel.set(s.perfil, s.perfilLabel);
+  const perfilLabel = new Map(Object.entries(catalogo.perfis));
 
-  const servicosPorPerfil: Record<string, typeof template.servicosPorPerfil[string]> = {};
-  for (const [perfil, cards] of Object.entries(template.servicosPorPerfil)) {
+  const servicosPorPerfil: PerfilFiltroPeriodo["servicosPorPerfil"] = {};
+  for (const [perfil, cards] of Object.entries(catalogo.servicosPorPerfil)) {
     servicosPorPerfil[perfil] = cards.map((c) => ({ ...c, visitas: visitasDe(c.path) }));
   }
 
@@ -87,7 +81,7 @@ export function perfilFiltroLive(rows: MatomoRow[], template: PerfilFiltroPeriod
     proxyRatePct: round4(proxy * 100),
     usoRealPct: round4(usoReal * 100),
     umACada: usoReal > 0 ? Math.round(1 / usoReal) : 0,
-    limiarPct: template.resumo.limiarPct, // reusa ADOPTION_THRESHOLD do template
+    limiarPct: catalogo.limiarPct,
   };
 
   const distribuicao = [...totaisPorPerfil.entries()]

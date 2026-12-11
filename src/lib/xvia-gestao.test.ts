@@ -1,13 +1,15 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
+import { amostraTfs, HOJE_AMOSTRA } from "./tfs-amostra.ts";
 import { prepararGestao, prepararOrgaoGestao, type EntradaGestao } from "./xvia-gestao.ts";
 import { configurarFilaInicial, consultarEntregas, selecionarProblemas } from "./xvia-gestao-acoes.ts";
 import { montarPorFeature, pbisDoEpico, arestas, situacoes } from "./cronograma.ts";
 import { consumoPorOrgao, entregasDaSprint, execucaoXvia, filtrarItens, porModulo, sprintAtual, type Filtros } from "./tfs.ts";
 import { linhasPrioridades } from "./xvia-prioridades.ts";
 const ler = (n: string) => JSON.parse(fs.readFileSync(`datasets/tfs/v1/${n}.json`, "utf8"));
-const base: EntradaGestao = { itens: ler("itens"), sprints: ler("sprints"), etp: ler("etp-ust"), contrato: ler("contrato"), financeiro: ler("financeiro"), hoje: "2026-11-11" };
+const amostra = amostraTfs();
+const base: EntradaGestao = { itens: amostra.itens, sprints: amostra.sprints, etp: ler("etp-ust"), contrato: ler("contrato"), financeiro: ler("financeiro"), hoje: HOJE_AMOSTRA };
 
 test("gestão preserva execução, fila anterior, módulos e sprint em filtros individuais e combinados", () => {
   for (const p of [{}, { modulo: "CMS" }, { frente: "SGD" }, { frente: "Não identificado" }, { orgao: "SES" }, { sprint: "XVIA\\Sprint 6" }, { modulo: "CMS", frente: "X-VIA", orgao: "SES", sprint: "XVIA\\Sprint 6" }, { modulo: "VAZIO" }]) {

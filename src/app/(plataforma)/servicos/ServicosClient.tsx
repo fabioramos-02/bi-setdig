@@ -23,8 +23,7 @@ const ROTULO_PERIODO = { dia: "no dia", semana: "na semana", mes: "no mês", ano
 
 export type { CartaVisita, RankVisita };
 // Shape devolvido por /api/analytics/servicos (período passado ou intervalo) e
-// montado da base gravada pela tarefa diária (período corrente, ou quando a
-// busca ao vivo falha — o site publicado não alcança o servidor de estatísticas).
+// montado dos acessos que o servidor buscou para o período corrente.
 export type LiveServicos = {
   porCarta: CartaVisita[];
   porOrgao: RankVisita[];
@@ -45,7 +44,8 @@ export function ServicosClient({
   resumo: InventarioResumo;
   orgaos: InventarioOrgao[];
   relacao: CartaRelacao[];
-  acessosGravados: Record<PeriodoFixo, AcessoSlug[]>;
+  /** Acessos do período corrente, buscados pelo servidor; null se o Matomo não respondeu. */
+  acessosGravados: Record<PeriodoFixo, AcessoSlug[]> | null;
   acessosCenso: { linhas: LinhaAcessosCenso[]; porCarta: CartaVisita[] };
   atualizacoes: DadosAtualizacoes;
 }) {
@@ -66,14 +66,16 @@ export function ServicosClient({
   // do Portal, então não busca (evita chamada lenta e os erros do servidor de
   // estatísticas no log).
   const precisaVisitas = abaAtiva !== "atualizacoes";
-  // Período corrente (dia/semana/mês/ano de hoje) já vem da base gravada; só
-  // período passado ou intervalo busca ao vivo (mesmo critério do Portal MS).
+  // Período corrente (dia/semana/mês/ano de hoje) já vem pronto do servidor; só
+  // período passado, intervalo ou falha no servidor busca pela rota (mesmo critério do Portal MS).
   const periodoAtual = chavePeriodoFixo(estado);
   const precisaLive =
-    estado.tipo === "intervalo" ? Boolean(estado.inicio && estado.fim) : !ehPeriodoCorrente(estado, min, max);
+    estado.tipo === "intervalo"
+      ? Boolean(estado.inicio && estado.fim)
+      : acessosGravados === null || !ehPeriodoCorrente(estado, min, max);
 
   const gravado = useMemo<LiveServicos>(() => {
-    const porCarta = cartasDosAcessos(acessosGravados[periodoAtual] ?? [], relacao);
+    const porCarta = cartasDosAcessos(acessosGravados?.[periodoAtual] ?? [], relacao);
     return { porCarta, ...agregarPorCarta(porCarta), top5: porCarta.slice(0, 5).map((c) => c.titulo), evolucao: [] };
   }, [acessosGravados, periodoAtual, relacao]);
 
@@ -102,8 +104,15 @@ export function ServicosClient({
 
   const valido = live !== null && liveRange?.inicio === range.inicio && liveRange?.fim === range.fim;
   const status: StatusIntervalo = !precisaLive || valido ? "ok" : liveStatus === "erro" ? "fallback" : "carregando";
-  // Falhou a busca ao vivo: mostra a base gravada do período atual, com aviso.
-  const dados: LiveServicos | null = !precisaLive ? gravado : valido ? live : liveStatus === "erro" ? gravado : null;
+  // Falhou a busca ao vivo: mostra o que o servidor trouxe do período atual, com aviso.
+  // Se o servidor também não trouxe nada (acessosGravados null), não mostra ranking zerado.
+  const dados: LiveServicos | null = !precisaLive
+    ? gravado
+    : valido
+      ? live
+      : liveStatus === "erro" && acessosGravados !== null
+        ? gravado
+        : null;
   const rotuloPeriodo = ROTULO_PERIODO[estado.tipo];
 
   const visitasPorSlug = useMemo(() => {

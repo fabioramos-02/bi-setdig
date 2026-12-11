@@ -1,19 +1,20 @@
 import { Sidebar } from "@/components/ds/Sidebar";
 import { PeriodoProvider } from "@/lib/periodo-context";
-import { getMatomoVisitasDiarias, getMatomoSites, getCartasErrosPorOrgao } from "@/lib/data";
+import { orgaosComErroOuVazio } from "@/lib/server/bancos-live";
+import { limitesPeriodo, sitesOuVazio } from "@/lib/server/matomo-live";
 
-export default function PlataformaLayout({ children }: { children: React.ReactNode }) {
-  // min/max da série diária alimentam o filtro de período que vive na Sidebar
-  // (compartilhado com o conteúdo via PeriodoProvider). Leitura build-time
-  // (SSG), barata — só as bordas da série (desde 01/01/2024).
-  const diarias = getMatomoVisitasDiarias();
-  const min = diarias[0]?.data ?? "";
-  const max = diarias[diarias.length - 1]?.data ?? "";
-  // Catálogo de sites alimenta o select da Sidebar (/sites/[idsite]) — leitura
-  // build-time igual acima, Sidebar é Client e não pode ler o dataset (fs).
-  const sites = getMatomoSites();
+// Dados buscados ao vivo a cada visita (sites do menu, período até hoje).
+export const dynamic = "force-dynamic";
+
+export default async function PlataformaLayout({ children }: { children: React.ReactNode }) {
+  // min/max do filtro de período (Sidebar + conteúdo via PeriodoProvider):
+  // de 01/01/2024 até hoje.
+  const { min, max } = limitesPeriodo();
+  // Sites do Matomo alimentam o select da Sidebar (/sites/[idsite]) — Sidebar
+  // é Client e não pode chamar o Matomo.
+  const [sites, orgaosComErro] = await Promise.all([sitesOuVazio(), orgaosComErroOuVazio()]);
   // Lista de órgãos pro filtro de /avaliacao-carta — mesmo motivo: Sidebar é Client.
-  const orgaosQualidade = getCartasErrosPorOrgao()
+  const orgaosQualidade = orgaosComErro
     .slice()
     .sort((a, b) => a.orgaoSigla.localeCompare(b.orgaoSigla));
 
