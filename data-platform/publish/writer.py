@@ -1,4 +1,4 @@
-"""Publica dataset validado em datasets/, atualiza catalog.json e grava log.
+"""Publica dataset validado em datasets/ e atualiza catalog.json.
 
 Ver docs/architecture/ADR-004-json-datasets.md — contrato do catalog.json.
 """
@@ -11,7 +11,6 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[2]
 DATASETS_DIR = REPO_ROOT / "datasets"
 CATALOG_PATH = DATASETS_DIR / "catalog.json"
-LOGS_DIR = DATASETS_DIR / "logs"
 
 MAX_DATASET_BYTES = 2 * 1024 * 1024  # meta de convencoes.md: <2MB por dataset
 
@@ -81,11 +80,4 @@ def publish(
         }
     )
     _save_catalog(entries)
-
-    LOGS_DIR.mkdir(parents=True, exist_ok=True)
-    log_path = LOGS_DIR / f"{now.replace(':', '-')}_{source}-{dataset}.json"
-    log_path.write_text(
-        json.dumps({"startedAt": now, "source": source, "dataset": dataset, "rows": len(rows), "bytes": size, "ok": True}, indent=2),
-        encoding="utf-8",
-    )
     return out_path

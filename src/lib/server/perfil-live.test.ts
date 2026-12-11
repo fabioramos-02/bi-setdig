@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { topServicosLive } from "./perfil-live.ts";
+import { perfilFiltroLive, topServicosLive } from "./perfil-live.ts";
 import type { CartaRelacao } from "../data.ts";
 
 function carta(over: Partial<CartaRelacao>): CartaRelacao {
@@ -39,4 +39,20 @@ test("topServicosLive: 2 URLs cruas da mesma carta (categorias diferentes) viram
   assert.equal(linhas.length, 1);
   assert.equal(linhas[0].servico, "Emitir CRLV");
   assert.equal(linhas[0].visitas, 130);
+});
+
+test("perfilFiltroLive: pontua o catálogo e calcula a distribuição por perfil", () => {
+  const catalogo = {
+    limiarPct: 2,
+    perfis: { CIDADAO: "Cidadão", EMPRESA: "Empresa" },
+    servicosPorPerfil: {
+      CIDADAO: [{ servico: "A", orgao: "O", icone: "x", path: "/cat/a1", exclusivo: true }],
+      EMPRESA: [{ servico: "B", orgao: "O", icone: "x", path: "/cat/b2", exclusivo: true }],
+    },
+  };
+  const r = perfilFiltroLive([{ label: "/", nb_visits: 1000 }, { label: "/cat/a1", nb_visits: 30 }, { label: "/cat/b2", nb_visits: 10 }], catalogo);
+  assert.equal(r.resumo.atribuiveis, 40);
+  assert.equal(r.resumo.limiarPct, 2);
+  assert.deepEqual(r.distribuicao.map((d) => [d.perfilLabel, d.visitas]), [["Cidadão", 30], ["Empresa", 10]]);
+  assert.equal(r.servicosPorPerfil.CIDADAO[0].visitas, 30);
 });

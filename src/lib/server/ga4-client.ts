@@ -6,6 +6,8 @@
  *
  * NUNCA importar este arquivo de um Client Component — lê GOOGLE_CLIENT_SECRET.
  */
+import { emCache } from "./cache.ts";
+import type { Cidade, FrequenciaAcesso } from "../data.ts";
 
 const GOOGLE_CLIENT_ID = process.env.GOOGLE_CLIENT_ID ?? "";
 const GOOGLE_CLIENT_SECRET = process.env.GOOGLE_CLIENT_SECRET ?? "";
@@ -31,29 +33,55 @@ async function accessToken(): Promise<string> {
 type Ga4Row = { dimensionValues?: { value: string }[]; metricValues?: { value: string }[] };
 type Ga4Response = { rows?: Ga4Row[] };
 
-async function runReport(
-  dimension: string,
-  metrics: string[],
-  startDate: string,
-  endDate: string,
-  limit?: number,
-): Promise<Ga4Row[]> {
-  const token = await accessToken();
-  const res = await fetch(`https://analyticsdata.googleapis.com/v1beta/properties/${GOOGLE_PROPERTY_ID}:runReport`, {
-    method: "POST",
-    headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
-    body: JSON.stringify({
-      dimensions: [{ name: dimension }],
-      metrics: metrics.map((name) => ({ name })),
-      dateRanges: [{ startDate, endDate }],
-      ...(limit ? { limit } : {}),
-    }),
-    signal: AbortSignal.timeout(30_000),
-  });
-  if (!res.ok) throw new Error(`GA4 runReport(${dimension}) -> HTTP ${res.status}`);
-  const data = (await res.json()) as Ga4Response;
-  return data.rows ?? [];
+// O GA4 recusa (HTTP 429) mais de ~10 consultas simultâneas por propriedade:
+// no máximo 5 por vez, e nova tentativa se ainda assim vier 429.
+const MAX_SIMULTANEAS = 5;
+let emAndamento = 0;
+const fila: (() => void)[] = [];
+
+async function vez<T>(f: () => Promise<T>): Promise<T> {
+  if (emAndamento >= MAX_SIMULTANEAS) await new Promise<void>((r) => fila.push(r));
+  emAndamento++;
+  try {
+    return await f();
+  } finally {
+    emAndamento--;
+    fila.shift()?.();
+  }
 }
+
+/** Chamada crua ao runReport. O token vale 1 h; fica 50 min no cache em memória. */
+async function runReportBody(nome: string, body: object): Promise<Ga4Row[]> {
+  const token = await emCache("ga4-token", accessToken, 50 * 60 * 1000);
+  for (let tentativa = 1; ; tentativa++) {
+    const res = await vez(() =>
+      fetch(`https://analyticsdata.googleapis.com/v1beta/properties/${GOOGLE_PROPERTY_ID}:runReport`, {
+        method: "POST",
+        headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
+        body: JSON.stringify(body),
+        signal: AbortSignal.timeout(30_000),
+      }),
+    );
+    if (res.status === 429 && tentativa < 3) {
+      await new Promise((r) => setTimeout(r, 2_000 * tentativa));
+      continue;
+    }
+    if (!res.ok) throw new Error(`GA4 runReport(${nome}) -> HTTP ${res.status}`);
+    const data = (await res.json()) as Ga4Response;
+    return data.rows ?? [];
+  }
+}
+
+function runReport(dimension: string, metrics: string[], startDate: string, endDate: string, limit?: number): Promise<Ga4Row[]> {
+  return runReportBody(dimension, {
+    dimensions: [{ name: dimension }],
+    metrics: metrics.map((name) => ({ name })),
+    dateRanges: [{ startDate, endDate }],
+    ...(limit ? { limit } : {}),
+  });
+}
+
+const num = (r: Ga4Row, i: number) => Number(r.metricValues?.[i]?.value ?? 0);
 
 export type GA4Overview = { newVsReturning: string; activeUsers: number; sessions: number; screenPageViews: number };
 
@@ -120,4 +148,71 @@ export async function getVisitTime(inicio: string, fim: string): Promise<Horario
     .map((r) => ({ hora: r.dimensionValues?.[0]?.value ?? "", sessoes: Number(r.metricValues?.[0]?.value ?? 0) }))
     .filter((r) => /^\d+$/.test(r.hora))
     .sort((a, b) => Number(a.hora) - Number(b.hora));
+}
+
+/** De onde o app foi aberto (cidade do acesso no período, não o endereço do cadastro).
+ * "visitas" aqui é usuários ativos — reusa o formato do mapa. */
+export async function getCity(inicio: string, fim: string, limit = 200): Promise<Cidade[]> {
+  const rows = await runReport("city", ["activeUsers"], inicio, fim, limit);
+  return rows
+    .map((r) => ({ cidade: (r.dimensionValues?.[0]?.value ?? "").trim(), visitas: num(r, 0) }))
+    .filter((r) => r.cidade && r.cidade !== "(not set)" && r.cidade !== "(other)" && r.visitas > 0);
+}
+
+const isoDia = (d: Date) => d.toISOString().slice(0, 10);
+
+/** Cadência de retorno ao app: ativos em 1/7/28 dias + retenção D1/D7/D30 dos novos
+ * usuários da semana passada — porta de extract/ga4.py e transform/frequencia.py. */
+export async function getFrequenciaAcesso(hoje: Date = new Date()): Promise<FrequenciaAcesso> {
+  const fimCohort = new Date(hoje);
+  fimCohort.setUTCDate(fimCohort.getUTCDate() - 1);
+  const inicioCohort = new Date(fimCohort);
+  inicioCohort.setUTCDate(inicioCohort.getUTCDate() - 6);
+
+  const [sticky, cohort] = await Promise.all([
+    runReportBody("ativos", {
+      metrics: ["active1DayUsers", "active7DayUsers", "active28DayUsers", "sessions", "totalUsers"].map((name) => ({ name })),
+      dateRanges: [{ startDate: "28daysAgo", endDate: "today" }],
+    }),
+    runReportBody("cohort", {
+      dimensions: [{ name: "cohort" }, { name: "cohortNthDay" }],
+      metrics: [{ name: "cohortActiveUsers" }],
+      cohortSpec: {
+        cohorts: [{ name: "semana_passada", dimension: "firstSessionDate", dateRange: { startDate: isoDia(inicioCohort), endDate: isoDia(fimCohort) } }],
+        cohortsRange: { granularity: "DAILY", startOffset: 0, endOffset: 30 },
+      },
+    }),
+  ]);
+  return calcularCadencia(sticky[0], cohort, `${isoDia(inicioCohort)} a ${isoDia(fimCohort)}`);
+}
+
+export function calcularCadencia(sticky: Ga4Row | undefined, cohort: Ga4Row[], semana: string): FrequenciaAcesso {
+  const [dau, wau, mau, sessoes, totalUsers] = sticky ? [0, 1, 2, 3, 4].map((i) => num(sticky, i)) : [0, 0, 0, 0, 0];
+  const porDia = new Map<number, number>();
+  for (const r of cohort) {
+    const nth = Number(r.dimensionValues?.[1]?.value);
+    if (Number.isInteger(nth)) porDia.set(nth, num(r, 0));
+  }
+  const tamanho = porDia.get(0) ?? 0;
+  const um = (x: number) => Math.round(x * 10) / 10;
+  const retencao = (dia: number) => (tamanho ? um((100 * (porDia.get(dia) ?? 0)) / tamanho) : 0);
+  // Denominador de sessões/usuário é totalUsers, não o MAU: o MAU inclui quem só
+  // disparou evento leve e deixava "intervalo médio > 28 dias" (impossível).
+  const sessoesPorUsuario = totalUsers ? Math.round((sessoes / totalUsers) * 100) / 100 : 0;
+  return {
+    ativosHoje: dau,
+    ativosSemana: wau,
+    ativosMes: mau,
+    totalUsuariosMes: totalUsers,
+    sessoesMes: sessoes,
+    stickinessPct: mau ? um((100 * dau) / mau) : 0,
+    fidelidadeSemanaPct: mau ? um((100 * wau) / mau) : 0,
+    sessoesPorUsuario,
+    diasEntreAcessos: sessoesPorUsuario > 0 ? um(28 / sessoesPorUsuario) : null,
+    cohortSemana: semana,
+    cohortTamanho: tamanho,
+    retencaoD1Pct: retencao(1),
+    retencaoD7Pct: retencao(7),
+    retencaoD30Pct: retencao(30),
+  };
 }

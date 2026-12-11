@@ -1,5 +1,7 @@
 # ADR-001 — ETL agendado → datasets estáticos, não API ao vivo
 
+> **Substituído pelo [ADR-019](ADR-019-dados-ao-vivo.md) em 11/12/2026:** as fontes passaram a ser consultadas ao vivo.
+
 ## Contexto
 O portal precisa de dados de 3 fontes: Matomo (API HTTP), GA4 (OAuth2) e Postgres
 de cartas de serviço (acessível só via VPN). O portal roda na Vercel.

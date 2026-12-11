@@ -29,30 +29,23 @@ npm run lint        # eslint
 npm test            # node --test nativo (src/**/*.test.ts)
 ```
 
-Os dashboards leem JSONs estáticos de [`datasets/`](datasets/) em build-time — **não há chamada de API em runtime**, salvo a exceção pontual do filtro "Intervalo de datas" e datas de referência passadas, que buscam ao vivo (ADR-001, ADR-010). Os datasets são atualizados automaticamente todo dia por [`.github/workflows/refresh-datasets.yml`](.github/workflows/refresh-datasets.yml) (cron); pra rodar manualmente, use o pipeline em [`data-platform/`](data-platform/).
+O servidor do BI consulta Matomo, GA4, TFS e os bancos **ao vivo**, a cada visita, com 15 minutos de cache só em memória (ADR-019). Nada é gravado em disco nem commitado automaticamente. Essas fontes só respondem na rede do Governo: copie `.env.example` para `.env` e rode na rede da SETDIG. Planilhas e listas mantidas à mão ficam em [`datasets/`](datasets/). De onde vem cada número: [`docs/fontes-de-dados.md`](docs/fontes-de-dados.md).
 
 ## Arquitetura
 
 ```
-fontes (Matomo/GA4/Postgres)
-   └─ data-platform/   ETL: extract → transform → validate → publish
-        └─ datasets/   JSONs versionados (fonte da verdade dos dados)
-             └─ src/   Next.js: lê datasets, calcula insights em lib/, renderiza
+Matomo / GA4 / TFS / bancos ── src/lib/server/*-live.ts (ao vivo, cache 15 min em memória) ─┐
+planilhas ── data-platform/build_*.py ── datasets/ (JSON) ── src/lib/data.ts ─────────────────┴─ páginas
 ```
 
-- **`data-platform/`** — pipeline Python. Ver [data-platform/README.md](data-platform/README.md).
-- **`datasets/`** — dados publicados + `catalog.json`. Ver [datasets/README.md](datasets/README.md).
+- **`src/lib/server/`** — consultas ao vivo e as regras de cada fonte.
+- **`data-platform/`** — scripts que transformam planilhas em JSON. Ver [data-platform/README.md](data-platform/README.md).
+- **`datasets/`** — JSON de planilhas e listas mantidas à mão + `catalog.json`. Ver [datasets/README.md](datasets/README.md).
 - **`src/lib/`** — leitura de datasets, tipos, cálculo de insights (sem cálculo em componente).
 - **`src/components/`** — DS (`ds/`), dashboard (`dashboard/`), gráficos (`charts/`).
 - **`src/styles/ds-sis/`** — Design System MS vendorizado (ADR-006).
 
 Decisões de projeto em `docs/architecture/` (ADRs) e convenções em [AGENTS.md](AGENTS.md).
-
-## Comando extração
-
-```bash
-python data-platform/run.py
-```
 
 
 ## Padrões

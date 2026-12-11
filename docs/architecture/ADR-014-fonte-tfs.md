@@ -106,3 +106,7 @@ As tarefas da X-VIA (área `XVIA\Customização UST`, 617 em 26/10) **não** tê
 Frente X-VIA × SGD pelo contrato (ADR-017), cadeia financeira manual (`financeiro.json`), mês civil do
 contrato e cronograma de dependências. Documentação completa em [docs/projeto-xvia/](../projeto-xvia/):
 01 diagnóstico, 02 arquitetura da informação, 03 dicionário, 04 regras, 05 fontes, 06 histórico, 07 pendências.
+
+## Adendo (2026-12-11) — TFS ao vivo
+
+O extrator e o refresh saíram ([ADR-019](ADR-019-dados-ao-vivo.md)). O BI lê itens, sprints e o quadro do time direto do TFS a cada visita (`src/lib/server/tfs-live.ts`, regras em `tfs-transform.ts`), com `TFS_PAT` no servidor. As consultas salvas em `Shared Queries/BI SETDIG` continuam sendo a fonte do recorte.

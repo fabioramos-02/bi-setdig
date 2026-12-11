@@ -1,12 +1,14 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
+import { amostraTfs, HOJE_AMOSTRA } from "./tfs-amostra.ts";
 import { prepararResumoXvia, type EntradaResumoXvia } from "./xvia-resumo.ts";
 import { respostasSecretario } from "./xvia-secretario.ts";
 import { fmtNum } from "./tfs.ts";
 
 const ler = (nome: string) => JSON.parse(fs.readFileSync(`datasets/tfs/v1/${nome}.json`, "utf8"));
-const base: EntradaResumoXvia = { itens: ler("itens"), sprints: ler("sprints"), contrato: ler("contrato"), etp: ler("etp-ust"), financeiro: ler("financeiro"), hoje: "2026-11-11", recorte: false };
+const amostra = amostraTfs();
+const base: EntradaResumoXvia = { itens: amostra.itens, sprints: amostra.sprints, contrato: ler("contrato"), etp: ler("etp-ust"), financeiro: ler("financeiro"), hoje: HOJE_AMOSTRA, recorte: false };
 
 test("as 5 perguntas do Secretário saem em ordem, com os números do resumo", () => {
   const r = prepararResumoXvia(base);

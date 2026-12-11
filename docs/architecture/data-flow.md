@@ -1,5 +1,7 @@
 # Fluxo de dados
 
+> **Desde 11/12/2026 ([ADR-019](ADR-019-dados-ao-vivo.md)):** Matomo, GA4, TFS e bancos são consultados ao vivo pelo servidor. O fluxo abaixo vale só para as planilhas (`build_*.py` → `datasets/`).
+
 ```
 Matomo API ──┐
 GA4 API ─────┼─→ data-platform/extract → transform → validate → publish ─┐
@@ -7,7 +9,6 @@ Postgres ────┘        (Python, projeto independente)                  
   (via VPN,                                                              ▼
    manual/semanal)                                          datasets/<fonte>/v1/*.json
                                                               datasets/catalog.json
-                                                              datasets/logs/<execução>.json
                                                                           │
                                                               commit + push (GitHub Actions,
                                                               cron 06:00 UTC p/ matomo+ga4)

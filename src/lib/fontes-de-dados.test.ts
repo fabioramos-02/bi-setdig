@@ -13,8 +13,6 @@ const catalogo = JSON.parse(fs.readFileSync(path.join(raiz, "datasets", "catalog
   dataset: string;
 }[];
 const secoes = new Set([...doc.matchAll(/^## (\S+)\s*$/gm)].map((m) => m[1]));
-/** Pastas de apoio que não são fonte de dado. */
-const NAO_FONTE = new Set(["logs", "_logs"]);
 
 test("toda fonte do catalog.json tem seção no mapa de fontes", () => {
   const faltando = [...new Set(catalogo.map((c) => c.source))].filter((s) => !secoes.has(s));
@@ -24,7 +22,7 @@ test("toda fonte do catalog.json tem seção no mapa de fontes", () => {
 test("toda pasta de datasets/ tem seção no mapa de fontes", () => {
   const pastas = fs
     .readdirSync(path.join(raiz, "datasets"), { withFileTypes: true })
-    .filter((d) => d.isDirectory() && !NAO_FONTE.has(d.name))
+    .filter((d) => d.isDirectory())
     .map((d) => d.name);
   const faltando = pastas.filter((p) => !secoes.has(p));
   assert.deepEqual(faltando, [], `Sem seção "## <pasta>" em docs/fontes-de-dados.md: ${faltando.join(", ")}`);

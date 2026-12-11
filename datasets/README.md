@@ -1,16 +1,17 @@
 # datasets/
 
-Dados **publicados** que o portal lê em build-time. Nenhuma chamada de API em runtime (ADR-001) — o portal só lê estes JSONs.
+Planilhas e listas mantidas à mão, em JSON, que o BI lê junto com as consultas ao vivo (ADR-019). Matomo, GA4, TFS
+e os bancos **não** ficam aqui: o servidor consulta essas fontes a cada visita.
 
-Gerados pelo pipeline em [`../data-platform/`](../data-platform/). **Não edite à mão.**
+Gerados pelos scripts `build_*.py` de [`../data-platform/`](../data-platform/), ou editados à mão quando o documento
+de fontes diz isso.
 
 ## Estrutura
 
 ```
 datasets/
 ├── catalog.json          # índice de todos os datasets (fonte, versão, linhas, bytes, updatedAt)
-├── <fonte>/<versão>/<dataset>.json
-└── logs/                 # 1 registro por execução do pipeline (ok/rows/bytes)
+└── <fonte>/<versão>/<dataset>.json
 ```
 
 - **fonte**: uma pasta por origem do dado; lista e contexto em [`../docs/fontes-de-dados.md`](../docs/fontes-de-dados.md).
@@ -20,12 +21,8 @@ datasets/
 ## Datasets
 
 De onde vem cada fonte, quem mantém, como atualiza, que telas usam e as limitações: [`../docs/fontes-de-dados.md`](../docs/fontes-de-dados.md).
-Dados por período (`{ dia, semana, mes, ano }`) seguem o ADR-007.
+Nenhum arquivo daqui vem de Matomo, GA4, TFS ou bancos.
 
 ## Atualização
 
-Atualizados **automaticamente** todo dia pelo cron [`.github/workflows/refresh-datasets.yml`](../.github/workflows/refresh-datasets.yml) (roda o pipeline + commita) — antes disso os JSONs ficavam presos no último `python run.py` manual. Pra rodar sob demanda: aba Actions → "Refresh datasets" → Run workflow, ou local:
-
-```bash
-python data-platform/run.py
-```
+Quem muda a planilha ou a lista roda o script correspondente e commita o JSON. Nada é atualizado nem commitado sozinho.

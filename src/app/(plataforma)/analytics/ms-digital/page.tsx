@@ -3,98 +3,105 @@ import { ContentTopBar } from "@/components/ds/ContentTopBar";
 import { EmptyCard } from "@/components/ds/EmptyCard";
 import { MsDigitalClient } from "./MsDigitalClient";
 import {
-  getGa4VisaoGeral,
-  getGa4Plataforma,
-  getGa4Servicos,
-  getGa4Funil,
-  getGa4Horarios,
-  getMatomoVisitasDiarias,
-  getMatomoDispositivos,
-  getMatomoServicosMaisAcessados,
   getAppCatalogoServicos,
   getAppCategoriaOrgaos,
-  getMsdigitalContasResumo,
-  getMsdigitalContasPorAno,
-  getMsdigitalContasPorFaixaEtaria,
-  getMsdigitalContasPorCidade,
-  getMsdigitalFaixasDeAcesso,
-  getDatasetUpdatedAt,
-  getGa4FrequenciaAcesso,
-  getGa4Geografia,
-  getMsdigitalTipoLogin,
-  getMsdigitalFaixasDeAcessoPorTipo,
-  getPortalUnicoCadastros,
 } from "@/lib/data";
+import { contasMsDigital, portalUnicoBanco, relacaoCartasOuVazia } from "@/lib/server/bancos-live";
 import { resumoCatalogo, porCategoria } from "@/lib/catalogo-app";
+import { porCampo, porPeriodoFixo, relatorioPortalMs, visitasDiarias } from "@/lib/server/matomo-live";
+import { frequenciaAcesso, msDigitalPorPeriodo } from "@/lib/server/ga4-live";
+import { consultadoEm } from "@/lib/server/cache";
+
+/** Uso do app (GA4). Fora do ar: null, e a página avisa. */
+async function buscarApp() {
+  try {
+    const [relatorio, frequencia] = await Promise.all([msDigitalPorPeriodo(), frequenciaAcesso()]);
+    return { relatorio, frequencia, frequenciaEm: consultadoEm("ga4-frequencia")?.toISOString() ?? null };
+  } catch (exc) {
+    console.error("[ms-digital] GA4 indisponível:", exc);
+    return null;
+  }
+}
+
+// Dados buscados ao vivo a cada visita (cache de 15 min em memória).
+export const dynamic = "force-dynamic";
+
+const VAZIO = { dia: [], semana: [], mes: [], ano: [] };
+
+/** Acessos ao Portal para a aba App × Portal. Matomo fora do ar: aba fica sem o lado do Portal. */
+async function buscarPortal() {
+  try {
+    const inventario = await relacaoCartasOuVazia();
+    const [diarias, relatorio] = await Promise.all([
+      visitasDiarias(),
+      porPeriodoFixo((inicio, fim) => relatorioPortalMs(inicio, fim, inventario)),
+    ]);
+    return {
+      diarias,
+      dispositivos: porCampo(relatorio, "dispositivos"),
+      servicosMaisAcessados: porCampo(relatorio, "servicosMaisAcessados"),
+    };
+  } catch (exc) {
+    console.error("[ms-digital] Matomo indisponível:", exc);
+    return { diarias: [], dispositivos: VAZIO, servicosMaisAcessados: VAZIO };
+  }
+}
 
 export const metadata: Metadata = {
   title: "MS Digital | SETDIG",
 };
 
-export default function AnalyticsMsDigitalPage() {
-  const visaoGeral = getGa4VisaoGeral();
-  const plataforma = getGa4Plataforma();
-  const servicos = getGa4Servicos();
-  const funil = getGa4Funil();
-  const horarios = getGa4Horarios();
+export default async function AnalyticsMsDigitalPage() {
   // Cross-BI: dados do portal web (Matomo) pra comparar canais na aba "App × Portal".
-  const portalDiarias = getMatomoVisitasDiarias();
-  const portalDispositivos = getMatomoDispositivos();
-  const portalServicosMaisAcessados = getMatomoServicosMaisAcessados();
+  const [app, portal, contas, portalUnico] = await Promise.all([
+    buscarApp(),
+    buscarPortal(),
+    // Cadastro do app (aba Contas) e logins do Portal Único: banco fora do ar = aba sem esses números.
+    contasMsDigital().catch((exc) => (console.error("[ms-digital] banco do app indisponível:", exc), null)),
+    portalUnicoBanco().catch((exc) => (console.error("[ms-digital] banco do Portal Único indisponível:", exc), null)),
+  ]);
   // Catálogo de serviços do app (nativo × web) — estático, da planilha.
   const catalogo = getAppCatalogoServicos();
   const categoriaOrgaos = getAppCategoriaOrgaos();
-  // Cadastro (SQL Server MS_digital) — alimenta a 7ª aba "Contas".
-  const contasResumo = getMsdigitalContasResumo();
-  const contasPorAno = getMsdigitalContasPorAno();
-  const contasPorFaixaEtaria = getMsdigitalContasPorFaixaEtaria();
-  const contasPorCidade = getMsdigitalContasPorCidade();
-  const faixasDeAcesso = getMsdigitalFaixasDeAcesso();
-  const snapshotAtualizadoEm = getDatasetUpdatedAt("msdigital-db", "faixas-de-acesso");
-  const tipoLogin = getMsdigitalTipoLogin();
-  const faixasDeAcessoPorTipo = getMsdigitalFaixasDeAcessoPorTipo();
-  const frequenciaAcesso = getGa4FrequenciaAcesso();
-  const snapshotFrequenciaEm = getDatasetUpdatedAt("ga4", "frequencia-acesso");
-  const geografiaGa4 = getGa4Geografia();
-  const portalUnicoCadastros = getPortalUnicoCadastros();
 
-  if (visaoGeral.mes.length === 0) {
+  if (!app) {
     return (
       <div className="flex flex-col flex-1">
         <ContentTopBar title="MS Digital" />
         <main className="flex-1 p-6">
-          <EmptyCard message="Ainda não há dados disponíveis aqui." />
+          <EmptyCard message="Não foi possível buscar o uso do aplicativo agora. Tente de novo em alguns minutos." />
         </main>
       </div>
     );
   }
+  const { relatorio } = app;
 
   return (
     <MsDigitalClient
-      visaoGeral={visaoGeral}
-      plataforma={plataforma}
-      servicos={servicos}
-      funil={funil}
-      horarios={horarios}
-      portalDiarias={portalDiarias}
-      portalDispositivos={portalDispositivos}
-      portalServicosMaisAcessados={portalServicosMaisAcessados}
+      visaoGeral={porCampo(relatorio, "visaoGeral")}
+      plataforma={porCampo(relatorio, "plataforma")}
+      servicos={porCampo(relatorio, "servicos")}
+      funil={porCampo(relatorio, "funil")}
+      horarios={porCampo(relatorio, "horarios")}
+      portalDiarias={portal.diarias}
+      portalDispositivos={portal.dispositivos}
+      portalServicosMaisAcessados={portal.servicosMaisAcessados}
       catalogo={catalogo}
       catalogoResumo={resumoCatalogo(catalogo)}
       catalogoCategorias={porCategoria(catalogo)}
       categoriaOrgaos={categoriaOrgaos}
-      contasResumo={contasResumo}
-      contasPorAno={contasPorAno}
-      contasPorFaixaEtaria={contasPorFaixaEtaria}
-      contasPorCidade={contasPorCidade}
-      faixasDeAcesso={faixasDeAcesso}
-      snapshotAtualizadoEm={snapshotAtualizadoEm}
-      tipoLogin={tipoLogin}
-      faixasDeAcessoPorTipo={faixasDeAcessoPorTipo}
-      frequenciaAcesso={frequenciaAcesso}
-      snapshotFrequenciaEm={snapshotFrequenciaEm}
-      geografiaGa4={geografiaGa4}
-      portalUnicoCadastros={portalUnicoCadastros}
+      contasResumo={contas?.resumo ?? null}
+      contasPorAno={contas?.porAno ?? []}
+      contasPorFaixaEtaria={contas?.porFaixaEtaria ?? []}
+      contasPorCidade={contas?.porCidade ?? []}
+      faixasDeAcesso={contas?.faixasDeAcesso ?? []}
+      snapshotAtualizadoEm={contas?.consultadoEm ?? null}
+      tipoLogin={contas?.tipoLogin ?? []}
+      faixasDeAcessoPorTipo={contas?.faixasDeAcessoPorTipo ?? []}
+      frequenciaAcesso={app.frequencia}
+      snapshotFrequenciaEm={app.frequenciaEm}
+      geografiaGa4={porCampo(relatorio, "geografia")}
+      portalUnicoCadastros={portalUnico?.cadastros ?? null}
     />
   );
 }

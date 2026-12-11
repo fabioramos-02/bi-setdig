@@ -41,5 +41,5 @@ Estado em 11/11/2026. Responsáveis são sugestões, a confirmar.
 ## Fora do escopo desta refatoração
 
 - Abas que não são da X-VIA (portal-ms, serviços, sites…) e os arquivos com mais de 250 linhas delas.
-- `datasets/logs` (mais de 1.000 arquivos versionados) e `datasets/ga4/v1` (obsoleto).
+- `datasets/ga4/v1` (obsoleto). (`datasets/logs` saiu em 12/2026: o pipeline não grava mais log por execução.)
 - Rodar o pytest no CI (`.github/workflows/ci.yml`): é uma linha e depende do ok do Fabio.

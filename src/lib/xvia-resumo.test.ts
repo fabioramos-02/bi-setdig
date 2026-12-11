@@ -1,11 +1,13 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
+import { amostraTfs, HOJE_AMOSTRA } from "./tfs-amostra.ts";
 import { contextoItem, prepararResumoXvia, quemNoRegistro, type EntradaResumoXvia } from "./xvia-resumo.ts";
 import { andamentoEntregas, consumoContrato, filtrarItens, pendencias, prazoProjeto, soXvia, type Filtros } from "./tfs.ts";
 
 const ler = (nome: string) => JSON.parse(fs.readFileSync(`datasets/tfs/v1/${nome}.json`, "utf8"));
-const base: EntradaResumoXvia = { itens: ler("itens"), sprints: ler("sprints"), contrato: ler("contrato"), etp: ler("etp-ust"), financeiro: ler("financeiro"), hoje: "2026-11-11", recorte: false };
+const amostra = amostraTfs();
+const base: EntradaResumoXvia = { itens: amostra.itens, sprints: amostra.sprints, contrato: ler("contrato"), etp: ler("etp-ust"), financeiro: ler("financeiro"), hoje: HOJE_AMOSTRA, recorte: false };
 
 test("apresentação conserva os indicadores e componentes da conta nos filtros publicados", () => {
   for (const f of [{}, { modulo: "CMS" }, { orgao: "SES" }, { frente: "SGD" }, { frente: "Não identificado" }, { sprint: "XVIA\\Sprint 6" }]) {
