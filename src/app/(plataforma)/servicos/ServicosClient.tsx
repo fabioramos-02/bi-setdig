@@ -105,7 +105,14 @@ export function ServicosClient({
   const valido = live !== null && liveRange?.inicio === range.inicio && liveRange?.fim === range.fim;
   const status: StatusIntervalo = !precisaLive || valido ? "ok" : liveStatus === "erro" ? "fallback" : "carregando";
   // Falhou a busca ao vivo: mostra o que o servidor trouxe do período atual, com aviso.
-  const dados: LiveServicos | null = !precisaLive ? gravado : valido ? live : liveStatus === "erro" ? gravado : null;
+  // Se o servidor também não trouxe nada (acessosGravados null), não mostra ranking zerado.
+  const dados: LiveServicos | null = !precisaLive
+    ? gravado
+    : valido
+      ? live
+      : liveStatus === "erro" && acessosGravados !== null
+        ? gravado
+        : null;
   const rotuloPeriodo = ROTULO_PERIODO[estado.tipo];
 
   const visitasPorSlug = useMemo(() => {

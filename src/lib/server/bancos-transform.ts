@@ -8,7 +8,7 @@
  * Server chegam como Date.
  */
 import type {
-  AtualizacaoAno, AtualizacaoDia, CartaRelacao, ContaCriadaDia, ContaPorAno, ContaPorCidade, ContaPorFaixaEtaria,
+  AtualizacaoAno, AtualizacaoDia, CartaRelacao, ContaPorAno, ContaPorCidade, ContaPorFaixaEtaria,
   ContasResumo, ErroEvolucaoMensal, ErroOrgao, ErroRelacao, ErroResumo, FaixaAcesso, FaixaAcessoPorTipo,
   InventarioCategoria, InventarioOrgao, InventarioResumo, PercepcaoOrgao, PercepcaoResumo, TipoLogin,
 } from "../data.ts";
@@ -287,16 +287,6 @@ export function contasAtivasPorCidade(contas: LinhaConta[], ibgeMs: Record<strin
   const linhas = [...porNome].map(([cidade, { cod, qtd }]) => ({ cidade, codigoIbge: cod, ativas: qtd })).sort((a, b) => b.ativas - a.ativas);
   if (foraMs) linhas.push({ cidade: "Outros municípios / fora de MS", codigoIbge: "", ativas: foraMs });
   return linhas;
-}
-
-export function contasPorDia(raw: { data: Date | string | null; criadas: number | null; ativas: number | null }[]): ContaCriadaDia[] {
-  return raw
-    .filter((r) => r.data != null)
-    .map((r) => ({
-      data: (r.data instanceof Date ? r.data.toISOString() : String(r.data)).slice(0, 10),
-      criadas: Number(r.criadas ?? 0),
-      ativas: Number(r.ativas ?? 0),
-    }));
 }
 
 const FAIXAS_ACESSO = ["Nos últimos 6 meses", "Entre 6 meses e 2 anos", "Entre 2 e 4 anos", "Mais de 4 anos", "Uma vez apenas"];

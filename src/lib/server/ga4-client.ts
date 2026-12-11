@@ -40,13 +40,15 @@ let emAndamento = 0;
 const fila: (() => void)[] = [];
 
 async function vez<T>(f: () => Promise<T>): Promise<T> {
+  // Quem sai passa a vaga direto para o próximo da fila: assim ninguém entra no meio e o pico fica em 5.
   if (emAndamento >= MAX_SIMULTANEAS) await new Promise<void>((r) => fila.push(r));
-  emAndamento++;
+  else emAndamento++;
   try {
     return await f();
   } finally {
-    emAndamento--;
-    fila.shift()?.();
+    const proximo = fila.shift();
+    if (proximo) proximo();
+    else emAndamento--;
   }
 }
 

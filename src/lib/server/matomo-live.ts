@@ -47,7 +47,9 @@ function paginas(inicio: string, fim: string) {
 
 /** Tudo o que a página do Portal Único mostra para um período. */
 export function relatorioPortalMs(inicio: string, fim: string, inventario: CartaRelacao[]) {
-  return emCache(`portal-ms:${inicio}:${fim}`, async () => {
+  // O tamanho do inventário entra na chave: se o banco das cartas falhar (lista vazia),
+  // o relatório sem cartas não fica 15 min no lugar do completo quando o banco volta.
+  return emCache(`portal-ms:${inicio}:${fim}:${inventario.length}`, async () => {
     const [browsersRaw, deviceTypeRaw, visitTimeRaw, cityRaw, pageUrlsRaw, searchRaw, entryRaw, outlinksRaw] = await Promise.all([
       matomo.getBrowsers(inicio, fim),
       matomo.getDeviceType(inicio, fim),
@@ -131,11 +133,16 @@ export function acessosAteQueda(inventario: CartaRelacao[]): Promise<[string, nu
 }
 
 /** Lista de sites, ou vazia se o Matomo não responder (o menu não pode derrubar a página). */
-export async function sitesOuVazio(): Promise<Site[]> {
-  try {
-    return await sites();
-  } catch (exc) {
-    console.error("[sites] Matomo indisponível:", exc);
-    return [];
-  }
+export function sitesOuVazio(): Promise<Site[]> {
+  // O menu de todas as páginas usa esta lista: com o Matomo fora, a lista vazia fica 2 min
+  // guardada para cada clique não esperar o tempo-limite da conexão de novo.
+  return emCache(
+    "menu-sites",
+    () =>
+      sites().catch((exc) => {
+        console.error("[sites] Matomo indisponível:", exc);
+        return [];
+      }),
+    2 * 60 * 1000,
+  );
 }

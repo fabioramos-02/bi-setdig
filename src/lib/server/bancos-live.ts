@@ -174,13 +174,20 @@ export function avaliacaoCartas() {
 }
 
 /** Órgãos com erro reportado, para o filtro do menu. Vazio se o banco não respondeu. */
-export async function orgaosComErroOuVazio() {
-  try {
-    return (await avaliacaoCartas()).errosPorOrgao;
-  } catch (exc) {
-    console.error("[bancos] avaliação indisponível:", exc);
-    return [];
-  }
+export function orgaosComErroOuVazio() {
+  // Usado no menu de todas as páginas: com o banco fora, a lista vazia fica 2 min guardada
+  // para cada clique não esperar o tempo-limite da conexão de novo.
+  return emCache(
+    "menu-orgaos-com-erro",
+    () =>
+      avaliacaoCartas()
+        .then((a) => a.errosPorOrgao)
+        .catch((exc) => {
+          console.error("[bancos] avaliação indisponível:", exc);
+          return [];
+        }),
+    2 * 60 * 1000,
+  );
 }
 
 // ---------- MS Digital (contas do app) ----------
@@ -191,20 +198,12 @@ const CONTAS_SQL = `
   FROM dbo.Conta c
   LEFT JOIN dbo.Usuario u ON u.conta = c.cpf
   LEFT JOIN dbo.Endereco e ON e.cpf = c.cpf`;
-const CONTAS_POR_DIA_SQL = `
-  SELECT CAST(createdAt AS DATE) AS data, COUNT(*) AS criadas,
-         SUM(CASE WHEN ativo = 1 THEN 1 ELSE 0 END) AS ativas
-  FROM dbo.Conta
-  WHERE createdAt IS NOT NULL
-  GROUP BY CAST(createdAt AS DATE)
-  ORDER BY CAST(createdAt AS DATE)`;
 
 export function contasMsDigital() {
   return emCache("db-msdigital", async () => {
     // ~370 mil linhas; só as colunas usadas nas contas (o CPF não sai do banco).
-    const [contas, porDia, [{ total }]] = await Promise.all([
+    const [contas, [{ total }]] = await Promise.all([
       consultaMs<t.LinhaConta>(CONTAS_SQL),
-      consultaMs<Parameters<typeof t.contasPorDia>[0][number]>(CONTAS_POR_DIA_SQL),
       consultaMs<{ total: number }>("SELECT COUNT(*) AS total FROM dbo.CarteiraFuncional"),
     ]);
     return {
@@ -213,7 +212,6 @@ export function contasMsDigital() {
       porFaixaEtaria: t.contasPorFaixaEtaria(contas),
       porCidade: t.contasAtivasPorCidade(contas, ibgeMs as Record<string, string>),
       faixasDeAcesso: t.faixasDeAcesso(contas),
-      criadasPorDia: t.contasPorDia(porDia),
       tipoLogin: t.contasPorTipoLogin(contas),
       faixasDeAcessoPorTipo: t.faixasDeAcessoPorTipo(contas),
       consultadoEm: new Date().toISOString(),

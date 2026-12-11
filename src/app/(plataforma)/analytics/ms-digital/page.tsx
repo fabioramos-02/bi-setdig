@@ -1,6 +1,4 @@
 import type { Metadata } from "next";
-import { ContentTopBar } from "@/components/ds/ContentTopBar";
-import { EmptyCard } from "@/components/ds/EmptyCard";
 import { MsDigitalClient } from "./MsDigitalClient";
 import {
   getAppCatalogoServicos,
@@ -27,6 +25,7 @@ async function buscarApp() {
 export const dynamic = "force-dynamic";
 
 const VAZIO = { dia: [], semana: [], mes: [], ano: [] };
+const SEM_APP = { visaoGeral: [], plataforma: [], servicos: [], funil: [], horarios: [], geografia: [] };
 
 /** Acessos ao Portal para a aba App × Portal. Matomo fora do ar: aba fica sem o lado do Portal. */
 async function buscarPortal() {
@@ -64,17 +63,8 @@ export default async function AnalyticsMsDigitalPage() {
   const catalogo = getAppCatalogoServicos();
   const categoriaOrgaos = getAppCategoriaOrgaos();
 
-  if (!app) {
-    return (
-      <div className="flex flex-col flex-1">
-        <ContentTopBar title="MS Digital" />
-        <main className="flex-1 p-6">
-          <EmptyCard message="Não foi possível buscar o uso do aplicativo agora. Tente de novo em alguns minutos." />
-        </main>
-      </div>
-    );
-  }
-  const { relatorio } = app;
+  // Uso do app fora do ar: a página abre com o resto (catálogo, contas) e só as abas do app avisam.
+  const relatorio = app?.relatorio ?? { dia: SEM_APP, semana: SEM_APP, mes: SEM_APP, ano: SEM_APP };
 
   return (
     <MsDigitalClient
@@ -98,10 +88,11 @@ export default async function AnalyticsMsDigitalPage() {
       snapshotAtualizadoEm={contas?.consultadoEm ?? null}
       tipoLogin={contas?.tipoLogin ?? []}
       faixasDeAcessoPorTipo={contas?.faixasDeAcessoPorTipo ?? []}
-      frequenciaAcesso={app.frequencia}
-      snapshotFrequenciaEm={app.frequenciaEm}
+      frequenciaAcesso={app?.frequencia ?? null}
+      snapshotFrequenciaEm={app?.frequenciaEm ?? null}
       geografiaGa4={porCampo(relatorio, "geografia")}
       portalUnicoCadastros={portalUnico?.cadastros ?? null}
+      appDisponivel={app !== null}
     />
   );
 }

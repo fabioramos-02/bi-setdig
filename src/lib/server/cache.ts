@@ -17,7 +17,10 @@ export function emCache<T>(chave: string, buscar: () => Promise<T>, validadeMs =
 
   const valor = buscar();
   memoria.set(chave, { ate: agora + validadeMs, valor, em: new Date(agora) });
-  valor.catch(() => memoria.delete(chave));
+  // Só apaga se a entrada ainda for esta: uma consulta antiga que falha depois não derruba a nova.
+  valor.catch(() => {
+    if (memoria.get(chave)?.valor === valor) memoria.delete(chave);
+  });
   // Map mantém ordem de inserção: o primeiro é o mais antigo.
   while (memoria.size > MAX_CHAVES) memoria.delete(memoria.keys().next().value as string);
   return valor;
