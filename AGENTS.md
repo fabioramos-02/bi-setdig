@@ -10,10 +10,11 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 # Portal de BI — SETDIG
 
-Plataforma de analytics gov (Next.js + Design System MS). Matomo, GA4, TFS e os
-bancos (cartas, MS Digital, Portal Único) são consultados **ao vivo** pelo servidor,
-com 15 min de cache só em memória (ADR-019, `lib/server/*-live.ts`). Planilhas e
-listas mantidas à mão ficam em JSON em `datasets/`, geradas por `data-platform/build_*.py`.
+Plataforma de analytics gov (Next.js + Design System MS). Matomo, GA4 e os bancos
+do MS Digital e do Portal Único são consultados **ao vivo** pelo servidor, com 15 min
+de cache só em memória (ADR-019, `lib/server/*-live.ts`). Carta de Serviços, Avaliação da carta e Relatório X-VIA (cartas,
+avaliação e TFS) são **retrato fixo** em `datasets/`, gerado à mão por `data-platform/run.py`.
+Planilhas e listas mantidas à mão ficam em JSON em `datasets/`, geradas por `data-platform/build_*.py`.
 **Nada grava dado em disco nem faz commit automático.** Ver `README.md`,
 `docs/fontes-de-dados.md` e os ADRs em `docs/architecture/`.
 

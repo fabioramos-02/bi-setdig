@@ -12,6 +12,8 @@ Legenda de atualização (ADR-019, desde 12/2026):
 - **Ao vivo** — o servidor do BI consulta a fonte a cada visita e guarda a resposta 15 minutos só na memória
   (`src/lib/server/cache.ts`). Nada vai para disco nem para o Git. Fonte fora do ar = a tela avisa e as outras seguem.
   Matomo, TFS e bancos só respondem na rede do Governo: o BI roda na nuvem do Governo. Variáveis em `.env.example`.
+- **Retrato fixo** — `python data-platform/run.py --domain <cartas|qualidade|tfs>`, rodado à mão na rede da SETDIG,
+  grava o JSON em `datasets/`; quem roda confere e commita. Nada roda sozinho. A tela mostra a data do retrato.
 - **Planilha ou arquivo** — script `data-platform/build_*.py` lê um xlsx mantido por alguém; roda quando a planilha muda.
 - **Editado à mão** — JSON mantido direto no repo.
 
@@ -25,9 +27,9 @@ Telas: caminho da página no BI (ex. `/analytics/portal-ms`).
 - **Origem:** ferramenta de medição de visitas do Estado (`webanalytics.ms.gov.br`). Cliente
   `src/lib/server/matomo-client.ts`; relatórios em `matomo-live.ts` (`MATOMO_TOKEN`).
 - **Quem mantém:** SETDIG. Dono da configuração da medição: não confirmado.
-- **Atualização:** ao vivo. Sem arquivo em `datasets/`. Os acessos às cartas de 01/01 a 21/10/2026 (antes da falha na
-  contagem, usados no cruzamento com o censo em `/servicos`) também vêm ao vivo, com teto de 5000 páginas
-  (`acessosAteQueda`): o Matomo dá erro com páginas sem limite num intervalo tão longo; perde só cartas quase sem acesso.
+- **Atualização:** ao vivo. Exceção: `acessos-cartas-ate-2026-10-21`, retrato fixo do período fechado de 01/01 a
+  21/10/2026 (antes da falha na contagem), usado no cruzamento com o censo em `/servicos`. O gerador saiu em 12/2026.
+- **Datasets:** `acessos-cartas-ate-2026-10-21` (o único arquivo; o resto é consulta ao vivo).
 - **Telas:** `/analytics/portal-ms`, `/sites`, `/servicos` (acessos às cartas), `/analytics/ms-digital` (comparação de canais).
 - **Limitações:** desde 22/10/2026 a contagem só funciona dentro da rede do Governo ou VPN, então quase todo acesso do
   cidadão fica de fora (TFS #1384498; aviso no topo do Portal Único). A primeira visita depois de 15 minutos espera
@@ -70,11 +72,14 @@ Telas: caminho da página no BI (ex. `/analytics/portal-ms`).
 
 - **O que é:** inventário das cartas de serviço do portal (órgão, categoria, digital, link do sistema), histórico de
   revisões e os erros e avaliações que o cidadão registra na carta.
-- **Origem:** banco Postgres do Portal/Admin (`admin_prd`, `CARTAS_*`). Consulta e contas em
-  `src/lib/server/bancos-live.ts` e `bancos-transform.ts` (inventário, atualizações, erros e percepção).
-  `data-platform/extract/cartas.py` só lê as etapas para o `build_etapas_n4.py` (censo).
-- **Quem mantém:** órgãos cadastram as cartas; SETDIG lê.
-- **Atualização:** ao vivo. Sem arquivo em `datasets/`.
+- **Origem:** banco Postgres do Portal/Admin (`admin_prd`, `CARTAS_*`). Extratores `data-platform/extract/cartas.py`
+  (inventário, atualizações e etapas do censo) e `extract/qualidade.py` (erros e percepção); regras em
+  `transform/servicos_cartas.py` e `transform/qualidade.py`.
+- **Quem mantém:** órgãos cadastram as cartas; SETDIG extrai.
+- **Atualização:** retrato fixo (`run.py --domain cartas`, `--domain qualidade`). Não atualiza sozinho.
+- **Datasets:** `inventario-resumo`, `inventario-por-orgao`, `inventario-por-categoria`, `inventario-relacao`,
+  `atualizacoes-por-ano`, `atualizacoes-diarias`, `erros-resumo`, `erros-por-orgao`, `erros-evolucao-mensal`,
+  `erros-relacao`, `percepcao-resumo`, `percepcao-por-orgao`.
 - **Telas:** `/servicos`, `/avaliacao-carta`, `/analytics/portal-ms` (nome e órgão das páginas, ADR-012; formulários
   digitais na aba Ecossistema Digital), menu lateral (órgãos do filtro da avaliação).
 - **Limitações:** texto livre do cidadão é truncado; quem reportou nunca é extraído (dado pessoal).
@@ -101,16 +106,18 @@ Telas: caminho da página no BI (ex. `/analytics/portal-ms`).
 
 - **O que é:** backlog do projeto X-VIA (itens, sprints, quadro do time) e os números do contrato (UST, financeiro,
   órgãos e pontos focais).
-- **Origem:** TFS on-prem (`tfs.sgi.ms.gov.br`, consultas em `Shared Queries/BI SETDIG`), lido ao vivo em
-  `src/lib/server/tfs-live.ts` com `TFS_PAT` (regras em `tfs-transform.ts`, ADR-014). As consultas salvas são criadas
+- **Origem:** TFS on-prem (`tfs.sgi.ms.gov.br`, consultas em `Shared Queries/BI SETDIG`), extrator
+  `data-platform/extract/tfs.py` com `TFS_PAT` e regras em `transform/tfs.py` (ADR-014). As consultas salvas são criadas
   por `data-platform/scripts/criar_queries_tfs.py`. Catálogos de UST, contrato, financeiro e ETP: JSON editados à mão
   a partir do contrato, do TR e do ETP; `stakeholders` gerado do vault por `scripts/stakeholders_do_vault.py`.
 - **Quem mantém:** SGD/SETDIG (backlog e contrato).
-- **Atualização:** backlog, sprints e quadro do time ao vivo; os demais, editados à mão.
-- **Datasets:** `catalogo-ust`, `catalogo-ust-xvia`, `contrato`, `financeiro`, `etp-ust`, `stakeholders`.
+- **Atualização:** backlog, sprints e quadro do time: retrato fixo (`run.py --domain tfs`), não atualiza sozinho;
+  os demais, editados à mão.
+- **Datasets:** `itens`, `sprints`, `painel-time`, `catalogo-ust`, `catalogo-ust-xvia`, `contrato`, `financeiro`,
+  `etp-ust`, `stakeholders`.
 - **Telas:** `/projeto-xvia`.
 - **Limitações:** o TFS só responde na rede do Governo (de fora devolve tela de login). A tela `projeto-xvia/secretario.json`,
-  lida pelo `painel.py` do repo `lancar-demandas-xvia`, também é calculada ao vivo.
+  lida pelo `painel.py` do repo `lancar-demandas-xvia`, sai do mesmo retrato.
 
 ## censo
 

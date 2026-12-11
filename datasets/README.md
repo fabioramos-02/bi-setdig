@@ -21,7 +21,8 @@ datasets/
 ## Datasets
 
 De onde vem cada fonte, quem mantém, como atualiza, que telas usam e as limitações: [`../docs/fontes-de-dados.md`](../docs/fontes-de-dados.md).
-Nenhum arquivo daqui vem de Matomo, GA4, TFS ou bancos.
+`cartas/`, `tfs/v1/{itens,sprints,painel-time}` e `matomo/` são retrato fixo das fontes, gerado à mão por
+`data-platform/run.py` (nada roda sozinho). O resto vem de planilhas e listas mantidas à mão.
 
 ## Atualização
 

@@ -1,0 +1,140 @@
+[
+  {
+    "titulo": "REUNIÃO",
+    "tipo": "numero",
+    "total": 262
+  },
+  {
+    "titulo": "EPIC",
+    "tipo": "numero",
+    "total": 15
+  },
+  {
+    "titulo": "FEATURE",
+    "tipo": "numero",
+    "total": 117
+  },
+  {
+    "titulo": "PBI",
+    "tipo": "numero",
+    "total": 422
+  },
+  {
+    "titulo": "TASK",
+    "tipo": "numero",
+    "total": 1936
+  },
+  {
+    "titulo": "APLICATIVO",
+    "tipo": "numero",
+    "total": 39
+  },
+  {
+    "titulo": "DESPRIORIZADO",
+    "tipo": "numero",
+    "total": 8
+  },
+  {
+    "titulo": "BUG",
+    "tipo": "numero",
+    "total": 31
+  },
+  {
+    "titulo": "AGUAR... DECISÃO",
+    "tipo": "numero",
+    "total": 10
+  },
+  {
+    "titulo": "IMPEDIDO",
+    "tipo": "numero",
+    "total": 11
+  },
+  {
+    "titulo": "EM DESENVOLVIMENTO",
+    "tipo": "numero",
+    "total": 10
+  },
+  {
+    "titulo": "DESCONTINUADOS",
+    "tipo": "numero",
+    "total": 2
+  },
+  {
+    "titulo": "TASK's ' sem UST's",
+    "tipo": "grafico",
+    "total": 216,
+    "grupos": [
+      {
+        "rotulo": "Sem sprint",
+        "qtd": 139
+      },
+      {
+        "rotulo": "Sprint 7",
+        "qtd": 28
+      },
+      {
+        "rotulo": "Sprint 9",
+        "qtd": 20
+      },
+      {
+        "rotulo": "Sprint 4",
+        "qtd": 14
+      },
+      {
+        "rotulo": "Sprint 8",
+        "qtd": 9
+      },
+      {
+        "rotulo": "Sprint 0",
+        "qtd": 2
+      },
+      {
+        "rotulo": "Sprint 6",
+        "qtd": 2
+      },
+      {
+        "rotulo": "Sprint 2",
+        "qtd": 1
+      },
+      {
+        "rotulo": "Sprint 5",
+        "qtd": 1
+      }
+    ]
+  },
+  {
+    "titulo": "PACOTES DE ENTREGA",
+    "tipo": "grafico",
+    "total": 422,
+    "grupos": [
+      {
+        "rotulo": "Em Produção",
+        "qtd": 225
+      },
+      {
+        "rotulo": "A fazer",
+        "qtd": 80
+      },
+      {
+        "rotulo": "Área de Negócios",
+        "qtd": 79
+      },
+      {
+        "rotulo": "Impedido",
+        "qtd": 16
+      },
+      {
+        "rotulo": "Em Desenvolvimento",
+        "qtd": 10
+      },
+      {
+        "rotulo": "Aguardando decisão",
+        "qtd": 10
+      },
+      {
+        "rotulo": "Em Homologação",
+        "qtd": 2
+      }
+    ]
+  }
+]

@@ -4,10 +4,8 @@ import { EmptyCard } from "@/components/ds/EmptyCard";
 import { calcularMatchRateMapa } from "@/lib/server/geo-match";
 import { PortalMsClient } from "./PortalMsClient";
 import { eventosPerfil, porCampo, porPeriodoFixo, relatorioPortalMs, visitasDiarias } from "@/lib/server/matomo-live";
-import { getPortalUnicoAplicacoesRelacao, getDatasetUpdatedAt, type CartaRelacao } from "@/lib/data";
-import { formulariosDasCartas } from "@/lib/ecossistema";
-import { consultadoEm } from "@/lib/server/cache";
-import { portalUnicoBanco, relacaoCartasOuVazia } from "@/lib/server/bancos-live";
+import { getCartasInventarioRelacao, getFormulariosFormFlow, getPortalUnicoAplicacoesRelacao, getDatasetUpdatedAt, type CartaRelacao } from "@/lib/data";
+import { portalUnicoBanco } from "@/lib/server/bancos-live";
 
 export const metadata: Metadata = {
   title: "Portal Único EDS | SETDIG",
@@ -31,19 +29,19 @@ async function buscarAcessos(inventario: CartaRelacao[]) {
 }
 
 export default async function AnalyticsPortalMsPage() {
-  const inventarioCartas = await relacaoCartasOuVazia();
+  const inventarioCartas = getCartasInventarioRelacao();
   const [acessos, portalUnico] = await Promise.all([
     buscarAcessos(inventarioCartas),
     // Logins e sistemas integrados: banco fora do ar = cards sem esses números.
     portalUnicoBanco().catch((exc) => (console.error("[portal-ms] banco do Portal Único indisponível:", exc), null)),
   ]);
   const portalUnicoAplicacoesRelacao = getPortalUnicoAplicacoesRelacao();
-  const formulariosFormFlow = formulariosDasCartas(inventarioCartas);
+  const formulariosFormFlow = getFormulariosFormFlow();
   // Data da última atualização de cada catálogo da aba Ecossistema Digital.
   const atualizacoesEcossistema = {
     sistemas: getDatasetUpdatedAt("portal-unico", "aplicacoes-oauth-relacao"),
     assinador: portalUnico ? portalUnico.cadastros.referencia : null,
-    formularios: consultadoEm("db-cartas")?.toISOString() ?? null,
+    formularios: getDatasetUpdatedAt("cartas", "inventario-relacao"),
   };
 
   if (!acessos || acessos.diarias.length === 0) {

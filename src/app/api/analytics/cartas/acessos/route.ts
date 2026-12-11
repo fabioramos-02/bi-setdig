@@ -1,8 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import * as matomo from "@/lib/server/matomo-client";
 import { fluxoCartaOutlink } from "@/lib/server/matomo-transform";
-import type { AcessoBotaoCarta, CartaRelacao } from "@/lib/data";
-import { relacaoCartas } from "@/lib/server/bancos-live";
+import { getCartasInventarioRelacao, type AcessoBotaoCarta, type CartaRelacao } from "@/lib/data";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -40,13 +39,7 @@ export async function GET(req: NextRequest) {
     return NextResponse.json({ error: "use apenas 'orgao' ou 'slug', não os dois" }, { status: 400 });
   }
 
-  let inventario: CartaRelacao[];
-  try {
-    inventario = (await relacaoCartas()).filter((c) => c.ativo && c.slug && c.urlExterno);
-  } catch (exc) {
-    console.error("[api/analytics/cartas/acessos] cartas indisponíveis:", exc);
-    return NextResponse.json({ error: "Cartas indisponíveis" }, { status: 502 });
-  }
+  const inventario = getCartasInventarioRelacao().filter((c) => c.ativo && c.slug && c.urlExterno);
 
   if (slug) {
     const carta = inventario.find((c) => c.slug === slug);

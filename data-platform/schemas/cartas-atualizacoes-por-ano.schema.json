@@ -1,0 +1,27 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "cartas/atualizacoes-por-ano",
+  "description": "Cartas alteradas e cartas revisadas (distintas) por ano, a partir do histórico aprovado em gerenciamento_historicoservico (admin_prd). O volume bruto de alterações saiu do escopo por gerar confusão no BI de gestão.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "ano",
+      "cartasAlteradas",
+      "cartasRevisadas"
+    ],
+    "properties": {
+      "ano": {
+        "type": "integer"
+      },
+      "cartasAlteradas": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "cartasRevisadas": {
+        "type": "integer",
+        "minimum": 0
+      }
+    }
+  }
+}

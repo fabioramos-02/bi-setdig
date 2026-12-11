@@ -1,15 +1,23 @@
 import type { Metadata } from "next";
 import { ContentTopBar } from "@/components/ds/ContentTopBar";
 import { EmptyCard } from "@/components/ds/EmptyCard";
-import { getCensoTodos } from "@/lib/data";
+import {
+  getCartasAtualizacoesDiarias,
+  getCartasAtualizacoesPorAno,
+  getCartasInventarioPorOrgao,
+  getCartasInventarioRelacao,
+  getCartasInventarioResumo,
+  getCensoTodos,
+  getDatasetUpdatedAt,
+  getMatomoAcessosAteQueda,
+} from "@/lib/data";
 import { cartasDosAcessos, type AcessoSlug } from "@/lib/acessos-cartas";
 import { cruzarAcessosCenso } from "@/lib/acessos-censo";
 import type { PeriodoFixo } from "@/lib/data";
-import { acessosAteQueda, acessosPorCarta, porPeriodoFixo } from "@/lib/server/matomo-live";
-import { inventarioCartas } from "@/lib/server/bancos-live";
+import { acessosPorCarta, porPeriodoFixo } from "@/lib/server/matomo-live";
 import { ServicosClient } from "./ServicosClient";
 
-// Cartas e acessos buscados ao vivo a cada visita (cache de 15 min em memória).
+// Cartas fixas (datasets/cartas); acessos buscados ao vivo a cada visita (cache de 15 min em memória).
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
@@ -17,23 +25,20 @@ export const metadata: Metadata = {
 };
 
 export default async function ServicosPage() {
-  const inventario = await inventarioCartas().catch((exc) => {
-    console.error("[servicos] banco das cartas indisponível:", exc);
-    return null;
-  });
+  const resumo = getCartasInventarioResumo();
+  const orgaos = getCartasInventarioPorOrgao();
+  const relacao = getCartasInventarioRelacao();
 
-  if (!inventario) {
+  if (!resumo) {
     return (
       <div className="flex flex-col flex-1">
         <ContentTopBar title="Carta de Serviços" />
         <main className="flex-1 p-6">
-          <EmptyCard message="Não foi possível buscar as cartas de serviço agora. Tente de novo em alguns minutos." />
+          <EmptyCard message="Ainda não há dados disponíveis aqui." />
         </main>
       </div>
     );
   }
-
-  const { resumo, porOrgao: orgaos, relacao } = inventario;
 
   // Só [slug, visitas] vai ao navegador: título, órgão e setor vêm da relação.
   // Matomo fora do ar: null, e o navegador tenta de novo pela rota ao vivo.
@@ -44,12 +49,7 @@ export default async function ServicosPage() {
     return null;
   });
 
-  // Matomo fora do ar: o cruzamento com o censo fica sem acessos.
-  const ateQueda = await acessosAteQueda(relacao).catch((exc) => {
-    console.error("[servicos] acessos até 21/10 indisponíveis:", exc);
-    return [];
-  });
-  const cartasAteQueda = cartasDosAcessos(ateQueda, relacao);
+  const cartasAteQueda = cartasDosAcessos(getMatomoAcessosAteQueda().map((a): AcessoSlug => [a.slug, a.visitas]), relacao);
   const acessosCenso = {
     linhas: cruzarAcessosCenso(cartasAteQueda, getCensoTodos(), new Map(orgaos.map((o) => [o.orgaoSigla, o.ativos]))),
     porCarta: cartasAteQueda,
@@ -63,9 +63,9 @@ export default async function ServicosPage() {
       relacao={relacao}
       acessosGravados={acessosGravados}
       atualizacoes={{
-        porAno: inventario.atualizacoesPorAno,
-        porDia: inventario.atualizacoesDiarias,
-        atualizadoEm: inventario.consultadoEm,
+        porAno: getCartasAtualizacoesPorAno(),
+        porDia: getCartasAtualizacoesDiarias(),
+        atualizadoEm: getDatasetUpdatedAt("cartas", "atualizacoes-por-ano"),
       }}
     />
   );

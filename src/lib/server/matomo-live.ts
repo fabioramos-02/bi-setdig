@@ -122,16 +122,6 @@ export async function acessosPorCarta(inicio: string, fim: string, inventario: C
   return joinVisitas(await paginas(inicio, fim), inventario).porCarta.map((c) => [c.slug, c.visitas]);
 }
 
-/** Acessos por carta de 01/01 a 21/10/2026, antes da falha na contagem de visitas.
- * Período fechado: não reage ao filtro. shortcut: o Matomo dá HTTP 500 com páginas sem
- * limite num intervalo tão longo; o teto de 5000 páginas perde só cartas quase sem acesso
- * (99,9% das visitas conferidas em 11/12/2026). Somar mês a mês se precisar do resto. */
-export function acessosAteQueda(inventario: CartaRelacao[]): Promise<[string, number][]> {
-  return emCache("acessos-ate-queda", async () =>
-    joinVisitas(await matomo.getPageUrls("2026-01-01", "2026-10-21", 5000), inventario).porCarta.map((c) => [c.slug, c.visitas]),
-  );
-}
-
 /** Lista de sites, ou vazia se o Matomo não responder (o menu não pode derrubar a página). */
 export function sitesOuVazio(): Promise<Site[]> {
   // O menu de todas as páginas usa esta lista: com o Matomo fora, a lista vazia fica 2 min

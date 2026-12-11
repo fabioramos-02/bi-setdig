@@ -29,13 +29,14 @@ npm run lint        # eslint
 npm test            # node --test nativo (src/**/*.test.ts)
 ```
 
-O servidor do BI consulta Matomo, GA4, TFS e os bancos **ao vivo**, a cada visita, com 15 minutos de cache só em memória (ADR-019). Nada é gravado em disco nem commitado automaticamente. Essas fontes só respondem na rede do Governo: copie `.env.example` para `.env` e rode na rede da SETDIG. Planilhas e listas mantidas à mão ficam em [`datasets/`](datasets/). De onde vem cada número: [`docs/fontes-de-dados.md`](docs/fontes-de-dados.md).
+O servidor do BI consulta Matomo, GA4 e os bancos do MS Digital e do Portal Único **ao vivo**, a cada visita, com 15 minutos de cache só em memória (ADR-019). Carta de Serviços, Avaliação da carta e Relatório X-VIA leem um retrato fixo em `datasets/`, gerado à mão por `data-platform/run.py`. Nada é gravado em disco nem commitado automaticamente. Essas fontes só respondem na rede do Governo: copie `.env.example` para `.env` e rode na rede da SETDIG. Planilhas e listas mantidas à mão ficam em [`datasets/`](datasets/). De onde vem cada número: [`docs/fontes-de-dados.md`](docs/fontes-de-dados.md).
 
 ## Arquitetura
 
 ```
-Matomo / GA4 / TFS / bancos ── src/lib/server/*-live.ts (ao vivo, cache 15 min em memória) ─┐
-planilhas ── data-platform/build_*.py ── datasets/ (JSON) ── src/lib/data.ts ─────────────────┴─ páginas
+Matomo / GA4 / bancos MS Digital e Portal Único ── src/lib/server/*-live.ts (ao vivo, cache 15 min) ─┐
+cartas, avaliação, TFS ── data-platform/run.py (à mão) ──┐                                            │
+planilhas ── data-platform/build_*.py ───────────────────┴─ datasets/ (JSON) ── src/lib/data.ts ──────┴─ páginas
 ```
 
 - **`src/lib/server/`** — consultas ao vivo e as regras de cada fonte.
