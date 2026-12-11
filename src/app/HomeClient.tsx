@@ -219,8 +219,11 @@ export function HomeClient() {
               {dominiosFiltrados.map((dominio) => (
                 <div key={dominio.id} className="flex flex-col">
                   <h2
-                    className="text-sm font-bold mb-4 pb-2 border-b uppercase tracking-wider text-center flex items-end justify-center h-16"
+                    className="font-bold mt-6 md:mt-0 mb-4 pb-2 border-b uppercase tracking-wider text-center flex items-end justify-center md:h-16"
+                    // Tamanho inline: a regra de h2 do DS vence o text-sm e vazava sobre os cartões no celular.
                     style={{
+                      fontSize: "var(--ds-bi-label-size)",
+                      lineHeight: "var(--ds-bi-label-leading)",
                       color: "var(--ds-color-text-primary)",
                       fontFamily: "var(--ds-font-family-heading)",
                       borderColor: "var(--ds-color-border)",
