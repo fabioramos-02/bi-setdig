@@ -3,8 +3,9 @@ import path from "node:path";
 import type { OrgaoCenso } from "./censo";
 import type { EtapasCarta } from "./censo-n4";
 import type { DadosInventario, Indicacao, MetaInventario, OrgaoInventario, Pendencia, Sistema } from "./inventario-sistemas";
-import type { EtpUst, Financeiro, TfsContrato, TfsStakeholder } from "./tfs";
-import type { CatalogoUst } from "./server/tfs-transform";
+import { formulariosDasCartas } from "./ecossistema";
+import type { WidgetPainel } from "./tfs-painel";
+import type { EtpUst, Financeiro, TfsContrato, TfsItem, TfsSprint, TfsStakeholder } from "./tfs";
 import type { OperationalPlan, RankingUfs } from "./plano-iospd";
 import type { DadosRede, LoginEds, OrgaoRede, PontoFocal, Presenca, Ptd, SmartPass } from "./rede";
 
@@ -448,12 +449,8 @@ export type ErroRelacao = {
 // --- Projeto X-VIA (backlog do TFS) ---
 // Sem filtro de período, por natureza: o backlog é o estado de hoje (o que
 // está aberto, parado, em produção), não analytics de acesso. Itens, sprints e
-// painel vêm ao vivo da API do TFS (lib/server/tfs-live.ts); contrato, catálogo
-// de UST e stakeholders são manuais. Tipos e cálculo em lib/tfs.ts.
-/** Catálogos de UST (Governo do Estado primeiro, depois X-VIA), colados à mão do SCP. */
-export function getTfsCatalogosUst(): CatalogoUst[] {
-  return [readDataset<CatalogoUst>("tfs", "v1", "catalogo-ust"), readDataset<CatalogoUst>("tfs", "v1", "catalogo-ust-xvia")].filter((c) => c !== null);
-}
+// painel são o retrato fixo gerado por data-platform/run.py --domain tfs (getters
+// no fim deste arquivo); contrato, catálogo de UST e stakeholders são manuais.
 export function getTfsStakeholders(): TfsStakeholder[] {
   return readDataset<TfsStakeholder[]>("tfs", "v1", "stakeholders") ?? [];
 }
@@ -491,4 +488,82 @@ export function getRede(): DadosRede {
     censo: censo.filter((o) => o.cartas.length > 0).map((o) => o.orgaoSigla),
     atualizadoEm: getDatasetUpdatedAt("rede", "pontos-focais"),
   };
+}
+
+// --- Estáticos: Carta de Serviços, Avaliação da carta e Relatório X-VIA ---
+// Gerados à mão por data-platform/run.py (cartas, qualidade, tfs), na rede da
+// SETDIG. Não atualizam sozinhos: mostram a data da última geração.
+export function getCartasInventarioResumo(): InventarioResumo | null {
+  const rows = readDataset<InventarioResumo[]>("cartas", "v1", "inventario-resumo");
+  return rows?.[0] ?? null;
+}
+
+export function getCartasInventarioPorOrgao(): InventarioOrgao[] {
+  return readDataset<InventarioOrgao[]>("cartas", "v1", "inventario-por-orgao") ?? [];
+}
+
+export function getCartasInventarioPorCategoria(): InventarioCategoria[] {
+  return readDataset<InventarioCategoria[]>("cartas", "v1", "inventario-por-categoria") ?? [];
+}
+
+export function getCartasInventarioRelacao(): CartaRelacao[] {
+  return readDataset<CartaRelacao[]>("cartas", "v1", "inventario-relacao") ?? [];
+}
+
+export function getCartasAtualizacoesPorAno(): AtualizacaoAno[] {
+  return readDataset<AtualizacaoAno[]>("cartas", "v1", "atualizacoes-por-ano") ?? [];
+}
+
+export function getCartasAtualizacoesDiarias(): AtualizacaoDia[] {
+  return readDataset<AtualizacaoDia[]>("cartas", "v1", "atualizacoes-diarias") ?? [];
+}
+
+export function getCartasErrosResumo(): ErroResumo | null {
+  const rows = readDataset<ErroResumo[]>("cartas", "v1", "erros-resumo");
+  return rows?.[0] ?? null;
+}
+
+export function getCartasErrosPorOrgao(): ErroOrgao[] {
+  return readDataset<ErroOrgao[]>("cartas", "v1", "erros-por-orgao") ?? [];
+}
+
+export function getCartasErrosEvolucaoMensal(): ErroEvolucaoMensal[] {
+  return readDataset<ErroEvolucaoMensal[]>("cartas", "v1", "erros-evolucao-mensal") ?? [];
+}
+
+export function getCartasPercepcaoResumo(): PercepcaoResumo | null {
+  const rows = readDataset<PercepcaoResumo[]>("cartas", "v1", "percepcao-resumo");
+  return rows?.[0] ?? null;
+}
+
+export function getCartasPercepcaoPorOrgao(): PercepcaoOrgao[] {
+  return readDataset<PercepcaoOrgao[]>("cartas", "v1", "percepcao-por-orgao") ?? [];
+}
+
+export function getCartasErrosRelacao(): ErroRelacao[] {
+  return readDataset<ErroRelacao[]>("cartas", "v1", "erros-relacao") ?? [];
+}
+
+export function getFormulariosFormFlow(): FormularioFormFlow[] {
+  return formulariosDasCartas(getCartasInventarioRelacao());
+}
+
+export function getTfsItens(): TfsItem[] {
+  return readDataset<TfsItem[]>("tfs", "v1", "itens") ?? [];
+}
+
+export function getTfsSprints(): TfsSprint[] {
+  return readDataset<TfsSprint[]>("tfs", "v1", "sprints") ?? [];
+}
+
+/** Cards e gráficos do dashboard do time no TFS, recalculados pela consulta de
+ * cada um. Vazio = ainda não extraído. Leitura em lib/tfs-painel.ts. */
+export function getTfsPainelTime(): WidgetPainel[] {
+  return readDataset<WidgetPainel[]>("tfs", "v1", "painel-time") ?? [];
+}
+
+/** Acessos por carta em período FECHADO (01/01 a 21/10/2026), anterior à falha
+ * na contagem de visitas — estático de propósito, não reage ao filtro. */
+export function getMatomoAcessosAteQueda(): { slug: string; visitas: number }[] {
+  return readDataset<{ slug: string; visitas: number }[]>("matomo", "v1", "acessos-cartas-ate-2026-10-21") ?? [];
 }

@@ -1,20 +1,22 @@
 # data-platform/
 
 Scripts que transformam **planilhas e listas mantidas à mão** em JSON de [`../datasets/`](../datasets/).
-Matomo, GA4, TFS e os bancos **não passam mais por aqui**: o servidor do BI consulta essas fontes ao vivo
-(`src/lib/server/*-live.ts`, ADR-019). Nada aqui roda sozinho nem faz commit: quem muda a planilha roda o
-script e commita o JSON.
+Também gera o retrato fixo de Carta de Serviços, Avaliação da carta e Relatório X-VIA: `python data-platform/run.py
+[--domain cartas,qualidade,tfs]`, só na rede da SETDIG. Matomo, GA4 e os bancos do MS Digital e do Portal Único
+não passam por aqui: o BI consulta ao vivo (`src/lib/server/*-live.ts`, ADR-019). Nada aqui roda sozinho nem faz
+commit: quem roda o script confere e commita o JSON.
 
 ## O que tem
 
 - **`build_*.py`** — um por planilha: `build_catalogo.py` (serviços do app), `build_censo.py`, `build_etapas_n4.py`
   (lê as etapas das cartas no banco, na rede da SETDIG), `build_inventario_sistemas.py`, `build_rede.py`.
 - **`enriquecer_catalogo_com_url.py`** — re-casa os links do catálogo do app sem reler o xlsx.
-- **`extract/cartas.py`** — só as etapas das cartas, para o `build_etapas_n4.py`.
-- **`extract/tfs.py`** + **`scripts/criar_queries_tfs.py`** — criam ou atualizam as consultas salvas em
-  `Shared Queries/BI SETDIG` no TFS, que o BI lê ao vivo.
+- **`run.py`** — domínios `cartas` (`extract/cartas.py`, `transform/servicos_cartas.py`), `qualidade`
+  (`extract/qualidade.py`, `transform/qualidade.py`) e `tfs` (`extract/tfs.py`, `transform/tfs.py`).
+  `extract/cartas.py` também dá as etapas ao `build_etapas_n4.py`.
+- **`scripts/criar_queries_tfs.py`** — cria ou atualiza as consultas salvas em `Shared Queries/BI SETDIG` no TFS.
 - **`scripts/stakeholders_do_vault.py`** — órgãos e pontos focais do X-VIA a partir do vault.
-- **`transform/`** — regras puras das planilhas (censo, inventário de sistemas, rede), com testes `*_test.py`.
+- **`transform/`** — regras puras (censo, inventário de sistemas, rede, cartas, avaliação, TFS), com testes `*_test.py`.
 - **`validate/rules.py`** — campo obrigatório e não-negativo. Falha aborta o publish (dado velho > dado errado).
 - **`publish/writer.py`** — escreve `datasets/<fonte>/<versão>/<dataset>.json` e atualiza `catalog.json`.
 - **`schemas/`** — contrato JSON de cada dataset publicado.

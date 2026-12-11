@@ -12,7 +12,7 @@ O BI vai para a nuvem do Governo, que alcança a rede interna. Ali o servidor co
 
 ## Decisão
 
-- O servidor do BI consulta Matomo, GA4, TFS e os bancos (cartas, avaliação, MS Digital, Portal Único) **a cada visita**,
+- O servidor do BI consulta Matomo, GA4 e os bancos do MS Digital e do Portal Único **a cada visita**,
   em `src/lib/server/*-live.ts`. Páginas com esses dados são `force-dynamic`.
 - Cada consulta fica **15 minutos só em memória** (`src/lib/server/cache.ts`, no máximo 500 chaves). Falha não fica no
   cache. Nada é gravado em disco nem no Git.
@@ -38,7 +38,12 @@ O BI vai para a nuvem do Governo, que alcança a rede interna. Ali o servidor co
 - O GA4 limita pedidos simultâneos: o cliente faz no máximo 5 por vez e tenta de novo quando recebe 429.
 - A tarefa agendada que regravava os quadros do TFS (`refresh_tfs.py`) saiu. Para manter o dashboard "Visão do
   Secretário" no TFS, a tarefa agendada passa a chamar `python -m src.painel --apply` no repo `lancar-demandas-xvia`,
-  que lê `projeto-xvia/secretario.json` (agora calculado ao vivo).
-- Os acessos às cartas de 01/01 a 21/10/2026 (antes da falha na contagem) também vêm ao vivo, com teto de 5000
-  páginas: o Matomo dá erro com páginas sem limite num intervalo tão longo. Conferido em 11/12/2026: 99,9% das visitas.
+  que lê `projeto-xvia/secretario.json`.
 - Os testes do X-VIA usam um backlog sintético (`src/lib/tfs-amostra.ts`), nunca cópia do TFS.
+
+## Adendo 11/12/2026 — retrato fixo
+
+Carta de Serviços (`/servicos`), Avaliação da carta e Relatório X-VIA voltaram a ler JSON em `datasets/`
+(`cartas/`, `tfs/v1/{itens,sprints,painel-time}` e `matomo/v1/acessos-cartas-ate-2026-10-21.json`), para as abas
+não ficarem vazias fora da rede do Governo. `python data-platform/run.py --domain cartas,qualidade,tfs` regera os
+arquivos, à mão; nada roda sozinho nem commita. Os acessos às cartas por período em `/servicos` seguem ao vivo.

@@ -1,6 +1,6 @@
 /**
  * Bancos da rede do Governo, consultados ao vivo (só respondem na rede da SETDIG).
- * Porta de data-platform/extract/{cartas,qualidade,msdigital_db,portal_unico_db}.py.
+ * Porta de data-platform/extract/{msdigital_db,portal_unico_db}.py.
  * Server-only. Cada consulta fica 15 min no cache em memória; nada vai para disco.
  *
  * Variáveis: CARTAS_HOST/PORT/USER/PASSWORD/BANCO (Postgres das cartas),
@@ -77,117 +77,6 @@ async function consultaMs<T>(sql: string): Promise<T[]> {
       throw e;
     });
   return (await (await msPool).request().query<T>(sql)).recordset;
-}
-
-// ---------- Cartas de serviço ----------
-
-const INVENTARIO_SQL = `
-  SELECT s.id, s.titulo, s.slug, s.nome_popular, s.ativo, s.digital, s.online,
-         s.agendavel, s.acesso_externo, s.url_externo, s.publico,
-         s.publico_especifico, s.custo, s.tempo_total, s.tipo_tempo,
-         s.destaque, s.updated_at, s.created_at,
-         o.nome AS orgao, o.sigla AS orgao_sigla, st.nome AS setor,
-         t.slug AS categoria_slug
-  FROM gerenciamento_servicos s
-  JOIN gerenciamento_setor st ON s.setor_id = st.id
-  JOIN gerenciamento_orgaos o ON st.orgao_id = o.id
-  LEFT JOIN gerenciamento_temas t ON s.tema_id = t.id`;
-
-// Só ações aprovadas em cartas ativas: pendentes e recusadas não chegaram ao Portal.
-const HISTORICO_SQL = `
-  SELECT o.nome AS orgao, o.sigla AS orgao_sigla, h.servico_id,
-         h.created_at::date AS dia, h.acao
-  FROM gerenciamento_historicoservico h
-  JOIN gerenciamento_servicos s ON s.id = h.servico_id
-  JOIN gerenciamento_setor st ON s.setor_id = st.id
-  JOIN gerenciamento_orgaos o ON st.orgao_id = o.id
-  WHERE h.aprovado AND s.ativo AND s.titulo IS NOT NULL
-  GROUP BY 1, 2, 3, 4, 5`;
-
-export function inventarioCartas() {
-  return emCache("db-cartas", async () => {
-    const [rows, hist] = await Promise.all([
-      consultaPg<t.LinhaCarta>("cartas", INVENTARIO_SQL),
-      consultaPg<t.LinhaHistorico>("cartas", HISTORICO_SQL),
-    ]);
-    return {
-      resumo: t.resumoGeral(rows),
-      porOrgao: t.porOrgao(rows),
-      porCategoria: t.porCategoria(rows),
-      relacao: t.relacao(rows),
-      atualizacoesPorAno: t.atualizacoesPorAno(hist),
-      atualizacoesDiarias: t.atualizacoesDiarias(hist),
-      consultadoEm: new Date().toISOString(),
-    };
-  });
-}
-
-/** Relação das cartas (para cruzar com os acessos do portal). */
-export const relacaoCartas = () => inventarioCartas().then((i) => i.relacao);
-
-/** Idem, vazia se o banco não respondeu: os acessos aparecem, só sem o nome da carta. */
-export const relacaoCartasOuVazia = () =>
-  relacaoCartas().catch((exc) => {
-    console.error("[bancos] cartas indisponíveis:", exc);
-    return [];
-  });
-
-// ---------- Avaliação da carta ----------
-
-const JOIN_ORGAO = `
-  JOIN gerenciamento_setor st ON s.setor_id = st.id
-  JOIN gerenciamento_orgaos o ON st.orgao_id = o.id`;
-
-// ip e quem reportou/corrigiu ficam de fora: dado pessoal.
-const ERROS_SQL = `
-  SELECT e.id, e.servico_id, s.titulo AS titulo_servico, s.slug AS slug_servico,
-         t.slug AS categoria_slug, o.sigla AS orgao_sigla, o.nome AS orgao,
-         e.atendido, e.conteudo, e.resolucao, e.created_at, e.updated_at
-  FROM gerenciamento_servicoserros e
-  JOIN gerenciamento_servicos s ON e.servico_id = s.id ${JOIN_ORGAO}
-  LEFT JOIN gerenciamento_temas t ON s.tema_id = t.id`;
-const VOTOS_SQL = `
-  SELECT v.avaliacao, o.sigla AS orgao_sigla, o.nome AS orgao
-  FROM gerenciamento_votosservicos v
-  JOIN gerenciamento_servicos s ON v.servicos_id = s.id ${JOIN_ORGAO}`;
-const CLAREZA_SQL = `
-  SELECT a.avaliacao, o.sigla AS orgao_sigla, o.nome AS orgao
-  FROM gerenciamento_avaliacaoinformacaoservicos a
-  JOIN gerenciamento_servicos s ON a.servico_id = s.id ${JOIN_ORGAO}`;
-
-export function avaliacaoCartas() {
-  return emCache("db-avaliacao", async () => {
-    const [erros, votos, clareza] = await Promise.all([
-      consultaPg<t.LinhaErro>("cartas", ERROS_SQL),
-      consultaPg<t.LinhaVoto>("cartas", VOTOS_SQL),
-      consultaPg<t.LinhaClareza>("cartas", CLAREZA_SQL),
-    ]);
-    return {
-      errosResumo: t.resumoErros(erros),
-      errosPorOrgao: t.errosPorOrgao(erros),
-      errosEvolucaoMensal: t.evolucaoMensal(erros),
-      errosRelacao: t.relacaoErros(erros),
-      percepcaoResumo: t.resumoPercepcao(votos, clareza),
-      percepcaoPorOrgao: t.percepcaoPorOrgao(votos, clareza),
-    };
-  });
-}
-
-/** Órgãos com erro reportado, para o filtro do menu. Vazio se o banco não respondeu. */
-export function orgaosComErroOuVazio() {
-  // Usado no menu de todas as páginas: com o banco fora, a lista vazia fica 2 min guardada
-  // para cada clique não esperar o tempo-limite da conexão de novo.
-  return emCache(
-    "menu-orgaos-com-erro",
-    () =>
-      avaliacaoCartas()
-        .then((a) => a.errosPorOrgao)
-        .catch((exc) => {
-          console.error("[bancos] avaliação indisponível:", exc);
-          return [];
-        }),
-    2 * 60 * 1000,
-  );
 }
 
 // ---------- MS Digital (contas do app) ----------

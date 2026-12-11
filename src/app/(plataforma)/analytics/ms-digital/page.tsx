@@ -3,8 +3,9 @@ import { MsDigitalClient } from "./MsDigitalClient";
 import {
   getAppCatalogoServicos,
   getAppCategoriaOrgaos,
+  getCartasInventarioRelacao,
 } from "@/lib/data";
-import { contasMsDigital, portalUnicoBanco, relacaoCartasOuVazia } from "@/lib/server/bancos-live";
+import { contasMsDigital, portalUnicoBanco } from "@/lib/server/bancos-live";
 import { resumoCatalogo, porCategoria } from "@/lib/catalogo-app";
 import { porCampo, porPeriodoFixo, relatorioPortalMs, visitasDiarias } from "@/lib/server/matomo-live";
 import { frequenciaAcesso, msDigitalPorPeriodo } from "@/lib/server/ga4-live";
@@ -30,7 +31,7 @@ const SEM_APP = { visaoGeral: [], plataforma: [], servicos: [], funil: [], horar
 /** Acessos ao Portal para a aba App × Portal. Matomo fora do ar: aba fica sem o lado do Portal. */
 async function buscarPortal() {
   try {
-    const inventario = await relacaoCartasOuVazia();
+    const inventario = getCartasInventarioRelacao();
     const [diarias, relatorio] = await Promise.all([
       visitasDiarias(),
       porPeriodoFixo((inicio, fim) => relatorioPortalMs(inicio, fim, inventario)),

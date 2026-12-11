@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { relatorioPortalMs } from "@/lib/server/matomo-live";
-import { relacaoCartasOuVazia } from "@/lib/server/bancos-live";
+import { getCartasInventarioRelacao } from "@/lib/data";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -15,7 +15,7 @@ export async function GET(req: NextRequest) {
   }
 
   try {
-    return NextResponse.json(await relatorioPortalMs(inicio, fim, await relacaoCartasOuVazia()));
+    return NextResponse.json(await relatorioPortalMs(inicio, fim, getCartasInventarioRelacao()));
   } catch (exc) {
     console.error("[api/analytics/portal-ms] falhou:", exc);
     return NextResponse.json({ error: "Matomo indisponível" }, { status: 502 });

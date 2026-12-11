@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import * as matomo from "@/lib/server/matomo-client";
 import { joinVisitas, serieTemporal } from "@/lib/server/cartas-visitas";
-import { relacaoCartas } from "@/lib/server/bancos-live";
+import { getCartasInventarioRelacao } from "@/lib/data";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -17,7 +17,7 @@ export async function GET(req: NextRequest) {
   }
 
   try {
-    const inventario = await relacaoCartas();
+    const inventario = getCartasInventarioRelacao();
     // filter_limit=-1 (sem limite) em Actions.getPageUrls sobre um range
     // grande (ex. "Ano") retorna HTTP 500 direto do Matomo — confirmado em
     // log real, não é timeout do nosso lado. Um teto alto (5000, folga
@@ -56,6 +56,6 @@ export async function GET(req: NextRequest) {
     return NextResponse.json({ ...rankings, top5, evolucao });
   } catch (exc) {
     console.error("[api/analytics/servicos] falhou:", exc);
-    return NextResponse.json({ error: "Dados indisponíveis" }, { status: 502 });
+    return NextResponse.json({ error: "Matomo indisponível" }, { status: 502 });
   }
 }
